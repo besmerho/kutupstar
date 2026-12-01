@@ -1,6 +1,6 @@
 ---
 name: polestar-sync
-description: Checks whether Polestar (github.com/fitzforge/polestar) has a newer release than the one Kutupstar is synced to, and if so brings the Turkish localization up to date - pins the new release, re-translates what changed, audits the hook points Kutupstar's Core.lua relies on, checks and builds. Use when asked to check for a Polestar update, sync Kutupstar with Polestar, or "polestar-sync".
+description: Checks whether Polestar (github.com/fitzforge/polestar) has a newer release than the one Kutupstar is synced to, and if so brings the Turkish localization up to date - pins the new release, re-translates what changed, audits the hook points Kutupstar's Core.lua relies on, checks and builds, then commits, merges into main, pushes and uploads the release to CurseForge (standing OK). Use when asked to check for a Polestar update, sync Kutupstar with Polestar, or "polestar-sync".
 ---
 
 # Polestar update → Kutupstar
@@ -112,15 +112,32 @@ Set Kutupstar's own version to the new Polestar release, in `addon/Kutupstar/Kut
 machine and only when `latest` showed the game already has this Polestar release installed. Otherwise leave the
 game alone, because keys from a newer Polestar would not match the one installed.
 
-## 7. Commit and report
+## 7. Commit, merge, push and upload to CurseForge
 
-- Commit on `polestar-vX.Y.Z`, including `src/`, `reports/`, `package.json`, the TOC and any `Core.lua` change.
-  End the message with the attribution line your environment gives.
-- In the same branch, update `docs/HANDOFF.md` ("Where it stands", the phase table, "Open items", "Branches") and
-  the status line in `ROADMAP.md`. A session in the cloud knows only what is committed.
-- Push the branch, or merge into `main`, only when the request said so; otherwise ask. Ask for the merge as soon as a
-  release has shipped from the branch: `main` is what every new session clones, and a shipped sync left off `main`
-  sends them to the old Polestar.
-- Report to Barış briefly (short summaries are the rule), in Turkish: Polestar old → new, how many UI and guide texts were new,
-  lost and re-translated, the `check --dogal --changed` count (found, fixed, left on purpose), the audit result, whether `Core.lua` changed, what was installed, and what needs an
-  in-game test. Then one line on where the project stands.
+**Standing order (Barış, 1 Dec 2026):** asking for a Polestar sync is the OK for all of this step: commit, merge into
+`main`, push, tag and upload to CurseForge. Do it every time without asking; Barış does not repeat it. Stop and ask
+only when something is wrong: `check` errors, a build that does not parse, an `audit` `CHANGED` you could not fix,
+a "guides gone" mass you did not explain, or Barış said in the request not to release.
+
+1. Commit on `polestar-vX.Y.Z`, including `src/`, `reports/`, `package.json`, the TOC and any `Core.lua` change.
+   End the message with the attribution line your environment gives.
+2. In the same branch, update `docs/HANDOFF.md` ("Where it stands", the phase table with a "Sync" and a "Release"
+   row, "Open items", "Branches") and the status line in `ROADMAP.md`. A session in the cloud knows only what is
+   committed. Commit.
+3. Merge into `main` (`git switch main && git merge --no-ff polestar-vX.Y.Z -m "Merge polestar-vX.Y.Z: sync to
+   Polestar vX.Y.Z, Kutupstar X.Y.Z"`), push `main` and the branch. `main` is what every new session clones.
+4. Tag the merge with an annotated tag whose message is the CurseForge changelog, in Turkish, written by
+   `turkce-yazim` (follow the last one: `git tag -n30 <last tag>`): a first line
+   `Kutupstar X.Y.Z: Polestar X.Y.Z ile tam uyumlu Türkçe çeviri.`, then bullets for the new UI texts, the guide
+   changes (count and the main ones by name) and the version rule. `git tag -a vX.Y.Z -F <file>`.
+5. Push the tag: that is the upload (`.github/workflows/release.yml`). A four-part tag `vX.Y.Z.W` starts no run on
+   push: then also `gh workflow run release.yml --ref vX.Y.Z.W`.
+6. Watch the run (`gh run list --workflow release.yml -L 1`, `gh run watch <id> --exit-status`) and take the
+   CurseForge file id from its `publish` log (`gh run view <id> --log | grep -i "file"`). A failed run: read the
+   log, fix, and report; never upload a second time without seeing the first did not land.
+7. On `main`, a last HANDOFF commit with the file id ("Kutupstar on CurseForge" and the Release row), push.
+
+Then report to Barış briefly (short summaries are the rule), in Turkish: Polestar old → new, how many UI and guide
+texts were new, lost and re-translated, the `check --dogal --changed` count (found, fixed, left on purpose), the audit
+result, whether `Core.lua` changed, what was installed, the CurseForge file id, and what needs an in-game test. Then
+one line on where the project stands.

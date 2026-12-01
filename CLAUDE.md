@@ -36,6 +36,8 @@ If `latest` says `update: yes`, the job is the **`polestar-sync` skill** (`.clau
 - A new Polestar release is pinned on its own branch `polestar-vX.Y.Z`, never on `main`.
 - Commit, push and merge into `main` only when Barış asks. Upload to CurseForge, tag a release or change the repo's
   visibility only after Barış's explicit OK for that action. Pushing a tag `vX.Y.Z` is an upload.
+  **Exception (Barış, 1 Dec 2026):** a request for a Polestar sync is itself the OK to commit, merge, push, tag and
+  upload that release; the `polestar-sync` skill's step 7 does it every time without asking.
 - Every Turkish text (a sync, a fix, a polish) is written by the **`turkce-yazim` skill** (natural Turkish, no
   calques or AI patterns) and checked with `node tools/kutup.js check --dogal --changed`. STIL.md wins where they differ.
 - The repo is public: no tokens, account numbers or local user paths in commits. Never print `CURSEFORGE_API_TOKEN`.

@@ -139,11 +139,12 @@ The repo `github.com/besmerho/kutupstar` is **public** since 22 Oct (GPL-3.0 sou
 - **A new Polestar release:** run the **`polestar-sync` skill** (`.claude/skills/polestar-sync/SKILL.md`).
   `node tools/kutup.js latest` compares Polestar's newest GitHub release with the pinned one; on an update the
   skill pins it on a branch `polestar-vX.Y.Z`, runs `audit` (the 20 Polestar internals `Core.lua` hooks into),
-  re-translates what changed, checks, builds and commits. It installs into the game only when Barış's game
+  re-translates what changed, checks, builds, commits, merges into `main`, pushes and uploads to CurseForge by tag. It installs into the game only when Barış's game
   already has that release.
 - **A new Kutupstar release (GitHub Actions, `.github/workflows/release.yml`):** set `## Version` in
   `addon/Kutupstar/Kutupstar.toc`, commit and push. Pushing the tag `vX.Y.Z` uploads to CurseForge (a four-part tag `vX.Y.Z.W` starts no run: push it, then `gh workflow run release.yml --ref vX.Y.Z.W`, which uploads; adding the pattern to `release.yml` needs a token with the `workflow` scope), so it is
-  the go-ahead: push a tag **only after Barış's explicit OK for that upload**. The workflow clones the pinned
+  the go-ahead: push a tag **only after Barış's explicit OK for that upload**. Since 1 Dec a request for a Polestar
+  sync is that OK: the `polestar-sync` skill commits, merges, pushes, tags and uploads every time. The workflow clones the pinned
   Polestar, runs `check`, refuses a tag that does not match the TOC's `## Version`, then runs
   `publish --yes` and keeps the zip as a workflow artifact. An annotated tag's message is the CurseForge
   changelog (markdown; `git tag -a v0.3.1 -m "..."`); a lightweight tag gets `publish`'s default. Release
