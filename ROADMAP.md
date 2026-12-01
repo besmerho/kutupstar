@@ -4,7 +4,7 @@ Upstream: https://github.com/fitzforge/polestar, cloned into `upstream/` at the 
 
 ## Status (1 Dec 2026, branch `main`)
 
-- Polestar pinned at **v0.4.4.1**, its newest release (the `polestar-v0.4.4.1` sync, merged on 1 Dec: Free mode, the 21 rebuilt profession guides, Dungeon Set 2; `Core.lua` unchanged). Kutupstar **0.4.4.1** built and installed in Barış's game, uploaded to CurseForge on 1 Dec (tag `v0.4.4.1`), not tested in game yet.
+- Polestar pinned at **v0.4.4.1**, its newest release (the `polestar-v0.4.4.1` sync, merged on 1 Dec: Free mode, the 21 rebuilt profession guides, Dungeon Set 2; `Core.lua` unchanged). Kutupstar **0.4.4.1** built and installed in Barış's game, uploaded to CurseForge on 1 Dec (tag `v0.4.4.1`, file 9944122), not tested in game yet.
 - **Next:** the in-game test of 0.4.4.1 (Serbest mod and a profession guide first), the rest of the full read (Open item 1), then the next Polestar release (`node tools/kutup.js latest`). Open items and details: [docs/HANDOFF.md](docs/HANDOFF.md), which is the place to look first and to keep current.
 
 ### History (the numbers of that time, at Polestar v0.2.6)
