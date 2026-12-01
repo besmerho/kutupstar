@@ -457,16 +457,16 @@ return {
 	["While you're here: learn Staves from {npc:11867} ({object:2096}, 10 silver); a staff carries more spell stats than a one-hander while you level."] = "Buradayken: {npc:11867} sana Staves öğretir ({object:2096}, 10 gümüş). Seviye atlarken bir asa, tek elli bir silahtan daha çok büyü istatistiği taşır.",
 
 	-- Step 91: Mirror Lake
-	-- {zone:1453} Stormwind · {quest:1861} Mirror Lake · {zone:1436} Westfall · {item:7207} Jennea's Flask
-	["Leave {zone:1453} by the main gate. The {quest:1861} waterfall is south-west of the gates, on the way west to {zone:1436}: fill {item:7207} at its base."] = "{zone:1453} şehrinden ana kapıdan çık. {quest:1861} şelalesi kapıların güneybatısında, batıya {zone:1436} bölgesine giden yolun üzerinde: {item:7207} şişesini şelalenin dibinde doldur.",
+	-- {quest:1861} Mirror Lake · {zone:1453} Stormwind · {zone:1436} Westfall
+	["The {quest:1861} waterfall is south-west of {zone:1453}'s main gate, on the way west to {zone:1436}."] = "{quest:1861} şelalesi {zone:1453} şehrinin ana kapısının güneybatısında, batıya, {zone:1436} bölgesine giden yolda.",
 
 	-- Step 92: Surena Caledon
 	-- {area:87} Goldshire · {area:62} Brackwell Pumpkin Patch · {npc:881} Surena Caledon
 	["Head back out through {area:87} and east along the road to the {area:62}. {npc:881} (level 9) stands by its farmhouse."] = "{area:87} kasabasından geri çık ve yol boyunca doğuya, {area:62} tarlasına git. {npc:881} (seviye 9) çiftlik evinin yanında duruyor.",
 
 	-- Step 93: The Binding
-	-- {npc:6122} Gakin the Darkbinder · {item:6928} Bloodstone Choker · {object:2164} Slaughtered Lamb
-	["Back to {npc:6122}. Use the {item:6928} at the summoning circle in the {object:2164}'s cellar and defeat the voidwalker it calls."] = "{npc:6122} yanına dön. {object:2164} meyhanesinin mahzenindeki çağırma çemberinde {item:6928} eşyasını kullan ve çağrılan voidwalker yaratığını yen.",
+	-- {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {area:1519} Stormwind · {object:2101} Mage Quarter
+	["{npc:6122} and the summoning circle are in the cellar of the {object:2164}, in {area:1519}'s {object:2101}."] = "{npc:6122} ve çağırma çemberi, {area:1519} şehrinde {object:2101} kesimindeki {object:2164} meyhanesinin mahzeninde.",
 	["Subdue the voidwalker"] = "Voidwalker yaratığını yen",
 
 	-- Step 94: Back to Elwynn Forest
@@ -474,19 +474,22 @@ return {
 	["Back to {zone:1429}"] = "Dönüş: {zone:1429}",
 
 	-- Step 95: Taming the Beast
-	-- {npc:251507} Josephine Carson · {area:87} Goldshire · {item:15908} Taming Rod · {area:64} Maclure Vineyards · {area:18} Crystal Lake
+	-- {npc:251507} Josephine Carson · {area:87} Goldshire · {item:266158} Taming Rod · {area:64} Maclure Vineyards · {area:18} Crystal Lake
 	-- plural, as words: Rockhide Boars = {npc:524} Rockhide Boar · Young Forest Bears = {npc:822} Young Forest Bear
-	["{npc:251507} stands with the {area:87} trainers. Each of her quests hands you a {item:15908}: use it on the beast she names, then bring the rod back to her. Rockhide Boars and Young Forest Bears roam the hills south of the {area:64}, Gray Forest Wolves the woods east of {area:18}."] = "{npc:251507}, {area:87} kasabasındaki eğitmenlerle birlikte duruyor. Verdiği her görevde sana bir {item:15908} verir: onu söylediği hayvanın üzerinde kullan, sonra çubuğu ona geri getir. Rockhide Boar ve Young Forest Bear yaratıkları {area:64} bağlarının güneyindeki tepelerde, Gray Forest Wolf yaratıkları ise {area:18} gölünün doğusundaki ormanda dolaşıyor.",
-	-- {npc:524} Rockhide Boar · {item:15908} Taming Rod
-	["{npc:524}: tame it with the {item:15908}"] = "{npc:524}: {item:15908} ile evcilleştir",
+	["{npc:251507} stands with the {area:87} trainers. Each of her quests comes with a {item:266158} for the beast she names, and the rod goes back to her. Rockhide Boars and Young Forest Bears roam the hills south of the {area:64}, Gray Forest Wolves the woods east of {area:18}."] = "{npc:251507}, {area:87} kasabasındaki eğitmenlerle birlikte duruyor. Her görevi, adını verdiği hayvan için bir {item:266158} ile gelir, çubuk da ona geri götürülür. Rockhide Boar ve Young Forest Bear'lar {area:64} bağlarının güneyindeki tepelerde, Gray Forest Wolf'lar {area:18} gölünün doğusundaki ormanda dolaşır.",
+	-- {npc:524} Rockhide Boar · {item:266158} Taming Rod
+	-- was: ["{npc:524}: tame it with the {item:15908}"] = "{npc:524}: Zähme ihn mit {item:15908}"
+	["{npc:524}: tame it with the {item:266158}"] = "{npc:524}: {item:266158} ile evcilleştir",
 	-- {npc:524} Rockhide Boar
 	["Tame {npc:524}"] = "Evcilleştir: {npc:524}",
-	-- {npc:1922} Gray Forest Wolf · {item:15908} Taming Rod
-	["{npc:1922}: tame it with the {item:15908}"] = "{npc:1922}: {item:15908} ile evcilleştir",
+	-- {npc:1922} Gray Forest Wolf · {item:266158} Taming Rod
+	-- was: ["{npc:1922}: tame it with the {item:15908}"] = "{npc:1922}: Zähme ihn mit {item:15908}"
+	["{npc:1922}: tame it with the {item:266158}"] = "{npc:1922}: {item:266158} ile evcilleştir",
 	-- {npc:1922} Gray Forest Wolf
 	["Tame {npc:1922}"] = "Evcilleştir: {npc:1922}",
-	-- {npc:822} Young Forest Bear · {item:15908} Taming Rod
-	["{npc:822}: tame it with the {item:15908}"] = "{npc:822}: {item:15908} ile evcilleştir",
+	-- {npc:822} Young Forest Bear · {item:266158} Taming Rod
+	-- was: ["{npc:822}: tame it with the {item:15908}"] = "{npc:822}: Zähme ihn mit {item:15908}"
+	["{npc:822}: tame it with the {item:266158}"] = "{npc:822}: {item:266158} ile evcilleştir",
 	-- {npc:822} Young Forest Bear
 	["Tame {npc:822}"] = "Evcilleştir: {npc:822}",
 	-- {npc:258930} Isaac Chan · {spell:5149} Beast Training

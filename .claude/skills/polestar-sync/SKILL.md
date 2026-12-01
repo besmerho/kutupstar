@@ -87,6 +87,8 @@ texts, use `tools/batch.js` instead (`docs/HANDOFF.md`, "How to translate"): `te
 - Goal verbs end in a colon: `Görevi al:`, `Teslim et:`, `Konuş:`, `Git:`, `Öldür:`.
 - "sen" tone, sentence case, keep `%s`/`%d`/`|4…;`/`|c…|r`/`\n` exactly (number `%1$s` when reordering).
 - Terms: `src/glossary.json`.
+- Profession step titles with “until” write it as `→` (`L["until"]` is “→”): “Üret: 9 Elixir of Minor Force → 10”,
+  “Topla: X ve Y → 50”. Polestar splits the title there; keep “ · ” only where the English has it.
 - A new UI text that is a game name the client shows in English (a race, class, spec, profession, skin) stays
   English: add its key to `src/keep-english.json` instead of translating it.
 

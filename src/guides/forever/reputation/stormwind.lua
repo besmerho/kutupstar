@@ -191,8 +191,8 @@ return {
 	-- Step 33: Andorhal and Felstone Field
 	-- {area:199} Felstone Field
 	["Andorhal and {area:199}"] = "Andorhal ve {area:199}",
-	-- {item:12815} Beacon Torch · {npc:11075} Cauldron Lord Bilemaw · {area:199} Felstone Field · {npc:10778} Janice Felstone · {faction:72} Stormwind
-	["Mark the four watchtowers around Andorhal, north of the camp, with the {item:12815} at each door. {npc:11075} guards the cauldron at {area:199}, west of Andorhal; his key opens it. {npc:10778}'s ghost wanders by the Felstone farmhouse, and her parcel lies inside: it goes to {faction:72} for 150 more."] = "Kampın kuzeyinde Andorhal çevresindeki dört gözetleme kulesini her kapıda {item:12815} ile işaretle. {npc:11075}, Andorhal'ın batısında {area:199} içindeki kazanı koruyor, anahtarı onu açar. {npc:10778} hayaleti Felstone çiftlik evinin yanında dolaşıyor, paketi de içeride yatıyor: 150 daha için {faction:72} şehrine gider.",
+	-- {npc:11075} Cauldron Lord Bilemaw · {area:199} Felstone Field · {npc:10778} Janice Felstone
+	["{npc:11075} guards the cauldron at {area:199}, west of Andorhal, and {npc:10778}'s parcel is inside the Felstone farmhouse."] = "{npc:11075}, Andorhal'ın batısında, {area:199} tarlasındaki kazanı korur. {npc:10778} adlı NPC'nin paketi Felstone çiftlik evinin içinde.",
 	-- {npc:10902} Andorhal Tower One · {item:12815} Beacon Torch
 	["Mark {npc:10902} with the {item:12815}"] = "{npc:10902} kulesini {item:12815} ile işaretle",
 	-- {npc:10903} Andorhal Tower Two · {item:12815} Beacon Torch

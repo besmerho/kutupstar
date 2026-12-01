@@ -5,7 +5,6 @@
 return {
 	-- Guide
 	-- {area:976} Gadgetzan · {zone:1427} Searing Gorge · {npc:5955} Tooga · {area:1446} Thorium Point
-	-- was: ["{area:976} and the {zone:1427} at 46-48: the Wastewander camps, {npc:5955}'s escort and {area:1446}."] = "{area:976} und {zone:1427} mit 46-48: die Lager der Wastewander, die Eskorte von {npc:5955} und {area:1446}."
 	["{area:976} and the {zone:1427} at 47-49: the Wastewander camps, {npc:5955}'s escort and {area:1446}."] = "47-49. seviyede {area:976} ve {zone:1427}: Wastewander kampları, {npc:5955} eşliği ve {area:1446}.",
 
 	-- Step 1: Fly to Gadgetzan
@@ -32,8 +31,8 @@ return {
 	["For your {area:978} run, after {area:979}: {npc:7407}, by the water tower, wants his {quest:2768} back; {quest:2864} his scarab shells and Trenton Lighthammer Troll Temper, if you have not taken those yet."] = "{area:979} sonrasındaki {area:978} koşun için: su kulesinin yanındaki {npc:7407}, {quest:2768} eşyasını geri istiyor. Henüz almadıysan {quest:2864} böcek kabuklarını, Trenton Lighthammer da Troll Temper istiyor.",
 
 	-- Step 7: Sandsorrow Watch
-	-- {item:8584} Untapped Dowsing Widget
-	["West of Gadgetzan, use the {item:8584} beside the water hole in the troll camp."] = "Gadgetzan'ın batısında, troll kampındaki su birikintisinin yanında {item:8584} kullan.",
+	-- {area:976} Gadgetzan
+	["The water hole is in the Sandfury troll camp west of {area:976}."] = "Su birikintisi {area:976} kasabasının batısındaki Sandfury troll kampında.",
 
 	-- Step 8: Zul'Farrak
 	-- {area:978} Zul'Farrak · {quest:3042} Troll Temper · {npc:7604} Sergeant Bly · {quest:2768} Divino-matic Rod
@@ -86,7 +85,6 @@ return {
 	["{quest:3362}: kill these as you meet them"] = "{quest:3362}: bunları karşılaştıkça öldür",
 	-- {zone:1446} Tanaris · {quest:2864} Tran'rek · {area:1938} Broken Pillar
 	-- plural, as words: Gnarled Thistleshrubs = {npc:5490} Gnarled Thistleshrub
-	-- was: ["West of the compound the cactus creatures fill the valley; only the Dew Collectors (47-48) carry a dew gland. Most mobs in {zone:1446} can drop OOX-17/TN's distress beacon, rarely: keep it if you see one.\nCareful: The other thistleshrub mobs in the area are level 48-50 and wander a lot, so you can easily pull extra mobs: take the Dew Collectors at the valley's edge, and leave {quest:2864}'s Gnarled Thistleshrubs and Rootshapers for the {area:1938} ride into Un'Goro at about 51."] = "Westlich des Geländes füllen die Kaktuswesen das Tal; nur die Tausammler (47-48) tragen eine Tau-Drüse. Die meisten Mobs in {zone:1446} können OOX-17/TNs Notsignal fallen lassen, selten: Behalte es, wenn du eines siehst.\nVorsicht: Die anderen Distelwandler-Mobs in der Gegend sind Stufe 48-50 und laufen viel herum, sodass du leicht zusätzliche Mobs ziehst: Nimm die Tausammler am Rand des Tals und lass die Knorrigen Distelwandler und Wurzelformer für {quest:2864} bis zum Ritt über {area:1938} nach Un'Goro mit etwa 51."
 	["West of the compound the cactus creatures fill the valley; only the Dew Collectors (47-48) carry a dew gland. Most mobs in {zone:1446} can drop OOX-17/TN's distress beacon, rarely: keep it if you see one.\nCareful: The other thistleshrub mobs in the area are level 48-50 and wander a lot, so you can easily pull extra mobs: take the Dew Collectors at the valley's edge, and leave {quest:2864}'s Gnarled Thistleshrubs and Rootshapers (49-50) for the {area:1938} ride into Un'Goro at about 51."] = "Yerleşkenin batısındaki vadiyi kaktüs yaratıkları dolduruyor. Yalnız Dew Collector'lar (47-48) çiy bezi taşıyor. {zone:1446} bölgesindeki çoğu yaratık OOX-17/TN imdat işaretçisini nadiren düşürebilir: görürsen sakla.\nDikkat: bölgedeki diğer thistleshrub yaratıkları 48-50 ve çok dolaşıyor, kolayca fazladan yaratık çekebilirsin: Dew Collector'ları vadinin kenarında al, {quest:2864} görevinin Gnarled Thistleshrub ve Rootshaper yaratıklarını (49-50) yaklaşık 51. seviyede Un'Goro'ya giderken {area:1938} geçişine bırak.",
 	-- {item:8623} OOX-17/TN Distress Beacon
 	["{item:8623}, a rare drop"] = "{item:8623}, nadiren düşer",
@@ -115,7 +113,6 @@ return {
 
 	-- Step 25: Gadgetzan
 	-- {quest:2864} Tran'rek · {quest:3362} Thistleshrub Valley · {area:1938} Broken Pillar
-	-- was: ["Keep {quest:2864}'s {quest:3362}: its Rootshapers (49-50) come with the {area:983} at the {area:1938}, on the way into Un'Goro at about 51."] = "Behalte {quest:3362} von {quest:2864}: Die Wurzelformer (49-50) kommen zusammen mit {area:983} bei {area:1938}, auf dem Weg nach Un'Goro mit etwa 51."
 	["Keep {quest:2864}'s {quest:3362}: its Rootshapers (49-50) come at the {area:1938}, on the way into Un'Goro at about 51."] = "{quest:2864} görevinin {quest:3362} kısmını sakla: Rootshaper'ları (49-50) yaklaşık 51. seviyede Un'Goro'ya giderken {area:1938} kesiminde gelir.",
 	-- {item:8526} Violet Tragan · {zone:1425} Hinterlands
 	["the {item:8526} grows in the {zone:1425}, around level 48"] = "{item:8526}, {zone:1425} bölgesinde yetişiyor, seviye 48 civarında",
@@ -132,11 +129,15 @@ return {
 	["Only with the distress beacon: OOX-17/TN sits south-east of Scrimshank's hive. Escort it north to {area:977}; its reward waits with Oglethorpe in {area:35}.\nCareful: The escort has two ambushes. Three level 47 scorpids attack near the start. Near the end, by the beach, three Wastewander humans attack: one mage and two assassins, around level 44."] = "Yalnızca imdat işaretiyle: OOX-17/TN, Scrimshank'in kovanının güneydoğusunda oturuyor. Ona kuzeye, {area:977} limanına kadar eşlik et. Ödülü {area:35} kasabasında Oglethorpe'ta bekliyor.\nDikkat: Eşlikte iki pusu var. Başlangıca yakın üç seviye 47 scorpid saldırır. Sona yakın, kumsalın yanında üç Wastewander insanı saldırır: bir mage ve iki assassin, seviye 44 civarı.",
 
 	-- Step 29: Tanaris Field Sampling
-	-- {area:976} Gadgetzan · {item:8524} Model 4711-FTZ Power Source · {quest:654} Tanaris Field Sampling · {npc:7407} Chief Engineer Bilgewhizzle
-	-- plural, as words: Blisterpaw Hyenas = {npc:5426} Blisterpaw Hyena · Glasshide Basilisks = {npc:5419} Glasshide Basilisk · Scorpid Hunters = {npc:5422} Scorpid Hunter
-	["Back north, just south of {area:976}, use the {item:8524} now: the two-hour timer starts. The Blisterpaw Hyenas, Glasshide Basilisks and Scorpid Hunters share the dunes here. Each can drop an untested sample: use it, and it either passes as an acceptable one or is lost. Keep killing until you have eight of each. No power source in your bags, or its two hours ran out? Abandon {quest:654} if it is in your log, then take Another Power Source? from {npc:7407}: he gives a new one for ten more Wastewander Water Pouches, from the Wastewander camps east of {area:976}."] = "Kuzeye dönüp {area:976} kasabasının hemen güneyinde {item:8524} eşyasını şimdi kullan: iki saatlik süre başlar. Blisterpaw Hyena, Glasshide Basilisk ve Scorpid Hunter yaratıkları buradaki kum tepelerini paylaşıyor. Her biri test edilmemiş bir numune düşürebilir: kullan, ya kabul edilebilir bir numune olarak geçer ya da kaybolur. Her birinden sekiz tane olana dek öldürmeye devam et. Çantanda güç kaynağı yok mu ya da iki saati mi doldu? {quest:654} günlüğündeyse bırak, sonra {npc:7407} adlı NPC'den Another Power Source? görevini al: {area:976} kasabasının doğusundaki Wastewander kamplarından on Wastewander Water Pouch daha getirince yenisini verir.",
-	-- {item:8524} Model 4711-FTZ Power Source
-	["Use the {item:8524}"] = "{item:8524} eşyasını kullan",
+	["A sample can fail, so it can take several tries to get eight of each."] = "Bir örnek başarısız olabilir, bu yüzden her birinden sekiz tane almak birkaç deneme sürebilir.",
+	-- {quest:654} Tanaris Field Sampling · {npc:7407} Chief Engineer Bilgewhizzle
+	["Only without a power source ({quest:654} abandoned, or its two hours ran out): {npc:7407}"] = "Yalnız güç kaynağı yoksa ({quest:654} bırakıldıysa ya da iki saati dolduysa): {npc:7407}",
+	-- {area:976} Gadgetzan
+	["Wastewander Water Pouches, from the Wastewander camps east of {area:976}"] = "Wastewander Water Pouch'lar, {area:976} kasabasının doğusundaki Wastewander kamplarından",
+	-- {npc:7407} Chief Engineer Bilgewhizzle · {item:8524} Model 4711-FTZ Power Source
+	["{npc:7407}: a new {item:8524}"] = "{npc:7407}: yeni bir {item:8524}",
+	-- {item:8524} Model 4711-FTZ Power Source · {quest:841} Another Power Source? · {npc:7407} Chief Engineer Bilgewhizzle · {area:976} Gadgetzan · {quest:654} Tanaris Field Sampling
+	["Use the {item:8524}: it starts the quest and its two-hour timer. No power source, or the timer ran out? {quest:841} from {npc:7407} trades a new one for ten Wastewander Water Pouches, from the Wastewander camps east of {area:976}, once {quest:654} is out of your log."] = "{item:8524} eşyasını kullan: görevi ve iki saatlik sayacını başlatır. Güç kaynağın yok mu ya da sayaç mı doldu? {quest:654} günlüğünden çıkınca {npc:7407} adlı NPC'nin {quest:841} görevi, {area:976} kasabasının doğusundaki Wastewander kamplarından on Wastewander Water Pouch karşılığında yenisini verir.",
 
 	-- Step 30: Gadgetzan
 	-- {npc:5204} Apothecary Zinge · {zone:1458} Undercity
@@ -161,7 +162,6 @@ return {
 	-- Step 34: The Grimesilt Dig Site
 	-- {area:16727} Powderfuse Port · {zone:1427} Searing Gorge · {object:173265} Wooden Outhouse · {item:4306} Silk Cloth · {area:976} Gadgetzan
 	-- plural, as words: Dark Iron Geologists = {npc:5839} Dark Iron Geologist
-	-- was: ["From {area:16727}, ride into the {zone:1427} by its eastern pass, then west to the dig site. The {object:173265} stands at its southern end; the Dark Iron Geologists dig just north of it. Bring 15 {item:4306} (the Auction House sells it)."] = "Reite von {area:16727} über den östlichen Pass in {zone:1427}, dann nach Westen zur Ausgrabungsstätte. {object:173265} steht an ihrem südlichen Ende; die Dark Iron Geologists graben direkt nördlich davon. Bring 15 {item:4306} mit (das Auktionshaus verkauft sie)."
 	["From {area:16727}, ride into the {zone:1427} by its eastern pass, then west to the dig site. The {object:173265} stands at its southern end; the Dark Iron Geologists dig just north of it. Bring the 15 {item:4306} from {area:976}'s Auction House: the Geologists drop it only now and then."] = "{area:16727} limanından doğu geçidiyle {zone:1427} bölgesine sürüp batıya, kazı alanına git. {object:173265} güney ucunda duruyor, Dark Iron Geologist yaratıkları hemen kuzeyinde kazı yapıyor. 15 {item:4306} kumaşı {area:976} Auction House'tan getir: Geologist'ler onu ancak arada bir düşürür.",
 	-- {object:173265} Wooden Outhouse
 	["the {object:173265}"] = "{object:173265}",

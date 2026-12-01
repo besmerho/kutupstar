@@ -225,7 +225,7 @@ return {
 
 	-- Step 44: Thunder Axe Fortress
 	-- {area:599} Thunder Axe Fortress · {item:6436} Burning Gem · {item:6435} Infused Burning Gem · {npc:13019} Burning Blade Seer · {item:20310} Flayed Demon Skin · {object:176581} Hand of Iruxos Crystal · {npc:11876} Demon Spirit · {zone:1443} Desolace
-	["Head east to {area:599}. Beat a Burning Blade cultist down, then use the {item:6436} on it before it dies to fill one {item:6435}. The {npc:13019} stands on the fortress's top floor with the Sceptre. The cultists also drop a {item:20310} now and then (1-5%); if one drops, read it. Leave the red {object:176581} for now: its {npc:11876} is 37, and the second {zone:1443} visit comes back for it."] = "Doğuya, {area:599} kalesine git. Bir Burning Blade tarikatçısını hırpala, sonra ölmeden önce üzerinde {item:6436} eşyasını kullanarak bir {item:6435} doldur. {npc:13019} kalenin en üst katında Sceptre ile duruyor. Tarikatçılar arada bir {item:20310} de düşürür (%1-5), düşerse oku. Kırmızı {object:176581} kristaline şimdilik dokunma: {npc:11876} 37. seviye, ikinci {zone:1443} ziyareti onun için geri gelir.",
+	["{area:599} is to the east. The {item:6436} fills one {item:6435} from a Burning Blade cultist brought low before it dies. The {npc:13019} stands on the fortress's top floor with the Sceptre. The cultists also drop a {item:20310} now and then (1-5%), which starts a quest. The red {object:176581} waits: its {npc:11876} is 37, and the second {zone:1443} visit comes back for it."] = "{area:599} doğuda. {item:6436}, ölmeden önce canı iyice azaltılmış bir Burning Blade tarikatçısından bir {item:6435} doldurur. {npc:13019}, Sceptre ile birlikte kalenin en üst katında duruyor. Tarikatçılar arada bir de {item:20310} düşürür (%1-5), o da bir görev başlatır. Kırmızı {object:176581} bekler: {npc:11876} seviye 37, {zone:1443} bölgesine ikinci ziyarette bunun için dönülür.",
 	["On the top floor"] = "En üst katta",
 
 	-- Step 45: Sargeron
@@ -236,7 +236,6 @@ return {
 	-- Step 46: Khan Dez'hepah
 	-- {area:609} Kolkar Village · {quest:1365} Khan Dez'hepah
 	-- plural, as words: Kolkar Battle Lords = {npc:4636} Kolkar Battle Lord
-	-- was: ["South to {area:609}. {quest:1365} (35) walks among the tents on the east side with a Battle Lord or two (32-33): clear around him, then pull him alone at full health.\nCareful: Kolkar Battle Lords call nearby allies within 30 yd once they fall to 20% health."] = "Nach Süden zum {area:609}. {quest:1365} (35) läuft zwischen den Zelten auf der Ostseite umher, mit einem oder zwei Schlachtfürsten (32-33): Räume um ihn herum und zieh ihn dann allein bei voller Gesundheit.\nVorsicht: Kolkar-Schlachtfürsten rufen nahe Verbündete im Umkreis von 30 yd, sobald sie auf 20% Gesundheit fallen."
 	["South to {area:609}. {quest:1365} (35) walks among the tents on the east side with a Battle Lord or two (32-33): clear around him, then pull him alone at full health.\nCareful: {quest:1365} is level 35, about two levels over you here, and Kolkar Battle Lords call nearby allies within 30 yd once they fall to 20% health."] = "Güneye, {area:609} köyüne git. {quest:1365} (35) doğu taraftaki çadırların arasında bir iki Battle Lord (32-33) ile dolaşıyor: çevresini temizleyip onu canın tamken yalnız çek.\nDikkat: {quest:1365} seviye 35, burada senden yaklaşık iki seviye yüksek. Kolkar Battle Lord yaratıkları da canları %20'ye inince 30 yard içindeki müttefiklerini çağırır.",
 
 	-- Step 47: Ghost Walker Post
@@ -292,7 +291,7 @@ return {
 
 	-- Step 55: Rackmore's Log
 	-- {object:177787} Rackmore's Log · {npc:11863} Azore Aldamort
-	["{object:177787} lies on the ground just south-west of {npc:11863}'s tower, on the way down to the shore: read it. Its two keys drop only while you have the quest."] = "{object:177787}, {npc:11863} adlı NPC'nin kulesinin hemen güneybatısında, kıyıya inen yolda yerde duruyor: oku. İki anahtarı yalnızca görev sendeyken düşer.",
+	["{object:177787} lies on the ground just south-west of {npc:11863}'s tower, on the way down to the shore, and its two keys drop only while its quest is in the log."] = "{object:177787}, kıyıya inerken, {npc:11863} adlı NPC'nin kulesinin hemen güneybatısında yerde yatıyor. İki anahtarı yalnız görevi günlükteyken düşer.",
 
 	-- Step 56: Clam beds
 	["Clam beds"] = "İstiridye yatakları",
@@ -309,7 +308,6 @@ return {
 
 	-- Step 57: Sar'theris Strand
 	-- {area:598} Sar'theris Strand · {item:15881} Rackmore's Golden Key · {zone:1443} Desolace
-	-- was: ["Keep north to {area:598} for {item:15881}: any Slitherblade can drop it.\nCareful: the Myrmidons (34-35) hold the beach's northern half with the Sea Witches and Oracles (34-36, casters), up to two over you at 33: work the Naga and Sorceresses (32-33) of the southern half until the key drops, and leave the north for the second {zone:1443} visit, at 38."] = "Weiter nach Norden zum {area:598} für {item:15881}: Jeder Slitherblade kann ihn fallen lassen.\nVorsicht: Die Myrmidonen (34-35) halten mit den Meerhexen und Orakeln (34-36, Zauberwirker) die Nordhälfte des Strands, bis zu zwei Stufen über dir mit 33: Bearbeite die Naga und Zauberinnen (32-33) der Südhälfte, bis der Schlüssel fällt, und heb dir den Norden für den zweiten Besuch in {zone:1443} auf, mit 38."
 	["Keep north to {area:598} for {item:15881}: any Slitherblade can drop it.\nCareful: the Myrmidons (34-35) hold the beach's northern half with the Sea Witches and Oracles (34-36, casters), up to two over you at 33: work the Naga and Sorceresses (32-33) of the southern half until the key drops, and leave the north for the second {zone:1443} visit, at about 37."] = "{item:15881} için kuzeye, {area:598} sahiline devam et: herhangi bir Slitherblade düşürebilir.\nDikkat: kumsalın kuzey yarısını Myrmidon'lar (34-35), Sea Witch ve Oracle'larla (34-36, büyücü) birlikte tutuyor, 33'te senden iki seviyeye kadar yüksekler: anahtar düşene kadar güney yarısındaki Naga ve Sorceress yaratıklarını (32-33) avla, kuzeyi yaklaşık 37. seviyedeki ikinci {zone:1443} ziyaretine bırak.",
 	-- {item:15881} Rackmore's Golden Key
 	["{item:15881}, from the Slitherblade naga"] = "{item:15881}, Slitherblade naga'larından",

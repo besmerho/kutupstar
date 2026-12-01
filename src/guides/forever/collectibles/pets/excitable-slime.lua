@@ -11,5 +11,8 @@ return {
 
 	-- Step 2: WRIGGLE.
 	-- {npc:269452} Excitable Slime · {npc:4612} Boyle · {quest:97583} WRIGGLE.
-	["Find an {npc:269452}, a little critter in the canal water beside {npc:4612}, target it and /dance at it, again and again, until it dances back and offers {quest:97583}; this takes many tries. Hand in the sludge right away. If the slime seems tired, /dance with it again before you hand in."] = "{npc:4612} yanındaki kanal suyunda küçük bir hayvan olan bir {npc:269452} bul, hedefle ve karşılık olarak dans edip {quest:97583} görevini önerene kadar ona tekrar tekrar /dance yap, bu çok deneme sürer. Çamuru hemen teslim et. Balçık yorgun görünürse teslim etmeden önce onunla yeniden /dance yap.",
+	["An {npc:269452}, a little critter in the canal water beside {npc:4612}, offers {quest:97583} only after many /dance emotes at it, and it takes the sludge only while it still dances."] = "{npc:4612} yanındaki kanal suyunda küçük bir yaratık olan {npc:269452}, {quest:97583} görevini ancak ona çok sayıda /dance yaptıktan sonra verir. Çamuru da yalnız hâlâ dans ederken alır.",
+	-- {npc:269452} Excitable Slime · {quest:97583} WRIGGLE.
+	["/dance at an {npc:269452} until it dances back and offers {quest:97583}"] = "Karşılık olarak dans edip {quest:97583} görevini verene kadar bir {npc:269452} karşısında /dance yap",
+	["/dance with the slime again if it seems tired"] = "Balçık yorgun görünürse onunla yeniden /dance yap",
 }

@@ -23,19 +23,20 @@ return {
 
 	-- Step 4: The brown waterskin
 	["The brown waterskin"] = "Kahverengi su tulumu",
-	-- {item:265732} Unfilled Brown Waterskin · {npc:258203} Hervdana Saegrund · {object:147516} Dark Iron
-	["Fill the {item:265732} at the bottom of the waterfalls below {npc:258203}'s cave, where the fresh water meets the brackish. {object:147516} dwarves roam near the falls."] = "{item:265732} eşyasını {npc:258203} mağarasının aşağısındaki şelalelerin dibinde, tatlı suyun acı suyla buluştuğu yerde doldur. Şelalelerin yakınında {object:147516} cüceleri dolaşıyor.",
+	-- {npc:258203} Hervdana Saegrund · {object:147516} Dark Iron
+	-- was: ["Fill the {item:265732} at the bottom of the waterfalls below {npc:258203}'s cave, where the fresh water meets the brackish. {object:147516} dwarves roam near the falls."] = "Fülle {item:265732} am Fuß der Wasserfälle unterhalb der Höhle von {npc:258203}, dort wo das Süßwasser auf das Brackwasser trifft. In der Nähe der Fälle streifen {object:147516}-Zwerge umher."
+	["The water source is at the bottom of the waterfalls below {npc:258203}'s cave, where the fresh water meets the brackish. {object:147516} dwarves roam near the falls."] = "Su kaynağı {npc:258203} adlı NPC'nin mağarasının aşağısındaki şelalelerin dibinde, tatlı suyun acı suyla buluştuğu yerde. Şelalelerin yakınında {object:147516} cüceleri dolaşıyor.",
 
 	-- Step 6: The red waterskin
 	["The red waterskin"] = "Kırmızı su tulumu",
-	-- {area:71} Stonewatch Falls · {area:68} Lake Everstill · {zone:1455} Ironforge · {area:69} Lakeshire · {item:265747} Unfilled Red Waterskin · {npc:258203} Hervdana Saegrund
+	-- {area:71} Stonewatch Falls · {area:68} Lake Everstill · {npc:258203} Hervdana Saegrund
 	-- plural, as words: Murloc Nightcrawlers = {npc:544} Murloc Nightcrawler
-	["{area:71} pour out of {area:68} at the east end of Redridge (fly from {zone:1455} to {area:69}). Fill the {item:265747} at their foot, where the Murloc Nightcrawlers gather; pull the murlocs off the spot first. If the skin vanishes without counting, abandon the quest and take it again from {npc:258203} for a new one."] = "{area:71} şelaleleri Redridge'in doğu ucunda {area:68} gölünden dökülüyor ({zone:1455} şehrinden {area:69} kasabasına uç). {item:265747} eşyasını, Murloc Nightcrawler yaratıklarının toplandığı şelalelerin dibinde doldur. Önce murloc'ları oradan çek. Tulum sayılmadan kaybolursa görevi bırak ve yeni bir tane için {npc:258203} ile konuşup yeniden al.",
+	["{area:71} pours out of {area:68} at the east end of Redridge, and Murloc Nightcrawlers gather at its foot. If the skin vanishes without counting, {npc:258203} gives a new one when the quest is taken again."] = "{area:71}, Redridge'in doğu ucunda {area:68} gölünden dökülür, dibinde de Murloc Nightcrawler'lar toplanır. Tulum sayılmadan kaybolursa görev yeniden alınınca {npc:258203} yenisini verir.",
 
 	-- Step 8: The blue waterskin
 	["The blue waterskin"] = "Mavi su tulumu",
-	-- {area:150} Menethil Harbor · {area:442} Auberdine · {area:271} Southshore · {zone:1439} Darkshore · {area:415} Astranaar · {zone:1440} Ashenvale · {item:265772} Unfilled Blue Waterskin
-	["Take the boat from {area:150} to {area:442} (it stops in {area:271} on the way), then fly or walk south through {zone:1439} to {area:415} in {zone:1440}. Fill the {item:265772} in the lake around the town, then the boat back to Menethil."] = "{area:150} limanından {area:442} kasabasına giden gemiye bin (yolda {area:271} kasabasında durur), sonra uçarak ya da yürüyerek {zone:1439} içinden güneye, {zone:1440} bölgesindeki {area:415} kasabasına git. {item:265772} eşyasını kasabanın çevresindeki gölde doldur, sonra gemiyle Menethil'e dön.",
+	-- {area:150} Menethil Harbor · {area:442} Auberdine · {zone:1439} Darkshore · {zone:1440} Ashenvale
+	["The boat from {area:150} goes to {area:442} in {zone:1439}, north of {zone:1440}."] = "{area:150} limanından kalkan gemi, {zone:1440} bölgesinin kuzeyinde, {zone:1439} bölgesindeki {area:442} kasabasına gider.",
 
 	-- Step 9: Hervdana Saegrund
 	-- {item:7810} Vial of Purest Water · {npc:258043} Norric Lochthane

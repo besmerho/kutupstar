@@ -81,7 +81,6 @@ return {
 	["The {area:102}"] = "{area:102}",
 	-- {npc:268992} Zimmix Sputterspark · {item:277957} Primitive Key
 	-- plural, as words: Stolen Shipments = {item:277953} Stolen Shipment · Bloodscalp Berserkers = {npc:597} Bloodscalp Berserker
-	-- was: ["North along the coast to the ruins on the hill: the last two tablets lie there. {npc:268992}, a goblin, is caged beside the third tablet: any Bloodscalp can drop his {item:277957}, then lead him out of the ruins. The Stolen Shipments lie at the ruins' east edge. Pick up Green Hills pages as they drop.\nCareful: the Bloodscalp Berserkers, Headhunters and Witch Doctors (36-37) hold the ruins' core: pull them one at a time."] = "Nach Norden die Küste entlang zu den Ruinen auf dem Hügel: Dort liegen die letzten beiden Tafeln. {npc:268992}, ein Goblin, sitzt neben der dritten Tafel in einem Käfig: Jeder Bloodscalp kann seinen {item:277957} fallen lassen; führ ihn dann aus den Ruinen. Die Gestohlenen Lieferungen liegen am Ostrand der Ruinen. Sammle Green-Hills-Seiten ein, wenn sie fallen.\nVorsicht: Die Berserker, Kopfjäger und Hexendoktoren der Bloodscalp (36-37) halten das Zentrum der Ruinen: Pull sie einzeln."
 	["North along the coast to the ruins on the hill: the last two tablets lie there. {npc:268992}, a goblin, is caged beside the third tablet: any Bloodscalp can drop his {item:277957}. The Stolen Shipments lie at the ruins' east edge. Pick up Green Hills pages as they drop.\nCareful: the Bloodscalp Berserkers, Headhunters and Witch Doctors (36-37) hold the ruins' core: pull them one at a time."] = "Kıyı boyunca kuzeye, tepedeki harabelere: son iki tablet orada. Bir goblin olan {npc:268992}, üçüncü tabletin yanında kafeste: {item:277957} eşyasını herhangi bir Bloodscalp düşürebilir. Stolen Shipment eşyaları harabelerin doğu kenarında. Düştükçe Green Hills sayfalarını topla.\nDikkat: Bloodscalp Berserker, Headhunter ve Witch Doctor yaratıkları (36-37) harabelerin ortasını tutuyor: tek tek çek.",
 	-- {npc:268992} Zimmix Sputterspark
 	["{npc:268992}, in his cage beside the third tablet"] = "{npc:268992}, üçüncü tabletin yanındaki kafesinde",
@@ -134,7 +133,7 @@ return {
 	["Snapjaw Crocolisks"] = "Snapjaw Crocolisk yaratıkları",
 	-- {area:35} Booty Bay
 	-- plural, as words: Snapjaw Crocolisks = {npc:1152} Snapjaw Crocolisk
-	["Snapjaw Crocolisks bask along the river in the middle of the jungle, on the way south to {area:35}."] = "Snapjaw Crocolisk yaratıkları, güneye {area:35} limanına giderken ormanın ortasındaki nehir boyunca güneşleniyor.",
+	["Snapjaw Crocolisks bask along the river in the middle of the jungle, on the way south to {area:35}. Then hearth back to {area:35}: the hearthstone is still bound there from the first loop."] = "Snapjaw Crocolisk'ler, güneye, {area:35} kasabasına giderken ormanın ortasındaki nehir boyunca güneşlenir. Sonra Hearthstone ile {area:35} kasabasına dön: Hearthstone ilk turdan beri hâlâ orada bağlı.",
 
 	-- Step 21: Tokal
 	-- {npc:215643} Tokal · {object:56910} Salty Sailor Tavern · {item:4600} Cherry Grog · {npc:2832} Nixxrax Fillamug

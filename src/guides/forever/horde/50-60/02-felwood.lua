@@ -39,8 +39,7 @@ return {
 
 	-- Step 8: Scarlet forward camp
 	["Scarlet forward camp"] = "Scarlet ileri kampı",
-	-- {area:152} Bulwark · {zone:1422} Western Plaguelands · {area:199} Felstone Field · {area:200} Dalson's Tears · {item:12814} Flame in a Bottle
-	["From the {area:152}, follow the road east into the {zone:1422}. The Scarlet Crusade's tents stand just past Felstone Farm, between {area:199} and {area:200}. Torch the command tent with the {item:12814} and plant the Scourge banner. Careful: the Scarlets around the tents reach 54 and the Invokers cast: come in from the side nearest the command tent and leave the others be."] = "{area:152} yöresinden yolu doğuya, {zone:1422} bölgesine izle. Scarlet Crusade çadırları Felstone Farm'ın hemen ötesinde, {area:199} ile {area:200} arasında duruyor. Komuta çadırını {item:12814} ile ateşe verip Scourge sancağını dik. Dikkat: çadırların çevresindeki Scarlet'ler 54'e kadar çıkar ve Invoker'lar büyü yapar: komuta çadırına en yakın taraftan gir, diğerlerine dokunma.",
+	["The Scarlets around the tents reach level 54, and the Invokers are casters."] = "Çadırların çevresindeki Scarlet'ler 54. seviyeye kadar çıkar, Invoker'lar büyü yapar.",
 
 	-- Step 9: Bulwark
 	-- {area:152} Bulwark
@@ -61,10 +60,10 @@ return {
 	["The middle of {zone:1454}"] = "{zone:1454} şehrinin ortası",
 
 	-- Step 14: Jes'rimon
-	-- {npc:8659} Jes'rimon
-	["{npc:8659} takes the ravasaur claws from Un'Goro; he stands at the top of a tower in the Drag."] = "{npc:8659}, Un'Goro'dan gelen ravasaur pençelerini alır. Drag'da bir kulenin tepesinde duruyor.",
-	-- {npc:8659} Jes'rimon
-	["{npc:8659}, at the top of a tower in the Drag"] = "{npc:8659}, Drag'da bir kulenin tepesinde",
+	-- {npc:8659} Jes'rimon · {object:172959} The Drag
+	["{npc:8659} takes the ravasaur claws from Un'Goro; he is in {object:172959}, upstairs in one of its tallest buildings."] = "{npc:8659} Un'Goro'dan getirilen ravasaur pençelerini alır. {object:172959} içinde, en yüksek binalarından birinin üst katında.",
+	-- {npc:8659} Jes'rimon · {object:172959} The Drag
+	["{npc:8659}, upstairs in {object:172959}"] = "{npc:8659}, {object:172959} içinde, üst katta",
 
 	-- Step 15: Fly to Valormok
 	-- {area:1237} Valormok
@@ -93,8 +92,8 @@ return {
 	-- Step 19: Makrinni Burrowers
 	-- plural, as words: Makrinni Burrowers = {npc:247470} Makrinni Burrower
 	["Makrinni Burrowers"] = "Makrinni Burrower yaratıkları",
-	-- plural, as words: Makrinni Burrowers = {npc:247470} Makrinni Burrower · Highborne Treasure Fragments = {item:246684} Highborne Treasure Fragment
-	["The Makrinni Burrowers (50-51) dig in the sands just east of the ruins, on the way north-east; they and the buried caches there give up the Highborne Treasure Fragments."] = "Makrinni Burrower yaratıkları (50-51) harabelerin hemen doğusunda, kuzeydoğuya giden yolda kumları kazıyor. Onlardan ve oradaki gömülü sandıklardan Highborne Treasure Fragment parçaları çıkar.",
+	-- plural, as words: Makrinni Burrowers = {npc:247470} Makrinni Burrower
+	["The Makrinni Burrowers (50-51) and the buried caches on these sands also give fragments."] = "Bu kumlardaki Makrinni Burrower'lar (50-51) ve gömülü zulalar da parça verir.",
 
 	-- Step 20: Ekkal
 	-- {zone:1447} Azshara · {npc:235903} Ekkal
@@ -118,7 +117,8 @@ return {
 	-- {npc:8578} Magus Rimtori
 	["{npc:8578}'s camp"] = "{npc:8578} kampı",
 	-- {object:151286} Kaldorei Tome of Summoning
-	["Rimtori's camp is at the east end of the base camp. Read the {object:151286} there: on Forever the Sin'dorei Tome beside it then asks for the seals of the camp's three officers."] = "Rimtori'nin kampı ana kampın doğu ucunda. Oradaki {object:151286} kitabını oku: Forever'da yanındaki Sin'dorei Tome sonra kampın üç subayının mühürlerini ister.",
+	-- was: ["Rimtori's camp is at the east end of the base camp. Read the {object:151286} there: on Forever the Sin'dorei Tome beside it then asks for the seals of the camp's three officers."] = "Rimtoris Lager ist am Ostende des Stützpunkts. Lies dort {object:151286}: Auf Forever verlangt der Sin'dorei-Foliant daneben dann die Siegel der drei Offiziere des Lagers."
+	["Rimtori's camp is at the east end of the base camp. On Forever the Sin'dorei Tome beside the {object:151286} then asks for the seals of the camp's three officers."] = "Rimtori'nin kampı ana kampın doğu ucunda. Forever'da {object:151286} yanındaki Sin'dorei Tome sonra kampın üç subayının mühürlerini ister.",
 
 	-- Step 24: Seals of the Sin'dorei
 	-- {npc:247006} Lieutenant Suncrest · {npc:247013} Ranger Lydrea · {npc:246991} Magister Hawkhelm · {npc:250023} Blackmaw Thrall
@@ -131,8 +131,10 @@ return {
 	["{item:246722}, from {npc:247013}"] = "{item:246722}, kaynak: {npc:247013}",
 
 	-- Step 25: Magus Rimtori
-	-- {npc:8578} Magus Rimtori
-	["Back to the Sin'dorei Tome: hand in the seals, then use it to call {npc:8578}.\nCareful: Rimtori is level 55, and which crystal is linked to him is random: each of the other two summons a hostile infernal instead. Start at full health."] = "Sin'dorei Tome'a dön: mühürleri teslim edip {npc:8578} yaratığını çağırmak için kullan.\nDikkat: Rimtori seviye 55 ve ona bağlı kristal rastgele: diğer ikisi onun yerine düşman bir infernal çağırır. Canın tamken başla.",
+	-- {quest:91500} An Explosive Gambit · {quest:91497} Seals of the Sin'dorei
+	["{quest:91500} gives the {quest:91497}. Rimtori does not come from the Tome: the {quest:91497}, used beside one of the camp's tall crystals, blow it up and draw her. Which crystal is linked to her is random: each of the other two summons a hostile infernal instead. She is level 55."] = "{quest:91500}, {quest:91497} eşyasını verir. Rimtori Tome'dan gelmez: kampın uzun kristallerinden birinin yanında kullanılan {quest:91497} kristali patlatıp Rimtori'yi çeker. Hangi kristalin Rimtori'ye bağlı olduğu rastgele: diğer ikisinin her biri bunun yerine düşman bir infernal çağırır. Rimtori seviye 55.",
+	-- {quest:91497} Seals of the Sin'dorei · {npc:8578} Magus Rimtori
+	["Use the {quest:91497} from your bags beside a crystal: {npc:8578} (55) comes to the explosion and drops her head"] = "Çantandaki {quest:91497} eşyasını bir kristalin yanında kullan: patlamaya {npc:8578} (55) gelir, kafasını düşürür",
 	-- {quest:91538} Sin'dorei Tome of Summoning · {npc:8587} Jediga · {area:1237} Valormok
 	["{quest:91538}: for {npc:8587} in {area:1237}"] = "{quest:91538}: {area:1237} kampındaki {npc:8587} için",
 
@@ -183,8 +185,8 @@ return {
 	["{area:1237} flight master"] = "{area:1237} uçuş ustası",
 
 	-- Step 36: Belgrom Rockmaul
-	-- {npc:4485} Belgrom Rockmaul · {object:172958} Valley of Honor · {npc:3326} Zevrost · {object:172960} Cleft of Shadow · {npc:8659} Jes'rimon
-	["{npc:4485} is in the {object:172958}, {npc:3326} in the {object:172960} and {npc:8659} at the top of a tower in the Drag."] = "{npc:4485} {object:172958} içinde, {npc:3326} {object:172960} içinde, {npc:8659} de Drag'da bir kulenin tepesinde.",
+	-- {npc:4485} Belgrom Rockmaul · {object:172958} Valley of Honor · {npc:3326} Zevrost · {object:172960} Cleft of Shadow · {npc:8659} Jes'rimon · {object:172959} The Drag
+	["{npc:4485} is in the {object:172958}, {npc:3326} in the {object:172960}, and {npc:8659} in {object:172959}, upstairs in one of its tallest buildings."] = "{npc:4485}, {object:172958} içinde, {npc:3326}, {object:172960} içinde, {npc:8659} de {object:172959} içinde, en yüksek binalarından birinin üst katında.",
 	-- {npc:3326} Zevrost · {object:172960} Cleft of Shadow
 	["{npc:3326}, the {object:172960}"] = "{npc:3326}, {object:172960}",
 	-- {npc:8659} Jes'rimon · {npc:8587} Jediga
@@ -249,17 +251,17 @@ return {
 	["The {object:661778} stands just south of the vale, by the road north: its bauble starts a quest for {npc:9996} at {area:1997}."] = "{object:661778}, vadinin hemen güneyinde, kuzeye giden yolun yanında duruyor: süsü {area:1997} karakolundaki {npc:9996} için bir görev başlatır.",
 
 	-- Step 51: Irontree Woods
-	-- {area:1767} Irontree Woods · {item:11503} Blood Amber · {npc:10920} Kelek Skykeeper
-	-- plural, as words: Warpwood Moss Flayers = {npc:7100} Warpwood Moss Flayer · Felpaw Ravagers = {npc:8961} Felpaw Ravager
-	-- was: ["Follow the road north-east to {area:1767}. The Warpwood Moss Flayers and Shredders on the east side of the woods each carry a {item:11503}; Angerclaw Grizzlies and Felpaw Ravagers roam the same woods for Talo."] = "Folge der Straße nach Nordosten zum {area:1767}. Die Wucherborkenschinder und -schredder auf der Ostseite des Waldes tragen je einen {item:11503}; Wutklauengrizzlys und Teufelspfotenverheerer streifen für Talo durch denselben Wald."
-	["Follow the road north-east to {area:1767}. The Warpwood Moss Flayers and Shredders on the east side of the woods each carry a {item:11503}; Angerclaw Grizzlies and Felpaw Ravagers roam the same woods for Talo, and their organs are {npc:10920}'s."] = "Yolu kuzeydoğuya, {area:1767} ormanına izle. Ormanın doğu yanındaki Warpwood Moss Flayer ve Shredder yaratıklarının her birinde {item:11503} var. Talo için Angerclaw Grizzly ve Felpaw Ravager yaratıkları aynı ormanda dolaşıyor, organları da {npc:10920} için.",
+	-- {area:1767} Irontree Woods · {npc:10920} Kelek Skykeeper · {npc:9529} Maybess Riverbreeze · {item:11503} Blood Amber · {area:1768} Irontree Cavern
+	-- plural, as words: Felpaw Ravagers = {npc:8961} Felpaw Ravager
+	["Follow the road north-east to {area:1767}: Angerclaw Grizzlies and Felpaw Ravagers roam the woods for Talo, and their organs are {npc:10920}'s. {npc:9529}'s {item:11503} comes from the Warpwood elementals inside {area:1768}, next."] = "Yolu kuzeydoğuya, {area:1767} ormanına izle: Talo için Angerclaw Grizzly ve Felpaw Ravager'lar ormanda dolaşır, organları da {npc:10920} için. {npc:9529} adlı NPC'nin {item:11503} eşyası sıradaki {area:1768} mağarasındaki Warpwood elementallerinden çıkar.",
 	-- {item:277958} Putrescent Bear Organs
 	["{item:277958}, from the Angerclaw bears"] = "{item:277958}, Angerclaw ayılarından",
 	-- {item:277959} Putrescent Wolf Organs
 	["{item:277959}, from the Felpaw wolves"] = "{item:277959}, Felpaw kurtlarından",
 
 	-- Step 52: Irontree Woods
-	["Below ground"] = "Yer altında",
+	-- {area:1768} Irontree Cavern
+	["Below ground: from the Warpwood elementals inside {area:1768}"] = "Yer altında: {area:1768} mağarasındaki Warpwood elementallerinden",
 
 	-- Step 53: Meilosh
 	-- {npc:11557} Meilosh · {zone:1448} Felwood · {quest:6031} Runecloth · {area:1769} Timbermaw Hold

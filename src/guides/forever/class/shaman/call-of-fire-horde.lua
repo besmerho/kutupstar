@@ -79,7 +79,7 @@ return {
 	-- {object:61934} Brazier of the Dormant Flame
 	["The {object:61934}"] = "{object:61934}",
 	-- {object:61934} Brazier of the Dormant Flame · {item:277329} Torch of Eternal Flame
-	["Click the {object:61934} on the plateau with the torch in your bags to place the ember, then click it a second time: the next quest does not open by itself. It gives you the lit {item:277329}."] = "Közü yerleştirmek için meşale çantandayken platodaki {object:61934} mangalına tıkla, sonra ikinci kez tıkla: sonraki görev kendiliğinden açılmaz. Sana yanan {item:277329} verir.",
+	["The {object:61934} on the plateau takes the ember with the torch in the bags. The next quest, the lit {item:277329}, does not open by itself: it takes a second click."] = "Yaylanın üstündeki {object:61934} çantada meşale varken közü alır. Sonraki görev, yanan {item:277329}, kendiliğinden açılmaz: ikinci bir tıklama ister.",
 
 	-- Step 16: Kranal Fiss
 	-- {npc:5907} Kranal Fiss · {item:5176} Fire Totem
@@ -113,8 +113,8 @@ return {
 	-- Step 22: The Eternal Flame
 	-- {object:148418} Eternal Flame
 	["The {object:148418}"] = "{object:148418}",
-	-- {npc:268592} Olariaan Swiftburn · {npc:268762} Brazier of Offering · {object:148418} Eternal Flame · {npc:268679} Brazier of Eternal Flame · {npc:252382} Sessaria Skystride · {area:16638} Valanaar
-	["Back to {npc:268592}. Accept the last quest, then wait by the {npc:268762} while he performs the ritual; when the fire spirits light the {object:148418}, hold the torch to it. From then you have six minutes: carry the flame straight to the {npc:268679} beside {npc:252382} in {area:16638}, with no detours or fights. Timer out? Abandon the quest and take it again from {npc:268592}."] = "{npc:268592} yanına dön. Son görevi kabul et, sonra o ritüeli yaparken {npc:268762} yanında bekle. Ateş ruhları {object:148418} alevini yakınca meşaleyi ona tut. O andan itibaren altı dakikan var: alevi sapmadan ve dövüşmeden doğruca {area:16638} kasabasında {npc:252382} yanındaki {npc:268679} mangalına götür. Süre mi bitti? Görevi bırak ve {npc:268592} ile konuşup yeniden al.",
+	-- {object:148418} Eternal Flame · {npc:268679} Brazier of Eternal Flame · {npc:252382} Sessaria Skystride · {area:16638} Valanaar · {npc:268592} Olariaan Swiftburn
+	["Once taken, the {object:148418} lasts six minutes, so the walk to the {npc:268679} beside {npc:252382} in {area:16638} has no room for detours. If it runs out, the quest can be taken again from {npc:268592}."] = "Alındıktan sonra {object:148418} altı dakika sürer, bu yüzden {area:16638} köyünde {npc:252382} yanındaki {npc:268679} mangalına yürürken sapmaya yer yok. Süre biterse görev {npc:268592} adlı NPC'den yeniden alınabilir.",
 	-- {npc:268679} Brazier of Eternal Flame · {area:16638} Valanaar
 	["the ritual, then the {npc:268679} in {area:16638}"] = "Ritüel, sonra {area:16638} kasabasındaki {npc:268679}",
 

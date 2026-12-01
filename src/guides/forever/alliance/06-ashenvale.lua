@@ -4,8 +4,8 @@
 -- "bölgesine", "görevini", "ile" gibi bir sözcük kullan (docs/STIL.md).
 return {
 	-- Step 1: Kerlonian Evershade
-	-- {area:442} Auberdine · {area:448} Grove of the Ancients · {npc:11218} Kerlonian Evershade · {item:13536} Horn of Awakening · {zone:1439} Darkshore · {npc:11219} Liladris Moonriver · {area:413} Maestra's Post
-	["Back north from the glaive (Druids: south along the road from {area:442}) to the {area:448}, where {npc:11218} sleeps beside Arbal. Take his quest: it gives you the {item:13536}. Use the horn to wake him and lead him south along the road to his bag at the southern edge of {zone:1439}; blow it again whenever he falls asleep. Then go on to {npc:11219} at {area:413}.\nCareful: Scripted ambushes of three mobs each attack along the road."] = "Glaive'den kuzeye dön (Druid'ler: {area:442} köyünden yol boyunca güneye) ve {area:448} içinde Arbal'ın yanında uyuyan {npc:11218} adlı NPC'ye git. Görevini al: sana {item:13536} verir. Boruyla onu uyandır ve yol boyunca güneye, {zone:1439} bölgesinin güney kenarındaki çantasına götür. Her uyuyakaldığında boruyu yeniden öttür. Sonra {area:413} karakolundaki {npc:11219} yanına devam et.\nDikkat: Yol boyunca üçer yaratıklık senaryolu pusular saldırır.",
+	-- {npc:11218} Kerlonian Evershade · {area:448} Grove of the Ancients · {area:442} Auberdine · {item:13536} Horn of Awakening · {zone:1439} Darkshore
+	["{npc:11218} sleeps beside Arbal at the {area:448}, back north from the glaive (Druids: south along the road from {area:442}). His quest gives the {item:13536}, which wakes him, and he falls asleep again on the way south to his bag at the southern edge of {zone:1439}.\nCareful: Scripted ambushes of three mobs each attack along the road."] = "{npc:11218}, dev kılıcın kuzeyine dönünce {area:448} içinde Arbal'ın yanında uyuyor (Druid'ler: {area:442} kasabasından yol boyunca güneye). Görevi onu uyandıran {item:13536} eşyasını verir. {zone:1439} bölgesinin güney ucundaki çantasına giderken yolda yeniden uyuyakalır.\nDikkat: yol boyunca üçer yaratıklık senaryolu pusular saldırır.",
 	-- {npc:11218} Kerlonian Evershade · {zone:1439} Darkshore · {npc:11219} Liladris Moonriver · {area:413} Maestra's Post
 	["Escort {npc:11218} south along the road to his bag at the southern edge of {zone:1439}, then go on to {npc:11219} at {area:413}."] = "{npc:11218} adlı NPC'yi yol boyunca güneye, {zone:1439} bölgesinin güney kenarındaki çantasına kadar koru, sonra {area:413} karakolundaki {npc:11219} yanına devam et.",
 
@@ -19,7 +19,6 @@ return {
 
 	-- Step 6: Astranaar
 	-- {area:413} Maestra's Post · {npc:3845} Shindrell Swiftfire · {npc:4079} Sentinel Thenysil · {npc:3996} Faldreas Goeth'Shael · {npc:3691} Raene Wolfrunner · {npc:3894} Pelturas Whitemoon
-	-- was: ["The road from {area:413} comes in by the flight master: {npc:3845} and {npc:4079} stand there, {npc:3691} in the inn, {npc:3894} inside the building beyond it."] = "Die Straße von {area:413} kommt beim Flugmeister an: {npc:3845} und {npc:4079} stehen dort, {npc:3691} im Gasthaus, {npc:3894} im Gebäude dahinter."
 	["The road from {area:413} comes in by the flight master: {npc:3845} and {npc:4079} stand there, {npc:3996} just east of them, {npc:3691} in the inn, {npc:3894} inside the building beyond it."] = "{area:413} karakolundan gelen yol uçuş ustasının yanından girer: {npc:3845} ve {npc:4079} orada, {npc:3996} onların hemen doğusunda, {npc:3691} handa, {npc:3894} hanın ötesindeki binanın içinde duruyor.",
 	-- {npc:3996} Faldreas Goeth'Shael · {npc:3994} Keeper Albagorm · {area:467} Stonetalon Peak
 	["{npc:3996}: for {npc:3994} at {area:467}, at the end of the Stonetalon trip"] = "{npc:3996}: Stonetalon yolculuğunun sonunda, {area:467} zirvesindeki {npc:3994} için",
@@ -55,14 +54,12 @@ return {
 
 	-- Step 12: Teronis' Corpse
 	-- {area:441} Lake Falathim · {item:5463} Glowing Gem
-	-- was: ["Head west to the shore of {area:441}. Teronis lies among the Saltspittle murlocs; any murloc can drop the {item:5463}."] = "Geh nach Westen zum Ufer des {area:441}. Teronis liegt zwischen den Salzspuckmurlocs; jeder Murloc kann {item:5463} fallen lassen."
 	["North again to the shore of {area:441}. Teronis lies among the Saltspittle murlocs; any murloc can drop the {item:5463}."] = "Yine kuzeye, {area:441} gölünün kıyısına git. Teronis, Saltspittle murloclarının arasında yatıyor. Herhangi bir murloc {item:5463} düşürebilir.",
 
 	-- Step 13: Maestra's Post
 	-- {area:413} Maestra's Post
 	["North-east from the lake to {area:413}."] = "Gölden kuzeydoğuya, {area:413} karakoluna git.",
 	-- {npc:3663} Delgren the Purifier · {zone:1440} Ashenvale
-	-- was: ["{npc:3663}: its circles are for your next {zone:1440} visit, at about 28"] = "{npc:3663}: Seine Kreise sind für deinen nächsten Besuch im {zone:1440}, bei etwa Stufe 28"
 	["{npc:3663}: its circles are for your next {zone:1440} visit, at about 30"] = "{npc:3663}: çemberleri, yaklaşık 30. seviyedeki bir sonraki {zone:1440} ziyaretin için",
 
 	-- Step 14: The Zoram Strand
@@ -168,7 +165,7 @@ return {
 	-- Step 34: Mystral Lake
 	-- {npc:3885} Sentinel Velene Starstrike · {area:420} Silverwind Refuge · {area:421} Mystral Lake · {npc:12759} Tideress
 	-- plural, as words: Befouled Water Elementals = {npc:3917} Befouled Water Elemental
-	["{npc:3885} stands at the {area:420} on the east shore of {area:421}. Befouled Water Elementals (23-25) wade in the lake.\nCareful: {npc:12759}, a level 27 water elemental, walks the lake's west shore among them: leave it be."] = "{npc:3885}, {area:421} gölünün doğu kıyısındaki {area:420} sığınağında duruyor. Gölde Befouled Water Elemental yaratıkları (23-25) dolaşıyor.\nDikkat: seviye 27 bir su elementali olan {npc:12759}, aralarında gölün batı kıyısında yürüyor: ona dokunma.",
+	["{npc:3885} is at the {area:420} on the east shore of {area:421}, where Befouled Water Elementals (23-25) wade. {npc:12759}, a level 27 water elemental, walks the west shore among them."] = "{npc:3885}, {area:421} gölünün doğu kıyısındaki {area:420} içinde. Befouled Water Elemental'lar (23-25) orada suda yürür. Seviye 27 bir su elementali olan {npc:12759} aralarında, batı kıyısında dolaşır.",
 	["Underwater"] = "Su altında",
 	-- {item:5456} Divining Scroll
 	-- plural, as words: Intact Elemental Bracers = {item:12220} Intact Elemental Bracer
@@ -256,7 +253,6 @@ return {
 
 	-- Step 47: Ormer Ironbraid
 	-- {npc:1078} Ormer Ironbraid · {zone:1437} Wetlands
-	-- was: ["{npc:1078}: the bigger raptors in the valley west of the dig are for your next {zone:1437} visit, at about 27"] = "{npc:1078}: Die größeren Raptoren im Tal westlich der Ausgrabung sind für deinen nächsten Besuch im {zone:1437}, bei etwa Stufe 27"
 	["{npc:1078}: the bigger raptors in the valley west of the dig are for your next {zone:1437} visit, at about 29"] = "{npc:1078}: kazı alanının batısındaki vadideki büyük raptor'lar yaklaşık 29. seviyedeki bir sonraki {zone:1437} ziyaretin için",
 
 	-- Step 48: The Green Belt
@@ -336,7 +332,6 @@ return {
 
 	-- Step 61: Baros Alexston
 	-- {object:28027} Dwarven District · {object:2098} Cathedral Square · {npc:1646} Baros Alexston · {zone:1432} Loch Modan
-	-- was: ["The tram comes in at the {object:28027}; walk west to the {object:2098}: {npc:1646} stands at its east side. (The route hands his letter in at the end of 03-loch-modan; this is for a character still carrying it.)"] = "Die Tiefenbahn kommt im {object:28027} an; geh nach Westen zum {object:2098}: {npc:1646} steht an dessen Ostseite. (Die Route gibt seinen Brief am Ende von 03-loch-modan ab; dies ist für einen Charakter, der ihn noch bei sich hat.)"
 	["The tram comes in at the {object:28027}; walk west to the {object:2098}: {npc:1646} stands at its east side. (The route hands his letter in at the end of the {zone:1432} guide; this is for a character still carrying it.)"] = "Tren {object:28027} semtine varıyor. Batıya, {object:2098} meydanına yürü: {npc:1646} meydanın doğu tarafında duruyor. (Rota mektubunu {zone:1432} rehberinin sonunda teslim eder. Bu, mektubu hâlâ taşıyan bir karakter için.)",
 	-- {npc:1646} Baros Alexston · {area:442} Auberdine
 	["{npc:1646}: Thundris' letter from {area:442}"] = "{npc:1646}: {area:442} kasabasından Thundris'in mektubu",

@@ -14,7 +14,8 @@ return {
 
 	-- Step 2: Agent Kearnen
 	-- {npc:7053} Klaven Mortwake · {zone:1436} Westfall · {zone:1431} Duskwood · {item:8046} Kearnen's Journal
-	["Kearnen hides stealthed against the west side of a big tree with two small trees in front of it, just north of {npc:7053}'s Defias tower in the far east of {zone:1436}, by the {zone:1431} border. Read {item:8046} for the tower's layout if you like."] = "Kearnen, {zone:1436} bölgesinin en doğusunda, {zone:1431} sınırının yanında, {npc:7053} Defias kulesinin hemen kuzeyinde, önünde iki küçük ağaç olan büyük bir ağacın batı yüzüne yaslanmış gizlenerek saklanıyor. İstersen kulenin planı için {item:8046} oku.",
+	-- was: ["Kearnen hides stealthed against the west side of a big tree with two small trees in front of it, just north of {npc:7053}'s Defias tower in the far east of {zone:1436}, by the {zone:1431} border. Read {item:8046} for the tower's layout if you like."] = "Kearnen versteckt sich getarnt an der Westseite eines großen Baums mit zwei kleinen Bäumen davor, nördlich des Defias-Turms von {npc:7053} im äußersten Osten von {zone:1436}, an der Grenze zu {zone:1431}. Lies {item:8046} für den Grundriss des Turms, wenn du magst."
+	["Kearnen hides stealthed against the west side of a big tree with two small trees in front of it, just north of {npc:7053}'s Defias tower in the far east of {zone:1436}, by the {zone:1431} border. {item:8046} describes the tower's layout."] = "Kearnen, {zone:1436} bölgesinin en doğusunda, {zone:1431} sınırının yanında, {npc:7053} adlı NPC'nin Defias kulesinin hemen kuzeyinde, önünde iki küçük ağaç olan büyük bir ağacın batı yüzüne yaslanmış, gizlenerek saklanıyor. {item:8046} kulenin planını anlatır.",
 
 	-- Step 3: Klaven's Tower, with a group
 	-- {quest:2359} Klaven's Tower
@@ -36,7 +37,7 @@ return {
 
 	-- Step 5: Master Mathias Shaw
 	-- {zone:1453} Stormwind · {item:7676} Thistle Tea · {spell:8681} Instant Poison · {item:2928} Dust of Decay · {item:3371} Empty Vial · {npc:1325} Jasper Fel · {npc:1326} Sloan McCoy · {object:2100} Old Town
-	["Head north through Elwynn to {zone:1453}; Mathias Shaw is upstairs in SI:7. He teaches Poisons and gives you the {item:7676} recipe. Poisons are made, not bought: each batch of {spell:8681} takes a {item:2928} and an {item:3371}, which {npc:1325} and {npc:1326} sell in {object:2100} next to SI:7. Buy a stack of each, open Poisons from your spellbook to make them, then use a poison on your weapon."] = "Elwynn içinden kuzeye, {zone:1453} şehrine git. Mathias Shaw, SI:7'nin üst katında. Poisons öğretir ve sana {item:7676} tarifini verir. Zehirler satın alınmaz, yapılır: her {spell:8681} partisi bir {item:2928} ve bir {item:3371} ister. Bunları {object:2100} semtinde SI:7'nin yanında {npc:1325} ve {npc:1326} satıyor. Her birinden bir yığın al, yapmak için büyü kitabından Poisons'ı aç, sonra silahına bir zehir sür.",
+	["Mathias Shaw is upstairs in SI:7, north through Elwynn in {zone:1453}. He teaches Poisons and gives the {item:7676} recipe. Poisons are made, not bought: each batch of {spell:8681} takes a {item:2928} and an {item:3371}, which {npc:1325} and {npc:1326} sell in {object:2100} next to SI:7. A poison from the Poisons window then goes on the weapon."] = "Mathias Shaw, {zone:1453} şehrinde, Elwynn'den kuzeye geçince SI:7'nin üst katında. Poisons öğretir ve {item:7676} tarifini verir. Zehirler satın alınmaz, yapılır: her {spell:8681} partisi bir {item:2928} ve bir {item:3371} ister. Bunları {object:2100} kesiminde SI:7'nin yanında {npc:1325} ve {npc:1326} satar. Sonra Poisons penceresinden yapılan zehir silaha sürülür.",
 	-- {npc:332} Master Mathias Shaw
 	["{npc:332}: Poisons"] = "{npc:332}: Poisons",
 

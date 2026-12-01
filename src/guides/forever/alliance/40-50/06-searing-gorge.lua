@@ -32,7 +32,7 @@ return {
 
 	-- Step 7: Dorius Stonetender
 	-- {area:247} Grimesilt Dig Site · {area:1959} Dustfire Valley · {object:175704} Singed Letter
-	["Dorius stands by the road beside the {area:247}. Escort him north-east to {area:1959} and keep him alive; when it is over, read the {object:175704} he leaves on the road."] = "Dorius, {area:247} yanında yolun kenarında duruyor. Onu kuzeydoğuya, {area:1959} vadisine kadar koru ve hayatta tut. Bitince yolda bıraktığı {object:175704} nesnesini oku.",
+	["Dorius stands by the road beside the {area:247}. The escort runs north-east to {area:1959}, and the {object:175704} he leaves on the road takes the hand-in."] = "Dorius, {area:247} kazı alanının yanında yol kenarında duruyor. Eskort kuzeydoğuya, {area:1959} vadisine gider. Yolda bıraktığı {object:175704} teslimi alır.",
 	-- {npc:8256} Curator Thorius · {zone:1455} Ironforge
 	["For {npc:8256} in {zone:1455}, at the end of this guide"] = "Bu rehberin sonunda {zone:1455} şehrindeki {npc:8256} için",
 
@@ -134,9 +134,8 @@ return {
 	-- Step 37: Sentry Braziers
 	-- plural, as words: Sentry Braziers = {object:149025} Sentry Brazier
 	["Sentry Braziers"] = "Sentry Brazier nesneleri",
-	-- {object:149047} Torch of Retribution
 	-- plural, as words: Sentry Braziers = {object:149025} Sentry Brazier
-	["Carry the {object:149047} south along the rim of the Cauldron and light the four Sentry Braziers, from the south-west round to the south-east."] = "{object:149047} nesnesini Cauldron'un kenarı boyunca güneye taşı ve dört Sentry Brazier nesnesini güneybatıdan güneydoğuya doğru yak.",
+	["The four Sentry Braziers sit along the rim of the Cauldron, from the south-west round to the south-east."] = "Dört Sentry Brazier, Cauldron'ın kenarı boyunca güneybatıdan güneydoğuya kadar dizili.",
 
 	-- Step 38: Level 48.98
 	["Level 48.98"] = "Seviye 48.98",

@@ -97,8 +97,8 @@ return {
 	["the {object:654925} on the ground beside her"] = "onun yanında yerde duran {object:654925}",
 
 	-- Step 19: Call of Earth
-	-- {npc:5887} Canaga Earthcaller · {area:639} Spirit Rock · {item:6635} Earth Sapta · {npc:5891} Minor Manifestation of Earth · {item:6656} Rough Quartz
-	["{npc:5887} stands outside the Den. {area:639} is the hill just south of it: drink the {item:6635} there to see the {npc:5891}, then take the {item:6656} back to {npc:5887}."] = "{npc:5887}, Den mağarasının dışında duruyor. {area:639} onun hemen güneyindeki tepe: {npc:5891} yaratığını görmek için orada {item:6635} iç, sonra {item:6656} eşyasını {npc:5887} adlı NPC'ye geri götür.",
+	-- {item:6635} Earth Sapta · {npc:5891} Minor Manifestation of Earth · {area:639} Spirit Rock
+	["Only the {item:6635} shows the {npc:5891} on {area:639}."] = "{area:639} kayasındaki {npc:5891} yaratığını yalnız {item:6635} gösterir.",
 	-- {npc:5891} Minor Manifestation of Earth · {area:639} Spirit Rock
 	["{npc:5891}, on {area:639}"] = "{npc:5891}, {area:639} tepesinde",
 	-- {npc:5887} Canaga Earthcaller · {npc:5873} Stoneskin Totem · {item:5175} Earth Totem
@@ -121,7 +121,6 @@ return {
 	-- {npc:265809} Brakk
 	["{npc:265809}'s campfire"] = "{npc:265809} kamp ateşi",
 	-- {npc:265809} Brakk · {area:362} Razor Hill · {spell:1229451} Boosted Rest · {area:367} Sen'jin Village · {zone:1454} Orgrimmar
-	-- was: ["{npc:265809} camps just south of {area:362}. Sit by his campfire (/sit) until the Boosted Rest buff appears. With a profession learned, {npc:265809} also offers its Camping 101, which its trainer takes: in {area:362} or in {zone:1454} at the start of the next guide."] = "{npc:265809} lagert direkt südlich von {area:362}. Setz dich an sein Lagerfeuer (/sit), bis der Buff Verbesserter Ruhebonus erscheint. Wenn du einen Beruf gelernt hast, bietet {npc:265809} auch sein Camping 101 an, das sein Lehrer abnimmt: in {area:362} oder in {zone:1454} am Anfang des nächsten Guides."
 	["{npc:265809} camps just south of {area:362}. Sit by his campfire (/sit) until the {spell:1229451} buff appears. With a profession learned, {npc:265809} also offers its Camping 101, which its trainer takes: in {area:362}, by {area:367} for fishing, or in {zone:1454} at the start of the next guide."] = "{npc:265809}, {area:362} kasabasının hemen güneyinde kamp kurmuş. {spell:1229451} güçlendirmesi gelene dek kamp ateşinin yanında otur (/sit). Bir meslek öğrendiysen {npc:265809} o mesleğin Camping 101 görevini de verir. Görevi mesleğin eğitmeni teslim alır: {area:362} kasabasında, fishing için {area:367} köyünün yanında ya da sonraki rehberin başında {zone:1454} şehrinde.",
 
 	-- Step 23: Camping 101: Mining
@@ -261,7 +260,6 @@ return {
 	-- Step 56: Level 10
 	["Level 10"] = "Seviye 10",
 	-- {area:362} Razor Hill · {quest:96825} This Fruit Could Bite Back
-	-- was: ["Top up here to level 10: {quest:840}, at {area:362}, needs level 10.\nThe prickly pears for {quest:96825} grow by these huts: pick them while you grind."] = "Hol hier Stufe 10 auf: {quest:840} in {area:362} braucht Stufe 10.\nDie Kaktusfeigen für {quest:96825} wachsen bei diesen Hütten: Sammle sie beim Grinden."
 	["Top up here to level 10: your class quest at {area:362} needs level 10.\nThe prickly pears for {quest:96825} grow by these huts: pick them while you grind."] = "Burada seviye 10'a tamamla: {area:362} kasabasındaki sınıf görevin için seviye 10 gerekir.\n{quest:96825} için dikenli incirler bu kulübelerin yanında yetişiyor: kasarken topla.",
 	-- {npc:3111} Razormane Quilboar
 	["grind on {npc:3111}"] = "Kas: {npc:3111}",
@@ -440,7 +438,6 @@ return {
 
 	-- Step 104: Ormak Grimshot
 	-- {zone:1454} Orgrimmar · {area:817} Skull Rock · {npc:3352} Ormak Grimshot · {object:172958} Valley of Honor
-	-- was: ["Follow the road north from {area:362} to {zone:1454}'s main gate, just west of {area:817}. {npc:3352} stands with the hunter trainers in the {object:172958}."] = "Folge der Straße von {area:362} nach Norden zum Haupttor von {zone:1454}, gleich westlich von {area:817}. {npc:3352} steht bei den Jägerlehrern im {object:172958}."
 	["Head to {zone:1454}'s main gate, just west of {area:817}. {npc:3352} stands with the hunter trainers in the {object:172958}."] = "{area:817} kayasının hemen batısındaki {zone:1454} ana kapısına git. {npc:3352}, {object:172958} içinde avcı eğitmenleriyle birlikte duruyor.",
 
 	-- Step 105: Hanashi
@@ -451,7 +448,6 @@ return {
 	-- {zone:1454} Orgrimmar
 	["To {zone:1454}"] = "Git: {zone:1454}",
 	-- {zone:1454} Orgrimmar · {area:817} Skull Rock · {area:379} Far Watch Post · {quest:829} Neeru Fireblade · {zone:1420} Tirisfal Glades · {zone:1421} Silverpine Forest · {zone:1413} The Barrens
-	-- was: ["Follow the road north from {area:379} to {zone:1454}'s main gate. The next guide starts in {zone:1454}: {quest:829} takes the cultists' quest, the trainers teach your new ranks, and the zeppelin leaves from the towers outside the gate for {zone:1420} and {zone:1421}. {zone:1413} come after Silverpine."] = "Folge der Straße von {area:379} nach Norden zum Haupttor von {zone:1454}. Der nächste Guide beginnt in {zone:1454}: {quest:829} nimmt die Quest der Kultisten an, die Lehrer bringen dir deine neuen Ränge bei, und der Zeppelin nach {zone:1420} und {zone:1421} fährt von den Türmen vor dem Tor ab. {zone:1413} kommt nach Silverpine."
 	["Head to {zone:1454}'s main gate, just west of {area:817} (Warriors: north along the road from {area:379}). The next guide starts in {zone:1454}: {quest:829} takes the cultists' quest, the trainers teach your new ranks, and the zeppelin leaves from the towers outside the gate for {zone:1420} and {zone:1421}. {zone:1413} come after Silverpine."] = "{area:817} kayasının hemen batısındaki {zone:1454} ana kapısına git (Warrior'lar: {area:379} karakolundan yol boyunca kuzeye). Sonraki rehber {zone:1454} şehrinde başlıyor: tarikatçıların görevini {quest:829} alır, eğitmenler yeni rütbelerini öğretir, zeplin de kapının dışındaki kulelerden {zone:1420} ve {zone:1421} bölgesine kalkar. {zone:1413} Silverpine'dan sonra gelir.",
 	-- {zone:1454} Orgrimmar · {object:172982} Valley of Strength
 	["{zone:1454}'s {object:172982}"] = "{zone:1454} şehrindeki {object:172982}",

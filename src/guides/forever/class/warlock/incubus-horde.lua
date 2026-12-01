@@ -49,8 +49,8 @@ return {
 	-- Step 9: The Binding: incubus (Orgrimmar)
 	-- {quest:65604} The Binding · {zone:1454} Orgrimmar
 	["{quest:65604}: incubus ({zone:1454})"] = "{quest:65604}: incubus ({zone:1454})",
-	-- {npc:5875} Gan'rul Bloodeye · {item:190232} Withered Scarf
-	["Back to {npc:5875} with the scarf, then use the {item:190232} on the same circle in Neeru's tent and defeat the incubus it calls (level 20, not elite) with your voidwalker tanking. Keep the scarf: {npc:5875} takes it back."] = "Atkıyla {npc:5875} yanına dön, sonra Neeru'nun çadırındaki aynı çemberde {item:190232} kullan ve çağırdığı incubus'u (seviye 20, elit değil) voidwalker'ın tank olurken yen. Atkıyı sakla: {npc:5875} geri alır.",
+	-- {npc:5875} Gan'rul Bloodeye
+	["The incubus is level 20 and not elite. {npc:5875} takes the scarf back afterward."] = "Incubus seviye 20, elit değil. {npc:5875} sonra eşarbı geri alır.",
 	-- {npc:185335} Summoned Incubus
 	["{npc:185335}, at the circle in Neeru's tent"] = "{npc:185335}, Neeru'nun çadırındaki çemberde",
 
@@ -83,8 +83,8 @@ return {
 	-- Step 15: The Binding: incubus (Undercity)
 	-- {quest:65597} The Binding · {zone:1458} Undercity
 	["{quest:65597}: incubus ({zone:1458})"] = "{quest:65597}: incubus ({zone:1458})",
-	-- {npc:5675} Carendin Halgar · {item:190181} Lovers' Hearts
-	["Back to {npc:5675} with the lovers' hearts, then place the {item:190181} on the same circle and defeat the incubus they call (level 20, not elite; it can charm you). Keep the hearts: {npc:5675} takes them back."] = "Âşıkların kalpleriyle {npc:5675} yanına dön, sonra {item:190181} eşyasını aynı çembere koy ve çağırdıkları incubus'u (seviye 20, elit değil, seni etki altına alabilir) yen. Kalpleri sakla: {npc:5675} geri alır.",
+	-- {npc:5675} Carendin Halgar
+	["The incubus is level 20 and not elite, but it can charm you. {npc:5675} takes the hearts back at turn-in."] = "Incubus seviye 20, elit değil, ama seni büyüleyebilir. {npc:5675} teslimde kalpleri geri alır.",
 	-- {npc:185335} Summoned Incubus · {npc:5675} Carendin Halgar
 	["{npc:185335}, at the circle below {npc:5675}"] = "{npc:185335}, {npc:5675} aşağısındaki çemberde",
 }

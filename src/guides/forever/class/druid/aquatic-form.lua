@@ -33,8 +33,8 @@ return {
 	["{item:15882}, from the {object:177790}"] = "{item:15882}, kaynak: {object:177790}",
 
 	-- Step 6: Pendant of the Sea Lion
-	-- {spell:18960} Teleport: Moonglade · {area:2362} Shrine of Remulos · {item:15883} Half Pendant of Aquatic Agility · {zone:1450} Moonglade · {npc:11802} Dendrite Starblaze · {npc:11800} Silva Fil'naveth · {area:2361} Nighthaven · {area:702} Rut'theran Village
-	["Cast {spell:18960}. With both halves in your bags, stand by the {area:2362} on the north-west shore and use the {item:15883} to join them, then cast {spell:18960} again (it works inside {zone:1450}) to land by {npc:11802}. He stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. Afterwards {npc:11800}, in the middle of {area:2361}, flies druids straight to {area:702}."] = "{spell:18960} büyüsünü kullan. İki yarım da çantandayken kuzeybatı kıyısındaki {area:2362} tapınağının yanında dur ve onları birleştirmek için {item:15883} kullan, sonra {npc:11802} yanına inmek için yeniden {spell:18960} kullan ({zone:1450} içinde de çalışır). O, binasının üst katında duruyor: içeriden yukarı çık, ok katları birbirinden ayıramaz. Sonra {area:2361} köyünün ortasındaki {npc:11800}, Druid'leri doğrudan {area:702} köyüne uçurur.",
+	-- {spell:18960} Teleport: Moonglade · {zone:1450} Moonglade · {npc:11802} Dendrite Starblaze · {npc:11800} Silva Fil'naveth · {area:2361} Nighthaven · {area:702} Rut'theran Village
+	["{spell:18960} also works inside {zone:1450} and lands by {npc:11802}, who is upstairs in his building, and the arrow cannot tell the floors apart. {npc:11800}, in the middle of {area:2361}, flies druids straight to {area:702}."] = "{spell:18960}, {zone:1450} içinde de çalışır ve binasının üst katındaki {npc:11802} yanına indirir. Ok katları ayırt edemez. {area:2361} köyünün ortasındaki {npc:11800} Druid'leri doğrudan {area:702} köyüne uçurur.",
 	-- {item:15885} Pendant of the Sea Lion
 	["{item:15885}: join the halves at the shrine"] = "{item:15885}: yarıları tapınakta birleştir",
 
@@ -74,6 +74,6 @@ return {
 	["{item:15882}, from the {object:177844}"] = "{item:15882}, kaynak: {object:177844}",
 
 	-- Step 14: Pendant of the Sea Lion
-	-- {spell:18960} Teleport: Moonglade · {area:2362} Shrine of Remulos · {item:15883} Half Pendant of Aquatic Agility · {zone:1450} Moonglade · {npc:11802} Dendrite Starblaze · {npc:11798} Bunthen Plainswind · {area:1638} Thunder Bluff
-	["Cast {spell:18960}. With both halves in your bags, stand by the {area:2362} on the north-west shore and use the {item:15883} to join them, then cast {spell:18960} again (it works inside {zone:1450}) to land by {npc:11802}. He stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. {npc:11798} flies druids to {area:1638}."] = "{spell:18960} büyüsünü kullan. İki yarım da çantandayken kuzeybatı kıyısındaki {area:2362} tapınağının yanında dur ve onları birleştirmek için {item:15883} kullan, sonra {npc:11802} yanına inmek için yeniden {spell:18960} kullan ({zone:1450} içinde de çalışır). O, binasının üst katında duruyor: içeriden yukarı çık, ok katları birbirinden ayıramaz. {npc:11798} Druid'leri {area:1638} şehrine uçurur.",
+	-- {spell:18960} Teleport: Moonglade · {zone:1450} Moonglade · {npc:11802} Dendrite Starblaze · {npc:11798} Bunthen Plainswind · {area:1638} Thunder Bluff
+	["{spell:18960} also works inside {zone:1450} and lands by {npc:11802}, who is upstairs in his building, and the arrow cannot tell the floors apart. {npc:11798} flies druids to {area:1638}."] = "{spell:18960}, {zone:1450} içinde de çalışır ve binasının üst katındaki {npc:11802} yanına indirir. Ok katları ayırt edemez. {npc:11798} Druid'leri {area:1638} şehrine uçurur.",
 }

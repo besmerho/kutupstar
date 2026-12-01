@@ -12,8 +12,8 @@ return {
 	-- Step 2: Lower Blackrock Spire: Halycon's pups
 	-- {area:1583} Blackrock Spire
 	["Lower {area:1583}: Halycon's pups"] = "Lower {area:1583}: Halycon'un yavruları",
-	-- {npc:10584} Urok Doomhowl · {npc:10221} Bloodaxe Worg Pup
-	["The pups are in Lower Blackrock Spire (a group of five, level 55-60), not Upper: they run with Halycon, the great worg, deep in the dungeon beyond {npc:10584}'s ogres. Use the cage on a living {npc:10221} before the pack is dead. Taking damage interrupts the cast, so let the tank hold the pups and cage one from the side. A rogue or druid can sneak in, cage a pup from a corner, then vanish."] = "Yavrular Upper'da değil, Lower Blackrock Spire'da (seviye 55-60 beş kişilik bir grup): zindanın derinlerinde, {npc:10584} ogre'larının ötesinde büyük worg Halycon ile birlikte koşarlar. Sürü ölmeden canlı bir {npc:10221} üzerinde kafesi kullan. Hasar almak büyüyü keser, bu yüzden yavruları tank tutsun, sen yandan birini kafesle. Bir rogue ya da druid gizlice girip bir köşeden bir yavruyu kafesleyip vanish yapabilir.",
+	-- {npc:10584} Urok Doomhowl
+	["Halycon's pups are deep in Lower Blackrock Spire (not Upper), beyond {npc:10584}'s ogres: a group dungeon for five, level 55-60. The cage works only on a living pup, and taking damage interrupts it."] = "Halycon'un yavruları Lower Blackrock Spire'ın derinliklerinde (Upper değil), {npc:10584} adlı NPC'nin ogrelerinin ötesinde: beş kişilik bir grup zindanı, seviye 58-60. Kafes yalnız canlı bir yavruda işe yarar, hasar almak onu keser.",
 	-- {area:1583} Blackrock Spire
 	["Lower {area:1583}"] = "Lower {area:1583}",
 

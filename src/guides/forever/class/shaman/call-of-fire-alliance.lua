@@ -56,7 +56,7 @@ return {
 	-- {object:61934} Brazier of the Dormant Flame
 	["The {object:61934}"] = "{object:61934}",
 	-- {object:61934} Brazier of the Dormant Flame · {item:277329} Torch of Eternal Flame
-	["Click the {object:61934} atop the shrine with the torch in your bags to place the ember, then click it again for the next quest: the lit {item:277329}."] = "Közü yerleştirmek için meşale çantandayken tapınağın tepesindeki {object:61934} mangalına tıkla, sonra sonraki görev için yeniden tıkla: yanan {item:277329}.",
+	["The {object:61934} is atop the shrine and takes the ember with the torch in the bags, and a second click gives the next quest: the lit {item:277329}."] = "{object:61934} sunağın tepesinde, çantada meşale varken közü alır. İkinci bir tıklama sonraki görevi verir: yanan {item:277329}.",
 
 	-- Step 10: Bruegs Kindleborn
 	-- {npc:257597} Bruegs Kindleborn · {item:5176} Fire Totem

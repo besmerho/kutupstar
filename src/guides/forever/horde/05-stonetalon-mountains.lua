@@ -5,7 +5,8 @@
 return {
 	-- Step 1: Taskmaster Fizzule
 	-- {area:382} Sludge Fen · {item:8051} Flare Gun
-	["On the way north from Seereth's camp, keep east of the road to the Venture Co. tower north of the {area:382}. Before you go near Fizzule, use {item:8051} to fire two flares, then target him and /salute: he attacks anyone who comes in without signalling first."] = "Seereth'in kampından kuzeye giderken yolun doğusunda kalarak {area:382} bataklığının kuzeyindeki Venture Co. kulesine git. Fizzule'e yaklaşmadan önce iki işaret fişeği atmak için {item:8051} kullan, sonra onu hedef al ve /salute yap: önce işaret vermeden gelen herkese saldırır.",
+	["On the way north from Seereth's camp, the Venture Co. tower is north of the {area:382}, east of the road. Fizzule attacks anyone who comes near without the signal: two flares from {item:8051}, then a /salute."] = "Seereth'in kampından kuzeye giderken Venture Co. kulesi {area:382} bataklığının kuzeyinde, yolun doğusunda. Fizzule işaret vermeden yaklaşan herkese saldırır: {item:8051} ile iki işaret fişeği, sonra bir /salute.",
+	["/salute at Fizzule"] = "Fizzule'e /salute yap",
 	-- {quest:2478} Mission: Possible But Not Probable
 	["{quest:2478} is for level 23 or more: the tower's drones are 25 and Gallywix a 23 elite. Do it when you can, with a group, from the Class guide Poisons (Horde)."] = "{quest:2478} 23. seviye ve üstü için: kulenin drone'ları 25, Gallywix de 23. seviye bir elit. Yapabildiğinde, grupla, Class rehberlerinden Poisons (Horde) rehberiyle yap.",
 
@@ -53,7 +54,6 @@ return {
 
 	-- Step 10: Vorsha the Lasher
 	-- {npc:12717} Muglash · {npc:12940} Vorsha the Lasher · {npc:12719} Marukai
-	-- was: ["{npc:12717} walks north up the strand to a naga brazier. Put the brazier out, then guard him through the naga waves until Vorsha is dead; the Wrathtail naga drop the heads {npc:12719} wants."] = "{npc:12717} läuft die Küste nach Norden zu einem Nagabecken. Lösche das Becken, dann bewache ihn durch die Nagawellen, bis Vorsha tot ist; die Naga der Wrathtail lassen die Köpfe fallen, die {npc:12719} will."
 	["{npc:12717} walks north up the strand to a naga brazier. Put the brazier out, then guard him through the naga waves until {npc:12940} is dead; the Wrathtail naga drop the heads {npc:12719} wants."] = "{npc:12717}, kumsal boyunca kuzeye, bir naga mangalına yürür. Mangalı söndür, sonra {npc:12940} ölene kadar naga dalgalarına karşı onu koru. Wrathtail naga'ları {npc:12719} adlı NPC'nin istediği kafaları düşürür.",
 	["Naga brazier"] = "Naga mangalı",
 

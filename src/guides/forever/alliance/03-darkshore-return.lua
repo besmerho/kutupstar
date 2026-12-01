@@ -35,9 +35,9 @@ return {
 	["Grizzled Scalps"] = "Grizzled Scalp",
 
 	-- Step 6: The Master's Glaive
-	-- {object:12666} Twilight Tome · {quest:948} Onu · {item:5251} Phial of Scrying · {object:10076} Scrying Bowl
+	-- {object:12666} Twilight Tome · {item:5251} Phial of Scrying · {object:10076} Scrying Bowl · {quest:948} Onu
 	-- plural, as words: Moonstalker Sires = {npc:2237} Moonstalker Sire
-	["Moonstalker Sires prowl the woods around the glaive. The {object:12666} sits at the bottom of the crater. For {quest:948}'s quest, use the {item:5251} at the bottom of the crater: it makes the {object:10076}, and you hand the quest in to the bowl."] = "Moonstalker Sire yaratıkları glaive'in çevresindeki ormanda dolaşıyor. {object:12666} kraterin dibinde duruyor. {quest:948} görevi için kraterin dibinde {item:5251} kullan: {object:10076} ortaya çıkar, görevi de kâseye teslim edersin.",
+	["Moonstalker Sires prowl the woods around the glaive. The {object:12666} is at the bottom of the crater, and the {item:5251} makes the {object:10076} that takes {quest:948}'s quest."] = "Moonstalker Sire'lar dev kılıcın çevresindeki ormanda dolaşır. {object:12666} kraterin dibinde. {item:5251}, {quest:948} görevinin teslim yeri olan {object:10076} nesnesini oluşturur.",
 	-- plural, as words: Fine Moonstalker Pelts = {item:5386} Fine Moonstalker Pelt
 	["Fine Moonstalker Pelts"] = "Fine Moonstalker Pelt",
 	-- {item:5352} Book: The Powers Below
@@ -115,8 +115,8 @@ return {
 	["{npc:3616}, at the Grove"] = "{npc:3616}, koruda",
 
 	-- Step 21: Volcor
-	-- {npc:3692} Volcor · {area:449} Master's Glaive · {area:455} Blackwood Den
-	["{npc:3692} hides in the hills east of the {area:449}, inside {area:455}."] = "{npc:3692}, {area:449} kesiminin doğusundaki tepelerde, {area:455} içinde saklanıyor.",
+	-- {area:455} Blackwood Den · {area:449} Master's Glaive
+	["{area:455} is in the hills east of the {area:449}."] = "{area:455}, {area:449} doğusundaki tepelerde.",
 	-- {npc:3692} Volcor · {area:455} Blackwood Den
 	["{npc:3692}, inside {area:455}"] = "{npc:3692}, {area:455} içinde",
 	-- {npc:12298} Sickly Deer · {item:15826} Curative Animal Salve · {zone:1439} Darkshore
@@ -165,24 +165,26 @@ return {
 	["{quest:98394} (Night Elves) and the {npc:272054} (Skyborne) wait in southern {area:493}. The three relics lie in the {area:2363}, east of them. Reports from the first weeks say a relic gives no loot while another player is looting it: wait a moment and try again."] = "{quest:98394} (Night Elf) ve {npc:272054} (Skyborne), {area:493} bölgesinin güneyinde bekliyor. Üç kalıntı onların doğusundaki {area:2363} mağaralarında. İlk haftalardan gelen raporlara göre, başka bir oyuncu loot ederken kalıntı loot vermiyor: biraz bekleyip yeniden dene.",
 
 	-- Step 33: Trial of the Sea Lion
-	-- {zone:1436} Westfall · {zone:1439} Darkshore · {area:2362} Shrine of Remulos · {npc:11802} Dendrite Starblaze · {spell:499} Cat Form
-	["Both half pendants in your bags (the {zone:1436} half from your last {zone:1436} visit, the {zone:1439} half from the north coast): stand by the {area:2362} on the north-west shore of the lake and use a half to join them, then take the pendant to {npc:11802} with the {spell:499} hand-in. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart."] = "İki yarım kolye de çantanda olsun (son {zone:1436} ziyaretinden {zone:1436} yarısı, kuzey kıyıdan {zone:1439} yarısı): gölün kuzeybatı kıyısındaki {area:2362} sunağının yanında dur ve birleştirmek için bir yarıyı kullan, sonra kolyeyi {spell:499} teslimiyle birlikte {npc:11802} yanına götür. {npc:11802} binasının üst katında duruyor: içeriden yukarı çık, ok katları birbirinden ayıramaz.",
 	-- {item:15885} Pendant of the Sea Lion · {area:2362} Shrine of Remulos
 	["{item:15885}: join the halves at the {area:2362}"] = "{item:15885}: yarımları {area:2362} tapınağında birleştir",
+
+	-- Step 34: Pendant of the Sea Lion
+	-- {npc:11802} Dendrite Starblaze
+	["{npc:11802} is upstairs in his building, and the arrow cannot tell the floors apart."] = "{npc:11802} binasının üst katında. Ok katları ayırt edemez.",
+
+	-- Step 35: Dendrite Starblaze
+	-- {item:15885} Pendant of the Sea Lion · {npc:11802} Dendrite Starblaze · {quest:5061} Aquatic Form
+	["The {item:15885} is already with {npc:11802}: take {quest:5061} from him, upstairs in his building."] = "{item:15885} eşyasını {npc:11802} zaten aldı: binasının üst katında ondan {quest:5061} görevini al.",
 	-- {npc:11802} Dendrite Starblaze · {quest:5061} Aquatic Form · {npc:4217} Mathrengyl Bearwalker
 	["{npc:11802}: {quest:5061}, for {npc:4217}"] = "{npc:11802}: {quest:5061}, {npc:4217} için",
 
-	-- Step 34: Dendrite Starblaze
-	-- {item:15885} Pendant of the Sea Lion · {npc:11802} Dendrite Starblaze · {quest:5061} Aquatic Form
-	["The {item:15885} is already with {npc:11802}: take {quest:5061} from him, upstairs in his building."] = "{item:15885} eşyasını {npc:11802} zaten aldı: binasının üst katında ondan {quest:5061} görevini al.",
-
-	-- Step 35: Back to Dendrite Starblaze
+	-- Step 36: Back to Dendrite Starblaze
 	-- {npc:11802} Dendrite Starblaze
 	["Back to {npc:11802}"] = "{npc:11802} yanına dön",
 	-- {npc:11802} Dendrite Starblaze · {area:2361} Nighthaven · {npc:11800} Silva Fil'naveth · {area:702} Rut'theran Village
 	["Back to {npc:11802} in {area:2361}, then {npc:11800} there flies Druids straight to {area:702}. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart."] = "{area:2361} köyündeki {npc:11802} yanına dön, sonra oradaki {npc:11800} Druid'leri doğrudan {area:702} köyüne uçurur. {npc:11802} binasının üst katında duruyor: içeriden yukarı çık, ok katları birbirinden ayıramaz.",
 
-	-- Step 38: To Darnassus
+	-- Step 39: To Darnassus
 	-- {npc:4217} Mathrengyl Bearwalker · {area:442} Auberdine · {zone:1440} Ashenvale
 	["Take the portal up to {npc:4217}, then fly back to {area:442} for the road south to {zone:1440}. {npc:4217} is a Druid trainer: learn your new spells from him."] = "Portaldan yukarı, {npc:4217} yanına çık, sonra güneye {zone:1440} yoluna çıkmak için {area:442} kasabasına geri uç. {npc:4217} bir Druid eğitmeni: yeni büyülerini ondan öğren.",
 }

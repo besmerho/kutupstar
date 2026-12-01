@@ -66,18 +66,28 @@ return {
 	-- {area:146} Stonewrought Dam
 	["The figurine is on a ledge just below the top of the {area:146}, on its north face. Step off slowly; walking backwards keeps you from overshooting the ledge."] = "Heykelcik {area:146} barajının tepesinin hemen altında, kuzey yüzündeki bir çıkıntıda. Yavaşça in, geri geri yürümek çıkıntıyı aşmanı önler.",
 
-	-- Step 11: Out of the river
+	-- Step 11: The dam in Loch Modan
+	-- {area:836} Dun Algaz
+	["Careful: Mountaineers (level 30) guard both ends of the {area:836} pass and stand along the top of the dam, and they attack Horde. Most Horde players below level 27 died to them here: come at 27 or later and run straight through without stopping. The figurine is on a ledge just below the top of the dam, on its north face. Step off slowly; walking backwards keeps you from overshooting the ledge."] = "Dikkat: {area:836} geçidinin iki ucunu da Mountaineer'lar (seviye 30) koruyor, barajın tepesi boyunca da duruyorlar. Horde'a saldırırlar. 27. seviyenin altındaki Horde oyuncularının çoğu burada onlara öldü: 27'de ya da sonra gel, durmadan dümdüz koşarak geç. Heykelcik barajın kuzey yüzünde, tepenin hemen altındaki bir çıkıntıda. Yavaşça in. Geri geri yürümek çıkıntıyı aşmanı önler.",
+
+	-- Step 12: Out of the river
 	["Out of the river"] = "Nehirden çık",
-	-- {zone:1437} Wetlands · {area:880} Thandol Span · {area:272} Tarren Mill
-	["Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Then head north-west to the road and follow it north over {area:880} into Arathi, or hearth if your Hearthstone is set at {area:272}."] = "Dikkat: barajın çıkıntısından aşağıdaki nehre, {zone:1437} bölgesine düşersin. Yaklaşık 65,77'deki şelaleden epey önce batı kıyısından çık: düşüş öldürür. Sonra kuzeybatıya, yola git ve onu kuzeye, {area:880} üzerinden Arathi'ye izle ya da Hearthstone'un {area:272} kasabasına bağlıysa Hearthstone kullan.",
+	-- {zone:1437} Wetlands · {area:880} Thandol Span
+	-- was: ["Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Then head north-west to the road and follow it north over {area:880} into Arathi, or hearth if your Hearthstone is set at {area:272}."] = "Vorsicht: Vom Vorsprung des Damms landest du im Fluss darunter, im {zone:1437}. Klettere lange vor dem Wasserfall bei etwa 65,77 an seinem Westufer heraus: Der Sturz ist tödlich. Geh dann nach Nordwesten zur Straße und folge ihr nach Norden über {area:880} nach Arathi, oder benutze deinen Ruhestein, wenn er in {area:272} gebunden ist."
+	["Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Then head north-west to the road and follow it north over {area:880} into Arathi."] = "Dikkat: barajın çıkıntısından aşağıdaki nehre, {zone:1437} bölgesine düşersin. Yaklaşık 65,77'deki şelaleden epey önce batı kıyısından çık: düşüş öldürür. Sonra kuzeybatıya, yola git ve onu kuzeye, {area:880} üzerinden Arathi'ye izle.",
 	["West bank, before the waterfall"] = "Batı kıyısı, şelaleden önce",
 	["West bank"] = "Batı kıyısı",
 
-	-- Step 12: Thoradin's Wall
+	-- Step 13: Out of the river
+	-- {zone:1437} Wetlands · {area:880} Thandol Span · {area:272} Tarren Mill
+	-- was: ["Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Then head north-west to the road and follow it north over {area:880} into Arathi, or hearth if your Hearthstone is set at {area:272}."] = "Vorsicht: Vom Vorsprung des Damms landest du im Fluss darunter, im {zone:1437}. Klettere lange vor dem Wasserfall bei etwa 65,77 an seinem Westufer heraus: Der Sturz ist tödlich. Geh dann nach Nordwesten zur Straße und folge ihr nach Norden über {area:880} nach Arathi, oder benutze deinen Ruhestein, wenn er in {area:272} gebunden ist."
+	["Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Your Hearthstone isn't ready yet: head north-west to the road and follow it north over {area:880} into Arathi, or hearth to {area:272} once it is."] = "Dikkat: barajın çıkıntısından aşağıdaki nehre, {zone:1437} bölgesine düşersin. Yaklaşık 65,77'deki şelaleden epey önce batı kıyısından çık: düşüş öldürür. Hearthstone'un henüz hazır değil: kuzeybatıya, yola git ve onu kuzeye, {area:880} üzerinden Arathi'ye izle ya da hazır olunca Hearthstone ile {area:272} kasabasına dön.",
+
+	-- Step 14: Thoradin's Wall
 	-- {area:1057} Thoradin's Wall · {area:287} Hillsbrad
 	["At the gate in {area:1057} between Arathi and {area:287}, turn north and follow the wall on the {area:287} side to a fallen cart leaning against it. Jump up the cart and its ladder onto the wall, then over the rocks to the hidden camp. Some characters cannot fit under the cargo netting at the camp; another race or a smaller form gets through."] = "Arathi ile {area:287} arasındaki {area:1057} kapısında kuzeye dön ve duvarı {area:287} tarafından, ona yaslanmış devrilmiş bir arabaya kadar izle. Arabadan ve merdiveninden duvarın üstüne zıpla, sonra kayaların üstünden gizli kampa geç. Bazı karakterler kamptaki kargo filesinin altına sığmaz. Başka bir ırk ya da daha küçük bir form geçer.",
 	["Fallen cart"] = "Devrik araba",
 
-	-- Step 13: The hidden camp
+	-- Step 15: The hidden camp
 	["The hidden camp"] = "Gizli kamp",
 }

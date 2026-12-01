@@ -204,8 +204,8 @@ return {
 	["Ride north along the east side to the gorilla plateau. {npc:9622}, a level 55 gorilla, sits in its deepest cave: clear the gorillas at the cave mouth first."] = "Doğu yakası boyunca kuzeye, goril platosuna git. Seviye 55 bir goril olan {npc:9622} en derin mağarasında oturuyor: önce mağara ağzındaki gorilleri temizle.",
 
 	-- Step 38: Lar'korwi
-	-- {npc:9684} Lar'korwi · {npc:9619} Torwa Pathfinder · {item:11568} Torwa's Pouch
-	["{npc:9684}'s lair lies in the jungle north of {npc:9619}, below the eastern cliffs: use {item:11568} there.\nCareful: {npc:9684} is level 56, a level or two over you here: start at full health, and clear the raptors around the lair first."] = "{npc:9684} yaratığının ini {npc:9619} yanının kuzeyindeki ormanda, doğu kayalıklarının aşağısında: {item:11568} eşyasını orada kullan.\nDikkat: {npc:9684} seviye 56, burada senden bir iki seviye yüksek: canın tamken başla, önce inin çevresindeki raptor'ları temizle.",
+	-- {npc:9684} Lar'korwi
+	["{npc:9684} is level 56, a level or two above you here, and raptors surround his lair."] = "{npc:9684} seviye 56, burada senden bir iki seviye yukarıda. İninin çevresi raptor dolu.",
 
 	-- Step 39: Eastern Pylon and the crate
 	["Eastern Pylon and the crate"] = "Doğu pilonu ve sandık",
@@ -239,8 +239,8 @@ return {
 	["North-east from the pylon to {area:543}: {npc:10302} the goblin sits by the water."] = "Pylon'dan kuzeydoğuya, {area:543} kaplıcalarına git: goblin {npc:10302} suyun kenarında oturuyor.",
 
 	-- Step 46: Krakle's Thermometer
-	-- {area:537} Fire Plume Ridge · {npc:10541} Krakle's Thermometer
-	["Ride east to {area:537}, climb it and use {npc:10541} at the lava vents near the top."] = "Doğuya, {area:537} sırtına git, tırman ve tepeye yakın lav bacalarında {npc:10541} kullan.",
+	-- {area:537} Fire Plume Ridge
+	["The lava vents are near the top of {area:537}, to the east."] = "Lav bacaları doğuda, {area:537} sırtının tepesine yakın.",
 
 	-- Step 47: Krakle
 	-- {npc:10302} Krakle
@@ -256,7 +256,7 @@ return {
 	-- {npc:9999} Ringo
 	["Escort {npc:9999}"] = "{npc:9999} adlı NPC'ye eşlik et",
 	-- {npc:9999} Ringo · {area:541} Marshal's Refuge · {item:11804} Spraggle's Canteen
-	["Lead {npc:9999} north to {area:541}. When he faints, use {item:11804} on him to wake him."] = "{npc:9999} adlı NPC'yi kuzeye, {area:541} sığınağına götür. Bayıldığında onu uyandırmak için üzerinde {item:11804} kullan.",
+	["{npc:9999} faints along the way to {area:541}, and {item:11804} wakes him."] = "{npc:9999}, {area:541} kampına giderken yolda bayılır, {item:11804} onu ayıltır.",
 
 	-- Step 51: Fly to Gadgetzan
 	-- {area:541} Marshal's Refuge
@@ -291,8 +291,8 @@ return {
 	["{npc:10924}: for {npc:11079} in {area:2253}, later in this guide; keep it"] = "{npc:10924}: bu rehberde daha sonra {area:2253} köyündeki {npc:11079} için. Sakla",
 	-- {npc:9116} Eridan Bluewind
 	["Wait a moment for {npc:9116}"] = "{npc:9116} için biraz bekle",
-	-- {npc:9116} Eridan Bluewind · {npc:222647} Ancient Spirit · {npc:3848} Kayneth Stillwind · {area:2358} Forest Song · {zone:1448} Felwood
-	["{npc:9116}'s next task, {npc:222647}, ends with {npc:3848} at {area:2358}, south of the route once {zone:1448} is done: skip it."] = "{npc:9116} adlı NPC'nin sonraki görevi {npc:222647}, {zone:1448} bitince rotanın güneyinde kalan {area:2358} köyündeki {npc:3848} ile biter: atla.",
+	-- {npc:9116} Eridan Bluewind · {quest:4261} Ancient Spirit · {npc:3848} Kayneth Stillwind · {area:2358} Forest Song · {zone:1448} Felwood
+	["{npc:9116}'s next task, {quest:4261}, ends with {npc:3848} at {area:2358}, south of the route once {zone:1448} is done: skip it."] = "{npc:9116} adlı NPC'nin sonraki görevi {quest:4261}, {area:2358} içinde {npc:3848} yanında biter. Burası {zone:1448} bitince rotanın güneyinde kalıyor: atla.",
 	-- {npc:9116} Eridan Bluewind
 	-- plural, as words: Irontree Stompers = {npc:7139} Irontree Stomper
 	["{npc:9116}'s next task, Silver Heart, sends you to the Irontree Stompers in the north and back here: skip it."] = "{npc:9116} adlı NPC'nin sonraki görevi Silver Heart seni kuzeydeki Irontree Stomper yaratıklarına gönderip buraya geri getirir: atla.",
@@ -300,9 +300,8 @@ return {
 	-- Step 59: Shadow Hold braziers
 	-- {area:1770} Shadow Hold
 	["{area:1770} braziers"] = "{area:1770} mangalları",
-	-- {area:1770} Shadow Hold · {area:1763} Jaedenar · {item:12906} Purified Moonwell Water · {item:13140} Blood Red Key · {npc:11018} Arko'narin
-	-- plural, as words: Jaedenar Darkweavers = {npc:7118} Jaedenar Darkweaver
-	["{area:1770} is the cave at the back of {area:1763}, west of the road. Use the {item:12906} on the four braziers inside.\nCareful: Shadow Council mobs of level 53-55 fill the cave and often come in large linked groups, many with stuns: pull at the edge of each group and fight one pack at a time.\nThe Jaedenar Darkweavers, Warlocks and Enforcers in here drop a {item:13140}, about one kill in thirty: keep killing them until it drops. It opens the cell of {npc:11018}, the night elf held in the cave."] = "{area:1770}, yolun batısında, {area:1763} tapınağının arkasındaki mağara. İçerideki dört mangalda {item:12906} kullan.\nDikkat: mağara 53-55. seviye Shadow Council yaratıklarıyla dolu. Çoğu zaman birlikte saldıran büyük gruplar halinde geliyorlar, çoğunda sersemletme var: her grubu kenarından çekip tek tek dövüş.\nBuradaki Jaedenar Darkweaver, Warlock ve Enforcer yaratıkları yaklaşık otuz öldürmede bir {item:13140} düşürür: düşene kadar öldürmeye devam et. Mağarada tutulan Night Elf {npc:11018} adlı NPC'nin hücresini açar.",
+	-- {area:1770} Shadow Hold · {item:13140} Blood Red Key · {npc:11018} Arko'narin
+	["{area:1770} is full of level 53-55 Shadow Council mobs in large linked groups, many with stuns. The Darkweavers, Warlocks and Enforcers drop the {item:13140} about once in thirty kills, and it opens {npc:11018}'s cell."] = "{area:1770}, büyük bağlı gruplar hâlinde duran, çoğu sersemletebilen seviye 53-55 Shadow Council yaratıklarıyla dolu. Darkweaver, Warlock ve Enforcer'lar {item:13140} eşyasını yaklaşık otuz öldürmede bir düşürür. Anahtar {npc:11018} adlı NPC'nin hücresini açar.",
 	-- {object:176159} Brazier of Malice
 	["{object:176159}, below ground"] = "{object:176159}, yer altında",
 	-- {object:176160} Brazier of Suffering
@@ -416,8 +415,8 @@ return {
 	["The relics are in the ruins just south of {quest:5250}"] = "Eserler {quest:5250} köyünün hemen güneyindeki harabelerde",
 
 	-- Step 82: The Ruins of Kel'Theril
-	-- {area:2253} Starfall Village · {npc:10304} Aurora Skycaller · {zone:1423} Eastern Plaguelands
-	["The ruins lie around the frozen lake south of {area:2253}. Pick up the four relic fragments lying in the ruins: {npc:10304} in the {zone:1423} takes them, on the next guide."] = "Harabeler {area:2253} köyünün güneyindeki donmuş gölün çevresinde. Harabelerde yatan dört eser parçasını topla: onları sonraki rehberde {zone:1423} bölgesindeki {npc:10304} alır.",
+	-- {npc:10304} Aurora Skycaller · {zone:1423} Eastern Plaguelands
+	["{npc:10304} in the {zone:1423} takes the four relic fragments, in the next guide."] = "{zone:1423} bölgesindeki {npc:10304} dört kalıntı parçasını sonraki rehberde alır.",
 
 	-- Step 83: The road to Everlook: furs and horns
 	-- {area:2255} Everlook

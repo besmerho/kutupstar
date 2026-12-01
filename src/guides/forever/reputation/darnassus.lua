@@ -98,10 +98,11 @@ return {
 	["{area:442}: the coast and the woods"] = "{area:442}: kıyı ve ormanlar",
 	-- {area:445} Cliffspring Falls
 	-- plural, as words: Rabid Thistle Bears = {npc:2164} Rabid Thistle Bear
-	["The furbolg camp south of town counts for How Big a Threat; the Rabid Thistle Bears roam the woods south of town; the Highborne ghosts of the Ruins of Ameth'Aran, south-east of town, carry the relics, and Anaya's ghost walks there too; the bones lie on the beach south of town; the mushrooms grow in the {area:445} cave to the north-east."] = "Kasabanın güneyindeki furbolg kampı How Big a Threat için sayılır. Rabid Thistle Bear'lar kasabanın güneyindeki ormanlarda dolaşıyor. Kasabanın güneydoğusundaki Ruins of Ameth'Aran'ın Highborne hayaletleri kalıntıları taşıyor, Anaya'nın hayaleti de orada yürüyor. Kemikler kasabanın güneyindeki kumsalda yatıyor. Mantarlar kuzeydoğudaki {area:445} mağarasında yetişiyor.",
+	["The furbolg camp and the Rabid Thistle Bears are in the woods south of town, and the bones lie on the beach south of town. The relics come from the Highborne ghosts of the Ruins of Ameth'Aran to the south-east, where Anaya's ghost also walks, and the mushrooms grow in the {area:445} cave to the north-east."] = "Furbolg kampı ve Rabid Thistle Bear'lar kasabanın güneyindeki ormanda, kemikler de kasabanın güneyindeki sahilde. Kalıntılar güneydoğudaki Ruins of Ameth'Aran'ın Highborne hayaletlerinden gelir, Anaya'nın hayaleti de orada dolaşır. Mantarlar kuzeydoğudaki {area:445} mağarasında yetişir.",
 	["the corrupt furbolg camp south of town"] = "kasabanın güneyindeki bozulmuş furbolg kampı",
-	-- {npc:2164} Rabid Thistle Bear · {quest:2139} Tharnariun's Hope · {npc:3701} Tharnariun Treetender
-	["{npc:2164}: use {quest:2139} on it and lead it back to {npc:3701}"] = "{npc:2164}: üzerinde {quest:2139} kullan ve onu {npc:3701} adlı NPC'ye geri götür",
+	-- {npc:2164} Rabid Thistle Bear · {item:7586} Tharnariun's Hope · {npc:3701} Tharnariun Treetender
+	-- was: ["{npc:2164}: use {quest:2139} on it and lead it back to {npc:3701}"] = "{npc:2164}: benutze {quest:2139} an ihm und führe ihn zurück zu {npc:3701}"
+	["{npc:2164}: use {item:7586} on it and lead it back to {npc:3701}"] = "{npc:2164}: üzerinde {item:7586} kullanıp onu {npc:3701} yanına geri götür",
 	-- {npc:2164} Rabid Thistle Bear
 	["Capture a {npc:2164}"] = "Bir {npc:2164} yakala",
 	-- {quest:954} Bashal'Aran
@@ -126,7 +127,7 @@ return {
 	["{area:442}: the seal, the {npc:6788} and the pelts"] = "{area:442}: mühür, {npc:6788} ve postlar",
 	-- {item:5338} Ancient Moonstone Seal · {quest:956} Bashal'Aran · {npc:6788} Den Mother · {zone:1439} Darkshore
 	-- plural, as words: Moonstalker Sires = {npc:2237} Moonstalker Sire
-	["The {item:5338} drops from the satyrs of {quest:956}; destroy the seal at the flame there. The {npc:6788} lairs north-east of {quest:956}; the Moonstalker Sires and Matriarchs roam the south of {zone:1439}."] = "{item:5338}, {quest:956} satyr'larından düşer. Mührü oradaki alevde yok et. {npc:6788}, {quest:956} kuzeydoğusunda inini kurmuş. Moonstalker Sire ve Matriarch'lar {zone:1439} bölgesinin güneyinde dolaşıyor.",
+	["The {item:5338} drops from the satyrs of {quest:956}. The {npc:6788} lairs north-east of {quest:956}, and Moonstalker Sires and Matriarchs roam southern {zone:1439}."] = "{item:5338}, {quest:956} satirlerinden düşer. {npc:6788}, {quest:956} kuzeydoğusunda inler, Moonstalker Sire ve Matriarch'lar güney {zone:1439} bölgesinde dolaşır.",
 	["the seal at the ancient flame"] = "kadim alevdeki mühür",
 
 	-- Step 20: A Donation of Silk
@@ -161,10 +162,12 @@ return {
 	["Dig {quest:3764} from the dirt mounds all over the crater; most of the crater's beasts and the Gorishi silithids drop it too, about one kill in three. Take far more than 20: every pouch use takes 2, about 18 for each 10 {item:11040}."] = "{quest:3764} eşyasını kraterin her yanındaki toprak tümseklerinden kaz. Kraterin hayvanlarının çoğu ve Gorishi silithid'leri de yaklaşık üç öldürmede bir düşürür. 20'den çok daha fazlasını al: keseyi her kullanış 2 tane harcar, her 10 {item:11040} için yaklaşık 18.",
 
 	-- Step 29: Darnassus: Morrowgrain Research
-	-- {npc:9047} Jenal · {area:1658} Cenarion Enclave · {npc:4217} Mathrengyl Bearwalker · {item:11020} Evergreen Pouch · {quest:3764} Un'Goro Soil · {item:11024} Evergreen Herb Casing · {item:11040} Morrowgrain
-	["{npc:9047}, beside Fandral in the {area:1658}, takes the soil. {npc:4217} sells the {item:11020} and Packets of Tharlendris Seeds. With a seed packet and 2 {quest:3764} in your bags, use the pouch to grow an {item:11024} and open it: about one casing in three holds {item:11040} (1 to 5), the rest other herbs. The pouch works once every 10 minutes, so use it whenever it is ready while you do other things."] = "{area:1658} içinde Fandral'ın yanındaki {npc:9047} toprağı alır. {npc:4217}, {item:11020} ve Packets of Tharlendris Seeds satıyor. Çantanda bir tohum paketi ve 2 {quest:3764} varken bir {item:11024} yetiştirmek için keseyi kullan ve aç: yaklaşık üç kabuktan biri {item:11040} (1 ila 5) içerir, gerisi başka bitkiler. Kese 10 dakikada bir çalışır, bu yüzden başka işler yaparken hazır oldukça kullan.",
+	-- {npc:9047} Jenal · {area:1658} Cenarion Enclave
+	["{npc:9047}, beside Fandral in the {area:1658}, takes the soil."] = "{area:1658} içinde, Fandral'ın yanındaki {npc:9047} toprağı alır.",
 
 	-- Step 33: Darnassus: Morrowgrain Research
+	-- {quest:3764} Un'Goro Soil · {item:11040} Morrowgrain
+	["Each casing needs a seed packet and 2 {quest:3764}, only about one in three holds {item:11040} (1 to 5), and the pouch works once every 10 minutes."] = "Her kılıf bir tohum paketi ve 2 {quest:3764} ister, yalnız yaklaşık üçte birinde {item:11040} çıkar (1 ile 5 arası), kese de 10 dakikada bir işler.",
 	-- {item:11040} Morrowgrain
 	["{item:11040}: grow it here and open the casings"] = "{item:11040}: burada yetiştir ve kabukları aç",
 

@@ -109,9 +109,8 @@ return {
 	["{npc:264074}: {quest:96241} (Darkspear +100)"] = "{npc:264074}: {quest:96241} (Darkspear +100)",
 
 	-- Step 19: Gloomrise
-	-- {area:17044} Gloomrise · {faction:81} Thunder Bluff · {item:273015} Toxin Extractor · {npc:264082} Broodmother Valraxx · {item:273658} Bloody Parchment · {quest:96294} A Darker Truth
-	-- plural, as words: Gnawed Corpses = {npc:264096} Gnawed Corpse
-	["{area:17044} is the tauren burial ground north of {faction:81}. Use the {item:273015} on the Gnawed Corpses. {npc:264082} waits at the heart of it; her body carries a {item:273658}: read it to start {quest:96294}."] = "{area:17044}, {faction:81} kuzeyindeki tauren mezarlığı. {item:273015} eşyasını Gnawed Corpse'lar üzerinde kullan. {npc:264082} ortasında bekliyor, cesedi bir {item:273658} taşıyor: {quest:96294} görevini başlatmak için oku.",
+	-- {area:17044} Gloomrise · {faction:81} Thunder Bluff · {npc:264082} Broodmother Valraxx · {item:273658} Bloody Parchment · {quest:96294} A Darker Truth
+	["{area:17044} is the tauren burial ground north of {faction:81}. {npc:264082} is at its heart, and her body carries a {item:273658} that starts {quest:96294}."] = "{area:17044}, {faction:81} şehrinin kuzeyindeki tauren mezarlığı. {npc:264082} tam ortasında, cesedinde de {quest:96294} görevini başlatan bir {item:273658} var.",
 	-- {item:273181} Crystalline Silk
 	-- plural, as words: Gloomrise Spinners = {npc:264081} Gloomrise Spinner
 	["{item:273181}, from Gloomrise Spinners"] = "{item:273181}: Gloomrise Spinner yaratıklarından",
@@ -186,8 +185,8 @@ return {
 	["Nearly every beast, plant and silithid in the crater drops {quest:3761}, about one kill in three (the Bloodpetals and the Gorishi wasps about one in two), and the dirt mounds give it too. Take far more than 20: every casing uses 2, about 18 for each {item:11040} hand-in."] = "Kraterdeki neredeyse her hayvan, bitki ve silithid yaklaşık üç öldürmede bir {quest:3761} düşürür (Bloodpetal'lar ve Gorishi eşekarıları yaklaşık iki öldürmede bir), toprak tümsekleri de verir. 20'den çok daha fazlasını al: her kabuk 2 tane harcar, her {item:11040} teslimi için yaklaşık 18.",
 
 	-- Step 34: Thunder Bluff: Morrowgrain Research
-	-- {npc:9076} Ghede · {npc:9087} Bashana Runetotem · {item:11020} Evergreen Pouch · {quest:3761} Un'Goro Soil · {item:11024} Evergreen Herb Casing · {item:11040} Morrowgrain
-	["{npc:9076} takes the soil. {npc:9087} sells the {item:11020} (1 gold) and Packets of Tharlendris Seeds (10 silver each). With a seed packet and 2 {quest:3761} in your bags, use the pouch: it grows an {item:11024}, once every 10 minutes. Open each casing: about one in three holds 1 to 5 {item:11040}, the rest common herbs. Use the pouch whenever it is ready while you follow the rest of this guide."] = "{npc:9076} toprağı alır. {npc:9087}, {item:11020} (1 altın) ve Packets of Tharlendris Seeds (tanesi 10 gümüş) satıyor. Çantanda bir tohum paketi ve 2 {quest:3761} varken keseyi kullan: 10 dakikada bir bir {item:11024} yetiştirir. Her kabuğu aç: yaklaşık üçte biri 1 ila 5 {item:11040} içerir, gerisi sıradan bitkiler. Bu rehberin geri kalanını izlerken kese hazır oldukça kullan.",
+	-- {npc:9076} Ghede · {item:11020} Evergreen Pouch · {item:11024} Evergreen Herb Casing · {quest:3761} Un'Goro Soil · {item:11040} Morrowgrain
+	["{npc:9076} takes the soil. The {item:11020} grows an {item:11024} from a seed packet and 2 {quest:3761} once every 10 minutes, and about one casing in three holds 1 to 5 {item:11040}, the rest common herbs."] = "Toprağı {npc:9076} alır. {item:11020} on dakikada bir, bir tohum paketi ve 2 {quest:3761} ile bir {item:11024} yetiştirir. Kılıfların yaklaşık üçte birinde 1 ile 5 {item:11040} çıkar, gerisi sıradan bitkiler.",
 	-- {item:11020} Evergreen Pouch
 	["{item:11020}, 1 gold"] = "{item:11020}, 1 altın",
 	-- {item:11022} Packet of Tharlendris Seeds

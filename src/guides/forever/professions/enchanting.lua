@@ -6,243 +6,433 @@ return {
 	-- Step 1: Learn Enchanting
 	-- {skill:333} Enchanting
 	["Learn {skill:333}"] = "Öğren: {skill:333}",
-	-- {skill:333} Enchanting · {npc:3606} Alanna Raveneye · {zone:1438} Teldrassil · {npc:11068} Betty Quin · {zone:1453} Stormwind City · {npc:257004} Eaysaa Brightgust · {npc:11070} Lalina Summermoon · {zone:1457} Darnassus · {npc:257020} Nasalanna Windsinger · {npc:11065} Thonys Pillarstone · {zone:1455} Ironforge · {npc:11066} Jhag · {zone:1454} Orgrimmar · {npc:11067} Malcomb Wynn · {zone:1458} Undercity · {npc:11071} Mot Dawnstrider · {zone:1456} Thunder Bluff · {npc:266881} Pa'zula · {zone:1411} Durotar · {npc:5695} Vance Undergloom · {zone:1420} Tirisfal Glades · {item:6217} Copper Rod · {item:247786} Mote of Magic · {npc:11072} Kitta Firewind · {area:91} Tower of Azora · {zone:1429} Elwynn Forest · {area:367} Sen'jin Village · {item:10940} Strange Dust
-	["Apprentice {skill:333} lets you craft up to 75 for 10c, at any character level. Not every {skill:333} trainer teaches it: Alliance {npc:3606} ({zone:1438}), {npc:11068} ({zone:1453}), {npc:257004} (Zephras Isle), {npc:11070} ({zone:1457}), {npc:257020} (Zephras Isle) and {npc:11065} ({zone:1455}); Horde {npc:257004} (Zephras Isle), {npc:11066} ({zone:1454}), {npc:11067} ({zone:1458}), {npc:11071} ({zone:1456}), {npc:257020} (Zephras Isle), {npc:266881} ({zone:1411}) and {npc:5695} ({zone:1420}). The arrow picks the nearest of your faction. Buy a {item:6217} and {item:247786} from an enchanting supplies vendor (in the capitals and on Zephras Isle; the starting-area trainers have none beside them, and the next step's arrow picks the nearest). From now on, disenchant every green you do not wear: that is where the dust and essences come from. Two starter quests teach Disenchant on a quest item: An Enchanting Lesson from {npc:11072} ({area:91}, {zone:1429}) and A Pain in the Neck from {npc:266881} ({area:367}, {zone:1411}). 1-75 takes about 50c of recipes and 4s 44c of vendor goods, plus 51 {item:10940} to gather or buy."] = "Apprentice {skill:333}, her karakter seviyesinde 10c karşılığında 75 puana kadar üretim yapmanı sağlar. Her {skill:333} eğitmeni öğretmez: Alliance {npc:3606} ({zone:1438}), {npc:11068} ({zone:1453}), {npc:257004} (Zephras Isle), {npc:11070} ({zone:1457}), {npc:257020} (Zephras Isle) ve {npc:11065} ({zone:1455}); Horde {npc:257004} (Zephras Isle), {npc:11066} ({zone:1454}), {npc:11067} ({zone:1458}), {npc:11071} ({zone:1456}), {npc:257020} (Zephras Isle), {npc:266881} ({zone:1411}) ve {npc:5695} ({zone:1420}). Ok tarafının en yakınını seçer. Bir büyücülük malzemeleri satıcısından (başkentlerde ve Zephras Isle'da, başlangıç bölgesi eğitmenlerinin yanında yok, sonraki adımın oku en yakınını seçer) bir {item:6217} ve {item:247786} al. Bundan sonra giymediğin her yeşili disenchant et: toz ve özler oradan gelir. İki başlangıç görevi bir görev eşyası üzerinde Disenchant öğretir: {npc:11072} adlı NPC'nin An Enchanting Lesson görevi ({area:91}, {zone:1429}) ve {npc:266881} adlı NPC'nin A Pain in the Neck görevi ({area:367}, {zone:1411}). 1-75 yaklaşık 50c tarif ve 4s 44c satıcı malı, ayrıca toplanacak ya da alınacak 51 {item:10940} tutar.",
+	["No character level needed."] = "Karakter seviyesi gerekmez.",
 
-	-- Step 2: Enchanting 1-75: vendor goods
-	-- {skill:333} Enchanting
-	["{skill:333} 1-75: vendor goods"] = "{skill:333} 1-75: satıcı malları",
-	-- {item:6217} Copper Rod · {item:247786} Mote of Magic · {zone:1453} Stormwind City · {npc:1286} Edna Mullby · {npc:1318} Jessara Cordell · {zone:1454} Orgrimmar · {npc:3367} Felika · {npc:3346} Kithas · {npc:5817} Shimra
-	["Buy the whole bracket's share in one go: 1 {item:6217} (1s 24c) and 32 {item:247786} (3s 20c); about 4s 44c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286} and {npc:1318}; {zone:1454}: {npc:3367}, {npc:3346} and {npc:5817})."] = "Bu aralığın payını tek seferde al: 1 {item:6217} (1s 24c) ve 32 {item:247786} (3s 20c), toplam yaklaşık 4s 44c. Ok tarafının en yakın satıcısını seçer ({zone:1453}: {npc:1286} ve {npc:1318}, {zone:1454}: {npc:3367}, {npc:3346} ve {npc:5817}).",
+	-- Step 2: Buy 1 Copper Rod
+	-- {item:6217} Copper Rod
+	["Buy 1 {item:6217}"] = "Satın al: 1 {item:6217}",
+	-- {item:6218} Runed Copper Rod
+	["For 1 {item:6218}."] = "1 {item:6218} için.",
 
-	-- Step 3: Enchanting 1-75: Auction House
-	-- {skill:333} Enchanting
-	["{skill:333} 1-75: Auction House"] = "{skill:333} 1-75: Auction House",
-	-- {item:10940} Strange Dust
-	["What 1-75 takes that the Auction House sells: 51 {item:10940}. The counts drop by what your bags, bank and mail hold."] = "1-75 için gerekenlerden Auction House'un sattıkları: 51 {item:10940}. Sayılar çantanda, bankanda ve postanda olanlar kadar düşer.",
+	-- Step 3: Buy 19 Motes of Magic
+	["Buy 19 Motes of Magic"] = "Satın al: 19 Mote of Magic",
+	["For the crafts to 70."] = "70 puana kadarki üretimler için.",
 
-	-- Step 4: Strange Dust
-	-- {item:10940} Strange Dust · {spell:7420} Enchant Chest - Inferior Stamina · {skill:333} Enchanting
-	["51 {item:10940} for {spell:7420}: {skill:333}: disenchant green items of item level 5-20."] = "{spell:7420} için 51 {item:10940}: {skill:333}: eşya seviyesi 5-20 olan yeşil eşyaları disenchant et.",
+	-- Step 4: Craft 1 Runed Copper Rod
+	-- {item:6218} Runed Copper Rod
+	["Craft 1 {item:6218}"] = "Üret: 1 {item:6218}",
+	["A tool: it stays in your bags; every enchant needs it."] = "Alet: çantanda kalır, her enchant bunu ister.",
 
-	-- Step 5: Enchant Bracer - Inferior Stamina to 25
+	-- Step 5: Disenchant green items until 20 · Disenchant: Professions tab (K by default)
+	["Disenchant green items until 20 · Disenchant: Professions tab (K by default)"] = "Disenchant et: yeşil eşyalar → 20 · Disenchant: “Professions” sekmesi (varsayılan K)",
+	["Nearly every item gives a point below 20."] = "20'nin altında neredeyse her eşya puan verir.",
+	["from quests and mobs"] = "görevlerden ve yaratıklardan",
+	["Disenchant greens you have"] = "Elindeki yeşilleri disenchant et",
+	["Auction House · item level 5-15"] = "Auction House · eşya seviyesi 5-15",
+	["Buy cheap greens"] = "Ucuz yeşiller al",
+	["They get you to 20"] = "Seni 20'ye çıkarırlar",
+	["Skip to the bracer enchants"] = "Bilezik enchant'larına atla",
+
+	-- Step 6: Craft 18 Enchant Bracer - Inferior Stamina until 20
 	-- {spell:7418} Enchant Bracer - Inferior Stamina
-	["{spell:7418} to 25"] = "{spell:7418}: 25 puana kadar",
-	-- {spell:7418} Enchant Bracer - Inferior Stamina · {item:247786} Mote of Magic · {item:6218} Runed Copper Rod
-	["{spell:7418} is orange at 1 (yellow 20, green 22, grey 25): about 31 crafts to 25. Each takes 1 {item:247786}. One {item:247786} (10c) a craft; grey at 25 on Forever. Make the {item:6218} first: the recipe needs it in your bags, so keep it there. Enchant any item for that slot in your bags, even a grey one."] = "{spell:7418}: 1 puanda turuncu (sarı 20, yeşil 22, gri 25): 25 puana kadar yaklaşık 31 üretim. Her biri 1 {item:247786} ister. Üretim başına bir {item:247786} (10c), Forever'da 25 puanda gri. Önce {item:6218} yap: tarif için çantanda durması gerekir, orada tut. O yuva için çantandaki herhangi bir eşyayı, gri bir eşyayı bile büyüle.",
-	["a tool: keep it in your bags"] = "bir alet: çantanda tut",
+	["Craft 18 {spell:7418} until 20"] = "Üret: 18 {spell:7418} → 20",
+	["Only if disenchanting didn't get you to 20."] = "Yalnız disenchant seni 20'ye çıkarmadıysa.",
 
-	-- Step 6: Enchanting recipes at 25
-	-- {skill:333} Enchanting
-	["{skill:333} recipes at 25"] = "25 puanda {skill:333} tarifleri",
-	-- {skill:333} Enchanting · {spell:7420} Enchant Chest - Inferior Stamina · {spell:1230643} Enchanted Lute · {item:4470} Simple Wood · {item:10940} Strange Dust
-	["Back to an {skill:333} trainer: {spell:7420} (from 15, 50c). Also learn {spell:1230643} (1s): Forever's {skill:333} camp item, 1 {item:4470} and 1 {item:10940}, placed at a campsite beside a campfire for its buff. The Camping 101: {skill:333} quest from your starting area's camping guide (after The Great Outdoors) sends you to an enchanting trainer who teaches it free."] = "Bir {skill:333} eğitmenine dön: {spell:7420} (15 puandan, 50c). {spell:1230643} da öğren (1s): Forever'ın {skill:333} kamp eşyası, 1 {item:4470} ve 1 {item:10940}. Güçlendirmesi için bir kamp yerinde kamp ateşinin yanına konur. Başlangıç bölgendeki kamp rehberinden (The Great Outdoors'tan sonra) alınan Camping 101: {skill:333} görevi seni bunu ücretsiz öğreten bir büyücülük eğitmenine gönderir.",
-
-	-- Step 7: Enchant Chest - Inferior Stamina to 75
+	-- Step 7: Get 50 Strange Dust · Disenchant: Professions tab (K by default)
+	-- {item:10940} Strange Dust
+	["Get 50 {item:10940} · Disenchant: Professions tab (K by default)"] = "Edin: 50 {item:10940} · Disenchant: “Professions” sekmesi (varsayılan K)",
 	-- {spell:7420} Enchant Chest - Inferior Stamina
-	["{spell:7420} to 75"] = "{spell:7420}: 75 puana kadar",
-	-- {spell:7420} Enchant Chest - Inferior Stamina · {item:10940} Strange Dust · {item:10938} Lesser Magic Essence · {spell:7423} Minor Absorption
-	["{spell:7420} is orange at 25 (yellow 70, green 90, grey 110): about 51 crafts to 75. Each takes 1 {item:10940}. One {item:10940} a craft: the dust most level 5-20 greens break into, armour above all. {item:10938} (from weapons) does the same job through Bracer - Minor Deflect or Chest - {spell:7423} if you have more of it. Enchant any item for that slot in your bags, even a grey one."] = "{spell:7420}: 25 puanda turuncu (sarı 70, yeşil 90, gri 110): 75 puana kadar yaklaşık 51 üretim. Her biri 1 {item:10940} ister. Üretim başına bir {item:10940}: çoğu 5-20 seviye yeşil eşyanın, en çok da zırhın kırılınca verdiği toz. Elinde daha çoksa {item:10938} (silahlardan) Bracer - Minor Deflect ya da Chest - {spell:7423} ile aynı işi görür. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle.",
+	["For 50 {spell:7420}."] = "50 {spell:7420} için.",
 
-	-- Step 8: Journeyman Enchanting
-	-- {skill:333} Enchanting
-	["Journeyman {skill:333}"] = "Journeyman {skill:333}",
-	-- {skill:333} Enchanting · {npc:5157} Gimble Thistlefuzz · {zone:1455} Ironforge · {npc:1317} Lucan Cordell · {zone:1453} Stormwind City · {npc:4213} Taladan · {zone:1457} Darnassus · {npc:7949} Xylinnia Starshine · {zone:1444} Feralas · {npc:3345} Godan · {zone:1454} Orgrimmar · {npc:4616} Lavinia Crowe · {zone:1458} Undercity · {npc:3011} Teg Dawnstrider · {zone:1456} Thunder Bluff · {spell:7771} Enchant Cloak - Minor Protection · {item:1210} Shadowgem · {item:6338} Silver Rod · {item:10938} Lesser Magic Essence · {item:10940} Strange Dust · {item:11083} Soul Dust
-	["Journeyman raises the cap from 75 to 150 for 5s (Classic's price; Forever's is not in the data); it needs {skill:333} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:333} trainer teaches it: Alliance {npc:5157} ({zone:1455}), {npc:1317} ({zone:1453}), {npc:4213} ({zone:1457}) and {npc:7949} ({zone:1444}); Horde {npc:3345} ({zone:1454}), {npc:4616} ({zone:1458}) and {npc:3011} ({zone:1456}). The arrow picks the nearest of your faction. Learn now: {spell:7771} (from 70, 2s). 75-150 takes about 2s of recipes, plus 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} and 20 {item:11083} to gather or buy."] = "Journeyman, 5s karşılığında sınırı 75 puandan 150 puana çıkarır (Classic fiyatı, Forever'ınki veride yok), {skill:333} 50 ve karakter seviyesi 10 ister, böylece 50 puandan itibaren herhangi bir ziyarette alabilirsin. Her {skill:333} eğitmeni öğretmez: Alliance {npc:5157} ({zone:1455}), {npc:1317} ({zone:1453}), {npc:4213} ({zone:1457}) ve {npc:7949} ({zone:1444}); Horde {npc:3345} ({zone:1454}), {npc:4616} ({zone:1458}) ve {npc:3011} ({zone:1456}). Ok tarafının en yakınını seçer. Şimdi öğren: {spell:7771} (70 puandan, 2s). 75-150 yaklaşık 2s tarif, ayrıca toplanacak ya da alınacak 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} ve 20 {item:11083} tutar.",
-
-	-- Step 9: Enchanting 75-150: vendor goods
-	-- {skill:333} Enchanting
-	["{skill:333} 75-150: vendor goods"] = "{skill:333} 75-150: satıcı malları",
-	-- {item:10938} Lesser Magic Essence
-	["Buy the whole bracket's share in one go: 4 {item:10938} (32s). The arrow picks the nearest seller of your faction. {item:10938}: no vendor of the other faction sells it; that side gathers or buys it at the Auction House (next steps)."] = "Bu aralığın payını tek seferde al: 4 {item:10938} (32s). Ok tarafının en yakın satıcısını seçer. {item:10938}: diğer tarafın hiçbir satıcısı satmaz. O taraf onu toplar ya da Auction House'tan alır (sonraki adımlar).",
-
-	-- Step 10: Enchanting 75-150: Auction House
-	-- {skill:333} Enchanting
-	["{skill:333} 75-150: Auction House"] = "{skill:333} 75-150: Auction House",
-	-- {item:1210} Shadowgem · {item:6338} Silver Rod · {item:10938} Lesser Magic Essence · {item:10940} Strange Dust · {item:11083} Soul Dust
-	["What 75-150 takes that the Auction House sells: 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} and 20 {item:11083}. The counts drop by what your bags, bank and mail hold."] = "75-150 için gerekenlerden Auction House'un sattıkları: 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} ve 20 {item:11083}. Sayılar çantanda, bankanda ve postanda olanlar kadar düşer.",
-
-	-- Step 11: Shadowgem
-	-- {item:1210} Shadowgem · {item:6339} Runed Silver Rod · {object:1731} Copper Vein · {object:1732} Tin Vein · {object:1733} Silver Vein
-	["1 {item:1210} for {item:6339}: {item:1210} turns up in about one {object:1731}, {object:1732} or {object:1733} in 100: keep the ones you find while mining."] = "{item:6339} için 1 {item:1210}: {item:1210} yaklaşık her 100 {object:1731}, {object:1732} ya da {object:1733} damarından birinde çıkar: maden kazarken bulduklarını sakla.",
-
-	-- Step 12: Silver Rod
-	-- {item:6338} Silver Rod · {item:6339} Runed Silver Rod · {skill:164} Blacksmithing
-	["1 {item:6338} for {item:6339}: {skill:164}: {item:6338}."] = "{item:6339} için 1 {item:6338}: {skill:164}: {item:6338}.",
-
-	-- Step 13: Strange Dust
-	-- {item:10940} Strange Dust · {spell:7420} Enchant Chest - Inferior Stamina · {spell:7771} Enchant Cloak - Minor Protection · {item:6339} Runed Silver Rod · {skill:333} Enchanting
-	["121 {item:10940} for {spell:7420}, {spell:7771} and {item:6339}: {skill:333}: disenchant green items of item level 5-20."] = "{spell:7420}, {spell:7771} ve {item:6339} için 121 {item:10940}: {skill:333}: eşya seviyesi 5-20 olan yeşil eşyaları disenchant et.",
-
-	-- Step 14: Soul Dust
-	-- {item:11083} Soul Dust · {spell:13501} Enchant Bracer - Lesser Stamina · {skill:333} Enchanting
-	["20 {item:11083} for {spell:13501}: {skill:333}: disenchant green items of item level 21-30."] = "{spell:13501} için 20 {item:11083}: {skill:333}: eşya seviyesi 21-30 olan yeşil eşyaları disenchant et.",
-
-	-- Step 15: Enchant Chest - Inferior Stamina to 90
+	-- Step 8: Learn Enchant Chest - Inferior Stamina
 	-- {spell:7420} Enchant Chest - Inferior Stamina
-	["{spell:7420} to 90"] = "{spell:7420}: 90 puana kadar",
-	-- {spell:7420} Enchant Chest - Inferior Stamina · {item:10940} Strange Dust · {item:10938} Lesser Magic Essence · {spell:7423} Minor Absorption
-	-- was: ["{spell:7420} is yellow at 75 (yellow 70, green 90, grey 110): about 22 crafts to 90. Each takes 1 {item:10940}. One {item:10940} a craft: the dust most level 5-20 greens break into, armour above all. {item:10938} (from weapons) does the same job through Bracer - Minor Deflect or Chest - {spell:7423} if you have more of it. Enchant any item for that slot in your bags, even a grey one."] = "{spell:7420} ist bei 75 gelb (gelb 70, grün 90, grau 110): etwa 22 Herstellungen bis 90. Jede benötigt 1 {item:10940}. Ein {item:10940} pro Herstellung: der Staub, in den die meisten grünen Gegenstände der Stufen 5-20 zerfallen, vor allem Rüstung. {item:10938} (aus Waffen) erfüllt dieselbe Aufgabe über Bracer - Minor Deflect oder Chest - {spell:7423}, falls du davon mehr hast. Verzauber irgendeinen Gegenstand für diesen Platz in deinen Taschen, auch einen grauen."
-	["{spell:7420} is yellow at 75 (yellow 70, green 90, grey 110): about 22 crafts to 90. Each takes 1 {item:10940}. One {item:10940} a craft: the dust most level 5-20 greens break into, armour above all. {item:10938} (from weapons) does the same job through Bracer - Minor Deflect or Chest - {spell:7423} if you have more of it. Enchant any item for that slot in your bags, even a grey one. If you got here without learning {spell:7420}, learn it now: an earlier step teaches it."] = "{spell:7420}: 75 puanda sarı (sarı 70, yeşil 90, gri 110): 90 puana kadar yaklaşık 22 üretim. Her biri 1 {item:10940} ister. Üretim başına bir {item:10940}: çoğu 5-20 seviye yeşil eşyanın, en çok da zırhın kırılınca verdiği toz. Elinde daha çoksa {item:10938} (silahlardan) Bracer - Minor Deflect ya da Chest - {spell:7423} ile aynı işi görür. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle. Buraya {spell:7420} öğrenmeden geldiysen şimdi öğren: önceki bir adım öğretiyor.",
+	["Learn {spell:7420}"] = "Öğren: {spell:7420}",
 
-	-- Step 16: Enchant Cloak - Minor Protection to 130
+	-- Step 9: Craft 50 Enchant Chest - Inferior Stamina until 70
+	-- {spell:7420} Enchant Chest - Inferior Stamina
+	["Craft 50 {spell:7420} until 70"] = "Üret: 50 {spell:7420} → 70",
+	["Any chest piece you wear or carry takes them all."] = "Giydiğin ya da taşıdığın herhangi bir göğüslük hepsini alır.",
+
+	-- Step 10: Get 69 Strange Dust · Disenchant: Professions tab (K by default)
+	-- {item:10940} Strange Dust
+	["Get 69 {item:10940} · Disenchant: Professions tab (K by default)"] = "Edin: 69 {item:10940} · Disenchant: “Professions” sekmesi (varsayılan K)",
+	["For the crafts to 109."] = "109 puana kadarki üretimler için.",
+
+	-- Step 11: Train Journeyman Enchanting
+	-- {skill:333} Enchanting
+	["Train Journeyman {skill:333}"] = "Eğitim al: Journeyman {skill:333}",
+
+	-- Step 12: Learn Enchant Bracer - Minor Stamina
+	-- {spell:7457} Enchant Bracer - Minor Stamina
+	["Learn {spell:7457}"] = "Öğren: {spell:7457}",
+	["For 85-100: taught now, saving a trip."] = "85-100 için: şimdi öğren, sonra eğitmene dönmezsin.",
+
+	-- Step 13: Learn Enchant Cloak - Minor Protection
 	-- {spell:7771} Enchant Cloak - Minor Protection
-	["{spell:7771} to 130"] = "{spell:7771}: 130 puana kadar",
-	-- {spell:7771} Enchant Cloak - Minor Protection · {item:10940} Strange Dust
-	["{spell:7771} is orange at 90 (yellow 110, green 130, grey 150): about 48 crafts to 130. Each takes 2 {item:10940}. Two {item:10940} a craft (the trainer teaches it from 70 for 2s); keep disenchanting the greens of the 10-20 zones. Enchant any item for that slot in your bags, even a grey one."] = "{spell:7771}: 90 puanda turuncu (sarı 110, yeşil 130, gri 150): 130 puana kadar yaklaşık 48 üretim. Her biri 2 {item:10940} ister. Üretim başına iki {item:10940} (eğitmen 70 puandan 2s karşılığında öğretir). 10-20 bölgelerinin yeşillerini disenchant etmeyi sürdür. O yuva için çantandaki herhangi bir eşyayı, gri bir eşyayı bile büyüle.",
+	["Learn {spell:7771}"] = "Öğren: {spell:7771}",
+	["For 100-109: taught now, saving a trip."] = "100-109 için: şimdi öğren, sonra eğitmene dönmezsin.",
 
-	-- Step 17: Enchanting recipes at 130
-	-- {skill:333} Enchanting
-	["{skill:333} recipes at 130"] = "130 puanda {skill:333} tarifleri",
-	-- {skill:333} Enchanting · {spell:7795} Runed Silver Rod · {spell:13501} Enchant Bracer - Lesser Stamina
-	["Back to an {skill:333} trainer: {spell:7795} (from 100) and {spell:13501} (from 130)."] = "Bir {skill:333} eğitmenine dön: {spell:7795} (100 puandan) ve {spell:13501} (130 puandan).",
+	-- Step 14: Learn Enchant Chest - Inferior Stamina
+	["Taught at 20, earlier in the guide."] = "Rehberin önceki bölümünde, 20 puanda öğretildi.",
 
-	-- Step 18: Enchant Bracer - Lesser Stamina to 150
-	-- {spell:13501} Enchant Bracer - Lesser Stamina
-	["{spell:13501} to 150"] = "{spell:13501}: 150 puana kadar",
-	-- {spell:13501} Enchant Bracer - Lesser Stamina · {item:11083} Soul Dust · {item:6339} Runed Silver Rod · {item:10938} Lesser Magic Essence · {skill:333} Enchanting
-	["{spell:13501} is orange at 130 (yellow 155, green 175, grey 195): about 20 crafts to 150, a point every craft. Each takes 1 {item:11083}. One {item:11083} a craft (level 21-30 greens). Make the {item:6339} first: the recipe needs it in your bags, so keep it there. {item:10938} (4 for 75-150): Alliance: {skill:333}: disenchant green items of item level 5-15; or the Auction House. Enchant any item for that slot in your bags, even a grey one. {skill:333} 150 is a Legacy System milestone."] = "{spell:13501}: 130 puanda turuncu (sarı 155, yeşil 175, gri 195): 150 puana kadar yaklaşık 20 üretim, her üretim bir puan. Her biri 1 {item:11083} ister. Üretim başına bir {item:11083} (21-30 seviye yeşiller). Önce {item:6339} yap: tarif için çantanda durması gerekir, orada tut. {item:10938} (75-150 için 4): Alliance: {skill:333}: eşya seviyesi 5-15 olan yeşil eşyaları disenchant et ya da Auction House. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle. {skill:333} 150 bir Legacy System eşiği.",
+	-- Step 15: Craft 21 Enchant Chest - Inferior Stamina until 85
+	-- {spell:7420} Enchant Chest - Inferior Stamina
+	["Craft 21 {spell:7420} until 85"] = "Üret: 21 {spell:7420} → 85",
 
-	-- Step 19: Enchanting 150-225: Auction House
-	-- {skill:333} Enchanting
-	["{skill:333} 150-225: Auction House"] = "{skill:333} 150-225: Auction House",
-	-- {item:5500} Iridescent Pearl · {item:7971} Black Pearl · {item:11082} Greater Astral Essence · {item:11083} Soul Dust · {item:11128} Golden Rod · {item:11135} Greater Mystic Essence · {item:11137} Vision Dust · {item:11144} Truesilver Rod
-	["What 150-225 takes that the Auction House sells: 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} and 1 {item:11144}. The counts drop by what your bags, bank and mail hold."] = "150-225 için gerekenlerden Auction House'un sattıkları: 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} ve 1 {item:11144}. Sayılar çantanda, bankanda ve postanda olanlar kadar düşer.",
+	-- Step 16: Craft 15 Enchant Bracer - Minor Stamina until 100
+	-- {spell:7457} Enchant Bracer - Minor Stamina
+	["Craft 15 {spell:7457} until 100"] = "Üret: 15 {spell:7457} → 100",
 
-	-- Step 20: Iridescent Pearl (Alliance)
+	-- Step 17: Craft 9 Enchant Cloak - Minor Protection until 109
+	-- {spell:7771} Enchant Cloak - Minor Protection
+	["Craft 9 {spell:7771} until 109"] = "Üret: 9 {spell:7771} → 109",
+	["Any cloak you wear or carry takes them all."] = "Giydiğin ya da taşıdığın herhangi bir pelerin hepsini alır.",
+
+	-- Step 18: Get 1 Shadowgem
+	-- {item:1210} Shadowgem
+	["Get 1 {item:1210}"] = "Edin: 1 {item:1210}",
+	-- {item:6339} Runed Silver Rod
+	["For 1 {item:6339}."] = "1 {item:6339} için.",
+
+	-- Step 19: Get 1 Silver Rod
+	-- {item:6338} Silver Rod
+	["Get 1 {item:6338}"] = "Edin: 1 {item:6338}",
+
+	-- Step 20: Get 4 Lesser Magic Essences · Disenchant: Professions tab (K by default)
+	-- plural, as words: Lesser Magic Essences = {item:10938} Lesser Magic Essence
+	["Get 4 Lesser Magic Essences · Disenchant: Professions tab (K by default)"] = "Edin: 4 Lesser Magic Essence · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 21: Get 3 Strange Dust · Disenchant: Professions tab (K by default)
+	-- {item:10940} Strange Dust
+	["Get 3 {item:10940} · Disenchant: Professions tab (K by default)"] = "Edin: 3 {item:10940} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 22: Learn Runed Silver Rod
+	-- {spell:7795} Runed Silver Rod
+	["Learn {spell:7795}"] = "Öğren: {spell:7795}",
+
+	-- Step 23: Craft 1 Runed Silver Rod
+	-- {item:6339} Runed Silver Rod
+	["Craft 1 {item:6339}"] = "Üret: 1 {item:6339}",
+	["A tool: the enchants from 130 need it in your bags."] = "Alet: 130 puandan itibaren enchant'lar için çantanda olmalı.",
+
+	-- Step 24: Get 138 Strange Dust · Disenchant: Professions tab (K by default)
+	-- {item:10940} Strange Dust
+	["Get 138 {item:10940} · Disenchant: Professions tab (K by default)"] = "Edin: 138 {item:10940} · Disenchant: “Professions” sekmesi (varsayılan K)",
+	["For the crafts to 150."] = "150 puana kadarki üretimler için.",
+
+	-- Step 25: Learn Enchant Cloak - Minor Protection
+	["Taught at 70, earlier in the guide."] = "Rehberin önceki bölümünde, 70 puanda öğretildi.",
+
+	-- Step 26: Craft 29 Enchant Cloak - Minor Protection until 130
+	-- {spell:7771} Enchant Cloak - Minor Protection
+	["Craft 29 {spell:7771} until 130"] = "Üret: 29 {spell:7771} → 130",
+	["Short of 130? The boots next carry on from there."] = "130'a yetişmedin mi? Sıradaki çizmeler oradan devam eder.",
+
+	-- Step 27: Learn Enchant Boots - Minor Stamina
+	-- {spell:7863} Enchant Boots - Minor Stamina
+	["Learn {spell:7863}"] = "Öğren: {spell:7863}",
+
+	-- Step 28: Craft 20 Enchant Boots - Minor Stamina until 150
+	-- {spell:7863} Enchant Boots - Minor Stamina
+	["Craft 20 {spell:7863} until 150"] = "Üret: 20 {spell:7863} → 150",
+	["Any boots you wear or carry take them all."] = "Giydiğin ya da taşıdığın herhangi bir çizme hepsini alır.",
+
+	-- Step 29: Buy 41 Leaded Vials
+	-- plural, as words: Leaded Vials = {item:3372} Leaded Vial
+	["Buy 41 Leaded Vials"] = "Satın al: 41 Leaded Vial",
+	-- plural, as words: Minor Mana Oils = {item:20745} Minor Mana Oil · Lesser Wizard Oils = {item:20746} Lesser Wizard Oil
+	["For 16 Minor Mana Oils and 25 Lesser Wizard Oils."] = "16 Minor Mana Oil ve 25 Lesser Wizard Oil için.",
+
+	-- Step 30: Buy 32 Maple Seeds
+	-- plural, as words: Maple Seeds = {item:17034} Maple Seed
+	["Buy 32 Maple Seeds"] = "Satın al: 32 Maple Seed",
+	-- plural, as words: Minor Mana Oils = {item:20745} Minor Mana Oil
+	["For 16 Minor Mana Oils."] = "16 Minor Mana Oil için.",
+
+	-- Step 31: Buy 50 Stranglethorn Seeds
+	-- plural, as words: Stranglethorn Seeds = {item:17035} Stranglethorn Seed
+	["Buy 50 Stranglethorn Seeds"] = "Satın al: 50 Stranglethorn Seed",
+	-- plural, as words: Lesser Wizard Oils = {item:20746} Lesser Wizard Oil
+	["For 25 Lesser Wizard Oils."] = "25 Lesser Wizard Oil için.",
+
+	-- Step 32: Get 1 Iridescent Pearl
 	-- {item:5500} Iridescent Pearl
-	["{item:5500} (Alliance)"] = "{item:5500} (Alliance)",
-	-- {item:5500} Iridescent Pearl · {item:11130} Runed Golden Rod
-	-- plural, as words: Giant Clams = {object:2744} Giant Clam
-	["1 {item:5500} for {item:11130}: open the Giant Clams at the marked spot."] = "{item:11130} için 1 {item:5500}: işaretli yerdeki Giant Clam'leri aç.",
+	["Get 1 {item:5500}"] = "Edin: 1 {item:5500}",
+	-- {item:11130} Runed Golden Rod
+	["For 1 {item:11130}."] = "1 {item:11130} için.",
 
-	-- Step 21: Iridescent Pearl (Horde)
-	-- {item:5500} Iridescent Pearl
-	["{item:5500} (Horde)"] = "{item:5500} (Horde)",
+	-- Step 33: Get 1 Greater Astral Essence · Disenchant: Professions tab (K by default)
+	-- {item:11082} Greater Astral Essence
+	["Get 1 {item:11082} · Disenchant: Professions tab (K by default)"] = "Edin: 1 {item:11082} · Disenchant: “Professions” sekmesi (varsayılan K)",
 
-	-- Step 22: Greater Astral Essence
-	-- {item:11082} Greater Astral Essence · {item:11130} Runed Golden Rod · {skill:333} Enchanting
-	["1 {item:11082} for {item:11130}: {skill:333}: disenchant green items of item level 16-25."] = "{item:11130} için 1 {item:11082}: {skill:333}: eşya seviyesi 16-25 olan yeşil eşyaları disenchant et.",
+	-- Step 34: Get 1 Soul Dust · Disenchant: Professions tab (K by default)
+	-- {item:11083} Soul Dust
+	["Get 1 {item:11083} · Disenchant: Professions tab (K by default)"] = "Edin: 1 {item:11083} · Disenchant: “Professions” sekmesi (varsayılan K)",
 
-	-- Step 23: Soul Dust
-	-- {item:11083} Soul Dust · {item:11130} Runed Golden Rod · {spell:13501} Enchant Bracer - Lesser Stamina · {spell:13637} Enchant Boots - Lesser Agility · {skill:333} Enchanting
-	["71 {item:11083} for {item:11130}, {spell:13501} and {spell:13637}: {skill:333}: disenchant green items of item level 21-30."] = "{item:11130}, {spell:13501} ve {spell:13637} için 71 {item:11083}: {skill:333}: eşya seviyesi 21-30 olan yeşil eşyaları disenchant et.",
+	-- Step 35: Get 1 Golden Rod
+	-- {item:11128} Golden Rod
+	["Get 1 {item:11128}"] = "Edin: 1 {item:11128}",
 
-	-- Step 24: Golden Rod
-	-- {item:11128} Golden Rod · {item:11130} Runed Golden Rod · {skill:164} Blacksmithing
-	["1 {item:11128} for {item:11130}: {skill:164}: {item:11128}."] = "{item:11130} için 1 {item:11128}: {skill:164}: {item:11128}.",
-
-	-- Step 25: Greater Mystic Essence
-	-- {item:11135} Greater Mystic Essence · {item:11145} Runed Truesilver Rod · {skill:333} Enchanting
-	["1 {item:11135} for {item:11145}: {skill:333}: disenchant green items of item level 26-35."] = "{item:11145} için 1 {item:11135}: {skill:333}: eşya seviyesi 26-35 olan yeşil eşyaları disenchant et.",
-
-	-- Step 26: Vision Dust
-	-- {item:11137} Vision Dust · {item:11145} Runed Truesilver Rod · {spell:13746} Enchant Cloak - Greater Defense · {skill:333} Enchanting
-	["21 {item:11137} for {item:11145} and {spell:13746}: {skill:333}: disenchant green items of item level 31-40."] = "{item:11145} ve {spell:13746} için 21 {item:11137}: {skill:333}: eşya seviyesi 31-40 olan yeşil eşyaları disenchant et.",
-
-	-- Step 27: Truesilver Rod
-	-- {item:11144} Truesilver Rod · {item:11145} Runed Truesilver Rod · {skill:164} Blacksmithing
-	["1 {item:11144} for {item:11145}: {skill:164}: {item:11144}."] = "{item:11145} için 1 {item:11144}: {skill:164}: {item:11144}.",
-
-	-- Step 28: Expert Enchanting
+	-- Step 36: Train Expert Enchanting
 	-- {skill:333} Enchanting
-	["Expert {skill:333}"] = "Expert {skill:333}",
-	-- {skill:333} Enchanting · {npc:11072} Kitta Firewind · {zone:1429} Elwynn Forest · {npc:11074} Hgarth · {zone:1442} Stonetalon Mountains · {spell:13628} Runed Golden Rod · {item:5500} Iridescent Pearl · {item:7971} Black Pearl · {item:11082} Greater Astral Essence · {item:11083} Soul Dust · {item:11128} Golden Rod · {item:11135} Greater Mystic Essence · {item:11137} Vision Dust · {item:11144} Truesilver Rod · {spell:13637} Enchant Boots - Lesser Agility · {item:11145} Runed Truesilver Rod · {spell:13746} Enchant Cloak - Greater Defense
-	["Expert raises the cap from 150 to 225 for 50s (Classic's price; Forever's is not in the data); it needs {skill:333} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:11072} ({zone:1429}); Horde {npc:11074} ({zone:1442}). The arrow picks the nearest of your faction. Learn now: {spell:13628} (from 150). 150-225 takes 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} and 1 {item:11144} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {spell:13637} (from 160), {item:11145} (from 200) and {spell:13746} (from 205), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 3."] = "Expert, 50s karşılığında sınırı 150 puandan 225 puana çıkarır (Classic fiyatı, Forever'ınki veride yok), {skill:333} 125 ve karakter seviyesi 20 ister, böylece 125 puandan itibaren herhangi bir ziyarette alabilirsin. Yalnızca birkaç eğitmen öğretir: Alliance {npc:11072} ({zone:1429}), Horde {npc:11074} ({zone:1442}). Ok tarafının en yakınını seçer. Şimdi öğren: {spell:13628} (150 puandan). 150-225, toplanacak ya da alınacak 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} ve 1 {item:11144} tutar. Hepsi çantanda gel (yukarıdaki adımlar, gerisi Auction House'tan): bu eğitmenler {spell:13637} (160 puandan), {item:11145} (200 puandan) ve {spell:13746} (205 puandan) da öğretir ve üretimler istasyon istemez, bu yüzden tam burada üret ve her tarife becerisine ulaştıkça öğren. 3 yolculuk yerine tek yolculuk.",
+	["Train Expert {skill:333}"] = "Eğitim al: Expert {skill:333}",
 
-	-- Step 29: Enchant Bracer - Lesser Stamina to 160
-	-- {spell:13501} Enchant Bracer - Lesser Stamina
-	["{spell:13501} to 160"] = "{spell:13501}: 160 puana kadar",
-	-- {spell:13501} Enchant Bracer - Lesser Stamina · {item:11083} Soul Dust · {item:11130} Runed Golden Rod
-	-- was: ["{spell:13501} is orange at 150 (yellow 155, green 175, grey 195): about 11 crafts to 160. Each takes 1 {item:11083}. One {item:11083} a craft (level 21-30 greens). Make the {item:11130} now, while it still gives a point: a later recipe needs it in your bags, so keep it there. Enchant any item for that slot in your bags, even a grey one."] = "{spell:13501} ist bei 150 orange (gelb 155, grün 175, grau 195): etwa 11 Herstellungen bis 160. Jede benötigt 1 {item:11083}. Ein {item:11083} pro Herstellung (grüne Gegenstände der Stufen 21-30). Stell {item:11130} jetzt her, solange sie noch einen Punkt gibt: Ein späteres Rezept braucht sie in deinen Taschen, behalte sie also dort. Verzauber irgendeinen Gegenstand für diesen Platz in deinen Taschen, auch einen grauen."
-	["{spell:13501} is orange at 150 (yellow 155, green 175, grey 195): about 11 crafts to 160. Each takes 1 {item:11083}. One {item:11083} a craft (level 21-30 greens). Make the {item:11130} now, while it still gives a point: a later recipe needs it in your bags, so keep it there. Enchant any item for that slot in your bags, even a grey one. If you got here without learning {spell:13501}, learn it now: an earlier step teaches it."] = "{spell:13501}: 150 puanda turuncu (sarı 155, yeşil 175, gri 195): 160 puana kadar yaklaşık 11 üretim. Her biri 1 {item:11083} ister. Üretim başına bir {item:11083} (21-30 seviye yeşiller). Hâlâ puan verirken {item:11130} yap: sonraki bir tarif için çantanda durması gerekir, orada tut. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle. Buraya {spell:13501} öğrenmeden geldiysen şimdi öğren: önceki bir adım öğretiyor.",
+	-- Step 37: Learn Runed Golden Rod
+	-- {spell:13628} Runed Golden Rod
+	["Learn {spell:13628}"] = "Öğren: {spell:13628}",
 
-	-- Step 30: Enchanting recipes at 160
-	-- {skill:333} Enchanting
-	["{skill:333} recipes at 160"] = "160 puanda {skill:333} tarifleri",
+	-- Step 38: Craft 1 Runed Golden Rod
+	-- {item:11130} Runed Golden Rod
+	["Craft 1 {item:11130}"] = "Üret: 1 {item:11130}",
+	["A tool: the enchants from 160 need it in your bags."] = "Alet: 160 puandan itibaren enchant'lar için çantanda olmalı.",
+
+	-- Step 39: Get 60 Soul Dust · Disenchant: Professions tab (K by default)
+	-- {item:11083} Soul Dust
+	["Get 60 {item:11083} · Disenchant: Professions tab (K by default)"] = "Edin: 60 {item:11083} · Disenchant: “Professions” sekmesi (varsayılan K)",
+	["For the crafts to 200."] = "200 puana kadarki üretimler için.",
+
+	-- Step 40: Buy Formula: Minor Mana Oil · Jessara Cordell, Vaean, Tilli Thistlefuzz, Kania or Nasalanna Windsinger
+	-- {item:20752} Formula: Minor Mana Oil · {npc:1318} Jessara Cordell · {npc:4228} Vaean · {npc:5158} Tilli Thistlefuzz · {npc:15419} Kania · {npc:257020} Nasalanna Windsinger
+	["Buy {item:20752} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} or {npc:257020}"] = "Satın al: {item:20752} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} ya da {npc:257020}",
+
+	-- Step 41: Buy Formula: Minor Mana Oil · Kithas, Nata Dawnstrider, Thaddeus Webb, Lilly, Leo Sarn, Kania or Nasalanna Windsinger
+	-- {item:20752} Formula: Minor Mana Oil · {npc:3346} Kithas · {npc:3012} Nata Dawnstrider · {npc:4617} Thaddeus Webb · {npc:5757} Lilly · {npc:5758} Leo Sarn · {npc:15419} Kania · {npc:257020} Nasalanna Windsinger
+	["Buy {item:20752} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} or {npc:257020}"] = "Satın al: {item:20752} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} ya da {npc:257020}",
+
+	-- Step 42: Use Formula: Minor Mana Oil
+	-- {item:20752} Formula: Minor Mana Oil
+	["Use {item:20752}"] = "Kullan: {item:20752}",
+	-- {item:20745} Minor Mana Oil
+	["It teaches {item:20745}."] = "Öğrettiği tarif: {item:20745}.",
+
+	-- Step 43: Craft 16 Minor Mana Oils until 165
+	-- plural, as words: Minor Mana Oils = {item:20745} Minor Mana Oil
+	["Craft 16 Minor Mana Oils until 165"] = "Üret: 16 Minor Mana Oil → 165",
+
+	-- Step 44: Learn Enchant Boots - Lesser Agility
 	-- {spell:13637} Enchant Boots - Lesser Agility
-	["Still at the Expert trainer: {spell:13637} (from 160)."] = "Hâlâ Expert eğitmeninde: {spell:13637} (160 puandan itibaren).",
+	["Learn {spell:13637}"] = "Öğren: {spell:13637}",
 
-	-- Step 31: Enchant Boots - Lesser Agility to 205
+	-- Step 45: Craft 44 Enchant Boots - Lesser Agility until 200
 	-- {spell:13637} Enchant Boots - Lesser Agility
-	["{spell:13637} to 205"] = "{spell:13637}: 205 puana kadar",
-	-- {spell:13637} Enchant Boots - Lesser Agility · {item:11083} Soul Dust
-	["{spell:13637} is orange at 160 (yellow 180, green 200, grey 220): about 59 crafts to 205. Each takes 1 {item:11083}. {item:11083} again. Enchant any item for that slot in your bags, even a grey one."] = "{spell:13637}: 160 puanda turuncu (sarı 180, yeşil 200, gri 220): 205 puana kadar yaklaşık 59 üretim. Her biri 1 {item:11083} ister. Yine {item:11083}. O yuva için çantandaki herhangi bir eşyayı, gri bir eşyayı bile büyüle.",
+	["Craft 44 {spell:13637} until 200"] = "Üret: 44 {spell:13637} → 200",
+	["Yellow from 180: short of 200? A few more do it."] = "180 puandan sonra sarı: 200 puana yetişmediyse birkaç tane daha üret.",
 
-	-- Step 32: Enchanting recipes at 205
-	-- {skill:333} Enchanting
-	["{skill:333} recipes at 205"] = "205 puanda {skill:333} tarifleri",
-	-- {spell:13702} Runed Truesilver Rod · {spell:13746} Enchant Cloak - Greater Defense
-	["Still at the Expert trainer: {spell:13702} (from 200) and {spell:13746} (from 205)."] = "Hâlâ Expert eğitmeninde: {spell:13702} (200 puandan) ve {spell:13746} (205 puandan).",
+	-- Step 46: Get 1 Black Pearl
+	-- {item:7971} Black Pearl
+	["Get 1 {item:7971}"] = "Edin: 1 {item:7971}",
+	-- {item:11145} Runed Truesilver Rod
+	["For 1 {item:11145}."] = "1 {item:11145} için.",
 
-	-- Step 33: Enchant Cloak - Greater Defense to 225
+	-- Step 47: Get 1 Greater Mystic Essence · Disenchant: Professions tab (K by default)
+	-- {item:11135} Greater Mystic Essence
+	["Get 1 {item:11135} · Disenchant: Professions tab (K by default)"] = "Edin: 1 {item:11135} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 48: Get 1 Vision Dust · Disenchant: Professions tab (K by default)
+	-- {item:11137} Vision Dust
+	["Get 1 {item:11137} · Disenchant: Professions tab (K by default)"] = "Edin: 1 {item:11137} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 49: Get 1 Truesilver Rod
+	-- {item:11144} Truesilver Rod
+	["Get 1 {item:11144}"] = "Edin: 1 {item:11144}",
+
+	-- Step 50: Learn Runed Truesilver Rod
+	-- {spell:13702} Runed Truesilver Rod
+	["Learn {spell:13702}"] = "Öğren: {spell:13702}",
+
+	-- Step 51: Craft 1 Runed Truesilver Rod
+	-- {item:11145} Runed Truesilver Rod
+	["Craft 1 {item:11145}"] = "Üret: 1 {item:11145}",
+	["A tool: the enchants from 205 need it in your bags."] = "Alet: 205 puandan itibaren enchant'lar için çantanda olmalı.",
+
+	-- Step 52: Get 30 Vision Dust · Disenchant: Professions tab (K by default)
+	-- {item:11137} Vision Dust
+	["Get 30 {item:11137} · Disenchant: Professions tab (K by default)"] = "Edin: 30 {item:11137} · Disenchant: “Professions” sekmesi (varsayılan K)",
+	["For the crafts to 225."] = "225 puana kadarki üretimler için.",
+
+	-- Step 53: Buy Formula: Lesser Wizard Oil · Jessara Cordell, Vaean, Tilli Thistlefuzz, Kania or Nasalanna Windsinger
+	-- {item:20753} Formula: Lesser Wizard Oil · {npc:1318} Jessara Cordell · {npc:4228} Vaean · {npc:5158} Tilli Thistlefuzz · {npc:15419} Kania · {npc:257020} Nasalanna Windsinger
+	["Buy {item:20753} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} or {npc:257020}"] = "Satın al: {item:20753} · {npc:1318}, {npc:4228}, {npc:5158}, {npc:15419} ya da {npc:257020}",
+
+	-- Step 54: Buy Formula: Lesser Wizard Oil · Kithas, Nata Dawnstrider, Thaddeus Webb, Lilly, Leo Sarn, Kania or Nasalanna Windsinger
+	-- {item:20753} Formula: Lesser Wizard Oil · {npc:3346} Kithas · {npc:3012} Nata Dawnstrider · {npc:4617} Thaddeus Webb · {npc:5757} Lilly · {npc:5758} Leo Sarn · {npc:15419} Kania · {npc:257020} Nasalanna Windsinger
+	["Buy {item:20753} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} or {npc:257020}"] = "Satın al: {item:20753} · {npc:3346}, {npc:3012}, {npc:4617}, {npc:5757}, {npc:5758}, {npc:15419} ya da {npc:257020}",
+
+	-- Step 55: Use Formula: Lesser Wizard Oil
+	-- {item:20753} Formula: Lesser Wizard Oil
+	["Use {item:20753}"] = "Kullan: {item:20753}",
+	-- {item:20746} Lesser Wizard Oil
+	["It teaches {item:20746}."] = "Öğrettiği tarif: {item:20746}.",
+
+	-- Step 56: Craft 25 Lesser Wizard Oils until 220
+	-- plural, as words: Lesser Wizard Oils = {item:20746} Lesser Wizard Oil
+	["Craft 25 Lesser Wizard Oils until 220"] = "Üret: 25 Lesser Wizard Oil → 220",
+
+	-- Step 57: Learn Enchant Cloak - Greater Defense
 	-- {spell:13746} Enchant Cloak - Greater Defense
-	["{spell:13746} to 225"] = "{spell:13746}: 225 puana kadar",
-	-- {spell:13746} Enchant Cloak - Greater Defense · {item:11137} Vision Dust · {item:11145} Runed Truesilver Rod · {item:7971} Black Pearl · {skill:333} Enchanting
-	["{spell:13746} is orange at 205 (yellow 225, green 245, grey 265): about 20 crafts to 225, a point every craft. Each takes 1 {item:11137}. One {item:11137} a craft (level 31-40 greens). Make the {item:11145} first: the recipe needs it in your bags, so keep it there. {item:7971} (1 for 150-225): {item:7971} is a rare drop (no mob gives it one time in 50): buy it at the Auction House, or keep the ones you find. Enchant any item for that slot in your bags, even a grey one. {skill:333} 225 is a Legacy System milestone."] = "{spell:13746}: 205 puanda turuncu (sarı 225, yeşil 245, gri 265): 225 puana kadar yaklaşık 20 üretim, her üretim bir puan. Her biri 1 {item:11137} ister. Üretim başına bir {item:11137} (31-40 seviye yeşiller). Önce {item:11145} yap: tarif için çantanda durması gerekir, orada tut. {item:7971} (150-225 için 1): {item:7971} nadir bir düşüş (hiçbir yaratık 50'de bir bile vermez): Auction House'tan al ya da bulduklarını sakla. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle. {skill:333} 225 bir Legacy System eşiği.",
+	["Learn {spell:13746}"] = "Öğren: {spell:13746}",
 
-	-- Step 34: Artisan Enchanting
-	-- {skill:333} Enchanting
-	["Artisan {skill:333}"] = "Artisan {skill:333}",
-	-- {skill:333} Enchanting · {npc:11073} Annora · {area:1517} Uldaman · {zone:1418} Badlands · {spell:13815} Enchant Gloves - Agility · {item:8831} Purple Lotus · {item:11137} Vision Dust · {item:11176} Dream Dust
-	["Artisan raises the cap from 225 to 300 for 5g (Classic's price; Forever's is not in the data); it needs {skill:333} 200 and character level 35, so you can take it on any visit from 200. {npc:11073} teaches Artisan {skill:333} inside the {area:1517} dungeon ({zone:1418}); bring a group. Learn now: {spell:13815} (from 210). 225-300 takes about 2g 20s of recipes and 1g 70s of vendor goods, plus 34 {item:8831}, 39 {item:11137} and 208 {item:11176} to gather or buy."] = "Artisan, 5g karşılığında sınırı 225 puandan 300 puana çıkarır (Classic fiyatı, Forever'ınki veride yok), {skill:333} 200 ve karakter seviyesi 35 ister, böylece 200 puandan itibaren herhangi bir ziyarette alabilirsin. {npc:11073}, Artisan {skill:333} becerisini {area:1517} zindanının içinde öğretir ({zone:1418}), bir grup getir. Şimdi öğren: {spell:13815} (210 puandan). 225-300 yaklaşık 2g 20s tarif ve 1g 70s satıcı malı, ayrıca toplanacak ya da alınacak 34 {item:8831}, 39 {item:11137} ve 208 {item:11176} tutar.",
+	-- Step 58: Craft 5 Enchant Cloak - Greater Defense until 225
+	-- {spell:13746} Enchant Cloak - Greater Defense
+	["Craft 5 {spell:13746} until 225"] = "Üret: 5 {spell:13746} → 225",
 
-	-- Step 35: Enchanting 225-300: vendor goods
-	-- {skill:333} Enchanting
-	["{skill:333} 225-300: vendor goods"] = "{skill:333} 225-300: satıcı malları",
-	-- {item:8925} Crystal Vial · {zone:1453} Stormwind City · {npc:1286} Edna Mullby · {npc:1325} Jasper Fel · {zone:1454} Orgrimmar · {npc:3367} Felika · {npc:3348} Kor'geld · {npc:3334} Rekkul
-	["Buy the whole bracket's share in one go: 34 {item:8925} (1g 70s); about 1g 70s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, Eldraeith and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334})."] = "Bu aralığın payını tek seferde al: 34 {item:8925} (1g 70s), toplam yaklaşık 1g 70s. Ok tarafının en yakın satıcısını seçer ({zone:1453}: {npc:1286}, Eldraeith ve {npc:1325}, {zone:1454}: {npc:3367}, {npc:3348} ve {npc:3334}).",
+	-- Step 59: Buy 52 Crystal Vials
+	-- plural, as words: Crystal Vials = {item:8925} Crystal Vial
+	["Buy 52 Crystal Vials"] = "Satın al: 52 Crystal Vial",
+	-- plural, as words: Lesser Mana Oils = {item:20747} Lesser Mana Oil · Wizard Oils = {item:20750} Wizard Oil
+	["For 26 Lesser Mana Oils and 26 Wizard Oils."] = "26 Lesser Mana Oil ve 26 Wizard Oil için.",
 
-	-- Step 36: Formula: Lesser Mana Oil
-	-- {item:20754} Formula: Lesser Mana Oil · {item:20747} Lesser Mana Oil · {skill:333} Enchanting · {npc:15419} Kania · {zone:1451} Silithus
-	["{item:20754} teaches {item:20747} ({skill:333} 250) for 1g. Sold by {npc:15419} ({zone:1451})."] = "{item:20754}, 1g karşılığında {item:20747} ({skill:333} 250) öğretir. Satan {npc:15419} ({zone:1451}).",
-
-	-- Step 37: Formula: Enchant Shield - Greater Stamina
-	-- {item:16217} Formula: Enchant Shield - Greater Stamina · {spell:20017} Enchant Shield - Greater Stamina · {skill:333} Enchanting · {npc:4229} Mythrin'dir · {zone:1457} Darnassus · {npc:4561} Daniel Bartlett · {zone:1458} Undercity
-	["{item:16217} teaches {spell:20017} ({skill:333} 265) for 1g 20s. Sold by Alliance: {npc:4229} ({zone:1457}), limited stock; Horde: {npc:4561} ({zone:1458}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; it binds when picked up, so the Auction House never has it."] = "{item:16217}, 1g 20s karşılığında {spell:20017} ({skill:333} 265) öğretir. Satanlar Alliance: {npc:4229} ({zone:1457}), sınırlı stok. Horde: {npc:4561} ({zone:1458}), sınırlı stok. Satıcıları bir iki tane tutar, satıştan bir süre sonra yeniden gelir. Alınınca bağlanır, bu yüzden Auction House'ta hiç olmaz.",
-
-	-- Step 38: Enchanting 225-300: Auction House
-	-- {skill:333} Enchanting
-	["{skill:333} 225-300: Auction House"] = "{skill:333} 225-300: Auction House",
-	-- {item:8831} Purple Lotus · {item:11137} Vision Dust · {item:11176} Dream Dust
-	["What 225-300 takes that the Auction House sells: 34 {item:8831}, 39 {item:11137} and 208 {item:11176}. The counts drop by what your bags, bank and mail hold."] = "225-300 için gerekenlerden Auction House'un sattıkları: 34 {item:8831}, 39 {item:11137} ve 208 {item:11176}. Sayılar çantanda, bankanda ve postanda olanlar kadar düşer.",
-
-	-- Step 39: Purple Lotus (Alliance)
-	-- {item:8831} Purple Lotus
-	["{item:8831} (Alliance)"] = "{item:8831} (Alliance)",
-	-- {item:8831} Purple Lotus · {item:20747} Lesser Mana Oil · {skill:182} Herbalism · {zone:1425} The Hinterlands · {zone:1444} Feralas · {zone:1447} Azshara
-	["34 {item:8831} for {item:20747}: {skill:182}: {item:8831} (skill 210) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8831} in {zone:1425} is marked."] = "{item:20747} için 34 {item:8831}: {skill:182}: {item:8831} (beceri 210), {zone:1425} (40-50), {zone:1444} (40-50) ve {zone:1447} (45-55) içinde. {zone:1425} içindeki en yoğun {item:8831} alanı işaretli.",
-
-	-- Step 40: Purple Lotus (Horde)
-	-- {item:8831} Purple Lotus
-	["{item:8831} (Horde)"] = "{item:8831} (Horde)",
-	-- {item:8831} Purple Lotus · {item:20747} Lesser Mana Oil · {skill:182} Herbalism · {zone:1425} The Hinterlands · {zone:1444} Feralas · {zone:1447} Azshara
-	["34 {item:8831} for {item:20747}: {skill:182}: {item:8831} (skill 210) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8831} in {zone:1444} is marked."] = "{item:20747} için 34 {item:8831}: {skill:182}: {item:8831} (beceri 210), {zone:1425} (40-50), {zone:1444} (40-50) ve {zone:1447} (45-55) içinde. {zone:1444} içindeki en yoğun {item:8831} alanı işaretli.",
-
-	-- Step 41: Vision Dust
-	-- {item:11137} Vision Dust · {spell:13815} Enchant Gloves - Agility · {skill:333} Enchanting
-	["39 {item:11137} for {spell:13815}: {skill:333}: disenchant green items of item level 31-40."] = "{spell:13815} için 39 {item:11137}: {skill:333}: eşya seviyesi 31-40 olan yeşil eşyaları disenchant et.",
-
-	-- Step 42: Dream Dust
-	-- {item:11176} Dream Dust · {item:20747} Lesser Mana Oil · {spell:20017} Enchant Shield - Greater Stamina · {skill:333} Enchanting
-	["208 {item:11176} for {item:20747} and {spell:20017}: {skill:333}: disenchant green items of item level 41-50."] = "{item:20747} ve {spell:20017} için 208 {item:11176}: {skill:333}: eşya seviyesi 41-50 olan yeşil eşyaları disenchant et.",
-
-	-- Step 43: Enchant Gloves - Agility to 253
+	-- Step 60: Get 34 Vision Dust · Disenchant: Professions tab (K by default)
+	-- {item:11137} Vision Dust
+	["Get 34 {item:11137} · Disenchant: Professions tab (K by default)"] = "Edin: 34 {item:11137} · Disenchant: “Professions” sekmesi (varsayılan K)",
 	-- {spell:13815} Enchant Gloves - Agility
-	["{spell:13815} to 253"] = "{spell:13815}: 253 puana kadar",
-	-- {spell:13815} Enchant Gloves - Agility · {item:11137} Vision Dust · {npc:11073} Annora
-	["{spell:13815} is orange at 225 (yellow 230, green 250, grey 270): about 39 crafts to 253. Each takes 1 {item:11137}. {npc:11073} teaches it with Artisan: learn it on that visit. {item:11137} again; bring about 40. Enchant any item for that slot in your bags, even a grey one."] = "{spell:13815}: 225 puanda turuncu (sarı 230, yeşil 250, gri 270): 253 puana kadar yaklaşık 39 üretim. Her biri 1 {item:11137} ister. {npc:11073} onu Artisan ile birlikte öğretir: o ziyarette öğren. Yine {item:11137}, yaklaşık 40 tane getir. O yuvaya uygun çantandaki herhangi bir eşyayı, gri olsa bile, büyüle.",
+	["For 34 {spell:13815}."] = "34 {spell:13815} için.",
 
-	-- Step 44: Lesser Mana Oil to 275
+	-- Step 61: Go to Uldaman
+	-- {area:1517} Uldaman
+	["Go to {area:1517}"] = "Git: {area:1517}",
+	-- {npc:11073} Annora
+	["Needs level 35. Only {npc:11073} trains Artisan."] = "35. seviye ister. Artisan eğitimini yalnız {npc:11073} verir.",
+
+	-- Step 62: Train Artisan Enchanting · Annora
+	-- {skill:333} Enchanting · {npc:11073} Annora
+	["Train Artisan {skill:333} · {npc:11073}"] = "Eğitim al: Artisan {skill:333} · {npc:11073}",
+	["She appears once her room is cleared: a group helps."] = "Odası temizlenince ortaya çıkar: bir grup işe yarar.",
+
+	-- Step 63: Learn Enchant Gloves - Agility
+	-- {spell:13815} Enchant Gloves - Agility
+	["Learn {spell:13815}"] = "Öğren: {spell:13815}",
+
+	-- Step 64: Craft 34 Enchant Gloves - Agility until 250
+	-- {spell:13815} Enchant Gloves - Agility
+	["Craft 34 {spell:13815} until 250"] = "Üret: 34 {spell:13815} → 250",
+	["Yellow from 230: short of 250? A few more do it."] = "230 puandan sonra sarı: 250 puana yetişmediyse birkaç tane daha üret.",
+
+	-- Step 65: Get 26 Purple Lotus
+	-- {item:8831} Purple Lotus
+	["Get 26 {item:8831}"] = "Edin: 26 {item:8831}",
+	-- plural, as words: Lesser Mana Oils = {item:20747} Lesser Mana Oil
+	["For 26 Lesser Mana Oils."] = "26 Lesser Mana Oil için.",
+
+	-- Step 66: Get 26 Dream Dust · Disenchant: Professions tab (K by default)
+	-- {item:11176} Dream Dust
+	["Get 26 {item:11176} · Disenchant: Professions tab (K by default)"] = "Edin: 26 {item:11176} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 67: Buy Formula: Lesser Mana Oil · Kania
+	-- {item:20754} Formula: Lesser Mana Oil · {npc:15419} Kania
+	["Buy {item:20754} · {npc:15419}"] = "Satın al: {item:20754} · {npc:15419}",
+
+	-- Step 68: Use Formula: Lesser Mana Oil
+	-- {item:20754} Formula: Lesser Mana Oil
+	["Use {item:20754}"] = "Kullan: {item:20754}",
 	-- {item:20747} Lesser Mana Oil
-	["{item:20747} to 275"] = "{item:20747}: 275 puana kadar",
-	-- {item:20747} Lesser Mana Oil · {item:11176} Dream Dust · {item:8831} Purple Lotus · {item:8925} Crystal Vial · {npc:15419} Kania · {area:3425} Cenarion Hold · {zone:1451} Silithus
-	["{item:20747} is orange at 253 (yellow 260, green 270, grey 280): about 34 crafts to 275. Each takes 1 {item:11176}, 1 {item:8831} and 1 {item:8925}. One {item:11176} (level 41-50 greens) and one {item:8831} (herbalists) a craft; the oil sells well. {npc:15419} sells the formula at the inn of {area:3425} ({zone:1451}): fly there, the mobs around it are level 55 and up."] = "{item:20747}: 253 puanda turuncu (sarı 260, yeşil 270, gri 280): 275 puana kadar yaklaşık 34 üretim. Her biri 1 {item:11176}, 1 {item:8831} ve 1 {item:8925} ister. Üretim başına bir {item:11176} (41-50 seviye yeşiller) ve bir {item:8831} (bitkiciler), yağ iyi satar. {npc:15419} tarifi {zone:1451} bölgesindeki {area:3425} hanında satar: oraya uç, çevresindeki yaratıklar 55. seviye ve üstü.",
-	["from the recipe in your bags"] = "çantandaki tariften",
+	["It teaches {item:20747}."] = "Öğrettiği tarif: {item:20747}.",
 
-	-- Step 45: Enchant Shield - Greater Stamina to 300
+	-- Step 69: Craft 26 Lesser Mana Oils until 270
+	-- plural, as words: Lesser Mana Oils = {item:20747} Lesser Mana Oil
+	["Craft 26 Lesser Mana Oils until 270"] = "Üret: 26 Lesser Mana Oil → 270",
+
+	-- Step 70: Get 30 Dream Dust · Disenchant: Professions tab (K by default)
+	-- {item:11176} Dream Dust
+	["Get 30 {item:11176} · Disenchant: Professions tab (K by default)"] = "Edin: 30 {item:11176} · Disenchant: “Professions” sekmesi (varsayılan K)",
 	-- {spell:20017} Enchant Shield - Greater Stamina
-	["{spell:20017} to 300"] = "{spell:20017}: 300 puana kadar",
-	-- {spell:20017} Enchant Shield - Greater Stamina · {item:11176} Dream Dust · {skill:333} Enchanting
-	["{spell:20017} is orange at 275 (yellow 285, green 305, grey 325): about 29 crafts to 300. Each takes 6 {item:11176}. Six {item:11176} a craft: the dearest stretch, so disenchant every level 41-50 green you find. Enchant any item for that slot in your bags, even a grey one. {skill:333} 300 is a Legacy System milestone."] = "{spell:20017}: 275 puanda turuncu (sarı 285, yeşil 305, gri 325): 300 puana kadar yaklaşık 29 üretim. Her biri 6 {item:11176} ister. Üretim başına altı {item:11176}: en pahalı kısım, bu yüzden bulduğun her seviye 41-50 yeşili disenchant et. O yuva için çantandaki herhangi bir eşyayı, gri bir eşyayı bile büyüle. {skill:333} 300 bir Legacy System eşiği.",
+	["For 5 {spell:20017}."] = "5 {spell:20017} için.",
+
+	-- Step 71: Buy Formula: Enchant Shield - Greater Stamina · Mythrin'dir
+	-- {item:16217} Formula: Enchant Shield - Greater Stamina · {npc:4229} Mythrin'dir
+	["Buy {item:16217} · {npc:4229}"] = "Satın al: {item:16217} · {npc:4229}",
+
+	-- Step 72: Buy Formula: Enchant Shield - Greater Stamina · Daniel Bartlett
+	-- {item:16217} Formula: Enchant Shield - Greater Stamina · {npc:4561} Daniel Bartlett
+	["Buy {item:16217} · {npc:4561}"] = "Satın al: {item:16217} · {npc:4561}",
+
+	-- Step 73: Use Formula: Enchant Shield - Greater Stamina
+	-- {item:16217} Formula: Enchant Shield - Greater Stamina
+	["Use {item:16217}"] = "Kullan: {item:16217}",
+	-- {spell:20017} Enchant Shield - Greater Stamina
+	["It teaches {spell:20017}."] = "Öğrettiği tarif: {spell:20017}.",
+
+	-- Step 74: Craft 5 Enchant Shield - Greater Stamina until 275
+	-- {spell:20017} Enchant Shield - Greater Stamina
+	["Craft 5 {spell:20017} until 275"] = "Üret: 5 {spell:20017} → 275",
+	["Any shield takes them all; they come back at 295."] = "Herhangi bir kalkan hepsini alır. 295'te yeniden gelirler.",
+
+	-- Step 75: Get 52 Firebloom
+	-- {object:2866} Firebloom
+	["Get 52 {object:2866}"] = "Edin: 52 {object:2866}",
+	-- plural, as words: Wizard Oils = {item:20750} Wizard Oil
+	["For 26 Wizard Oils."] = "26 Wizard Oil için.",
+
+	-- Step 76: Get 78 Illusion Dust · Disenchant: Professions tab (K by default)
+	-- {item:16204} Illusion Dust
+	["Get 78 {item:16204} · Disenchant: Professions tab (K by default)"] = "Edin: 78 {item:16204} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 77: Buy Formula: Wizard Oil · Kania
+	-- {item:20755} Formula: Wizard Oil · {npc:15419} Kania
+	["Buy {item:20755} · {npc:15419}"] = "Satın al: {item:20755} · {npc:15419}",
+
+	-- Step 78: Use Formula: Wizard Oil
+	-- {item:20755} Formula: Wizard Oil
+	["Use {item:20755}"] = "Kullan: {item:20755}",
+	-- {item:20750} Wizard Oil
+	["It teaches {item:20750}."] = "Öğrettiği tarif: {item:20750}.",
+
+	-- Step 79: Craft 26 Wizard Oils until 295
+	-- plural, as words: Wizard Oils = {item:20750} Wizard Oil
+	["Craft 26 Wizard Oils until 295"] = "Üret: 26 Wizard Oil → 295",
+
+	-- Step 80: Get 48 Dream Dust · Disenchant: Professions tab (K by default)
+	-- {item:11176} Dream Dust
+	["Get 48 {item:11176} · Disenchant: Professions tab (K by default)"] = "Edin: 48 {item:11176} · Disenchant: “Professions” sekmesi (varsayılan K)",
+	-- {spell:20017} Enchant Shield - Greater Stamina
+	["For 8 {spell:20017}."] = "8 {spell:20017} için.",
+
+	-- Step 81: Use Formula: Enchant Shield - Greater Stamina
+	["Taught at 270, earlier in the guide."] = "Rehberin önceki bölümünde, 270 puanda öğretildi.",
+
+	-- Step 82: Craft 8 Enchant Shield - Greater Stamina until 299
+	-- {spell:20017} Enchant Shield - Greater Stamina
+	["Craft 8 {spell:20017} until 299"] = "Üret: 8 {spell:20017} → 299",
+	["No use for the rod yet? One more shield does it."] = "Çubuğa henüz işin yok mu? Bir kalkan daha yeter.",
+
+	-- Step 83: Get 1 Golden Pearl
+	-- {item:13926} Golden Pearl
+	["Get 1 {item:13926}"] = "Edin: 1 {item:13926}",
+	-- {item:16207} Runed Arcanite Rod
+	["For 1 {item:16207}."] = "1 {item:16207} için.",
+
+	-- Step 84: Get 4 Small Brilliant Shards · Disenchant: Professions tab (K by default)
+	-- plural, as words: Small Brilliant Shards = {item:14343} Small Brilliant Shard
+	["Get 4 Small Brilliant Shards · Disenchant: Professions tab (K by default)"] = "Edin: 4 Small Brilliant Shard · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 85: Get 2 Large Brilliant Shards · Disenchant: Professions tab (K by default)
+	-- plural, as words: Large Brilliant Shards = {item:14344} Large Brilliant Shard
+	["Get 2 Large Brilliant Shards · Disenchant: Professions tab (K by default)"] = "Edin: 2 Large Brilliant Shard · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 86: Get 4 Greater Eternal Essences · Disenchant: Professions tab (K by default)
+	-- plural, as words: Greater Eternal Essences = {item:16203} Greater Eternal Essence
+	["Get 4 Greater Eternal Essences · Disenchant: Professions tab (K by default)"] = "Edin: 4 Greater Eternal Essence · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 87: Get 10 Illusion Dust · Disenchant: Professions tab (K by default)
+	-- {item:16204} Illusion Dust
+	["Get 10 {item:16204} · Disenchant: Professions tab (K by default)"] = "Edin: 10 {item:16204} · Disenchant: “Professions” sekmesi (varsayılan K)",
+
+	-- Step 88: Get 1 Arcanite Rod
+	-- {item:16206} Arcanite Rod
+	["Get 1 {item:16206}"] = "Edin: 1 {item:16206}",
+
+	-- Step 89: Buy Formula: Runed Arcanite Rod · Lorelae Wintersong
+	-- {item:16243} Formula: Runed Arcanite Rod · {npc:12022} Lorelae Wintersong
+	["Buy {item:16243} · {npc:12022}"] = "Satın al: {item:16243} · {npc:12022}",
+
+	-- Step 90: Use Formula: Runed Arcanite Rod
+	-- {item:16243} Formula: Runed Arcanite Rod
+	["Use {item:16243}"] = "Kullan: {item:16243}",
+	-- {item:16207} Runed Arcanite Rod
+	["It teaches {item:16207}."] = "Öğrettiği tarif: {item:16207}.",
+
+	-- Step 91: Craft 1 Runed Arcanite Rod until 300
+	-- {item:16207} Runed Arcanite Rod
+	["Craft 1 {item:16207} until 300"] = "Üret: 1 {item:16207} → 300",
+	["A tool: many enchants at 300 need this rod."] = "Alet: 300'deki birçok enchant bu çubuğu ister.",
 }

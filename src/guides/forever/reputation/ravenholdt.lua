@@ -44,7 +44,6 @@ return {
 	-- {item:275706} Syndicate Uniform · {npc:266847} Anastasia Miller
 	["Put on the {item:275706} and go into Stromgarde. {npc:266847} waits on a ledge just outside the castle; players reach her by jumping from the roof of the house beside the ledge. Her stash is upstairs in a house near the keep."] = "{item:275706} eşyasını giy ve Stromgarde'a gir. {npc:266847}, kalenin hemen dışında bir çıkıntıda bekliyor. Oyuncular ona çıkıntının yanındaki evin çatısından atlayarak ulaşıyor. Zulası kale burcunun yakınındaki bir evin üst katında.",
 	-- {item:275709} Stolen Funds · {object:656405} Anastasia's Stash (no name in this language: may be words)
-	-- was: ["{item:275709}, in Anastasia's Stash upstairs"] = "{item:275709}, in Anastasias Versteck im Obergeschoss"
 	["{item:275709}, in {object:656405} upstairs"] = "{item:275709}, üst kattaki {object:656405} içinde",
 
 	-- Step 7: Thoradin's Wall: the shipment
@@ -101,6 +100,7 @@ return {
 	-- {quest:8234} Sealed Azure Bag
 	-- plural, as words: Timbermaw Shamans = {npc:6188} Timbermaw Shaman
 	["{quest:8234}: Timbermaw Shamans"] = "{quest:8234}: Timbermaw Shaman'lar",
+	["his teleport up to Xylem's tower"] = "Xylem'in kulesine çıkaran ışınlaması",
 	-- {item:20023} Encoded Fragment
 	-- plural, as words: Forest Oozes = {npc:8766} Forest Ooze
 	["{item:20023}: Forest Oozes"] = "{item:20023}: Forest Ooze'lar",

@@ -31,7 +31,7 @@ return {
 	-- {area:154} Deathknell
 	["Around {area:154}"] = "{area:154} çevresi",
 	-- {object:164662} Equipment Boxes · {quest:380} Night Web's Hollow · {npc:271961} Webbed Forsaken · {npc:1919} Samuel Fipps · {object:178090} Marla's Grave
-	["The {object:164662} are all around the village. {quest:380} is the mine north-west; the {npc:271961} hang inside. {npc:1919} waits at the ruined camp by the road north-east: bury his remains at {object:178090}, in the front row of the village graveyard."] = "{object:164662} köyün her yanında. {quest:380} kuzeybatıdaki maden, {npc:271961} içeride asılı. {npc:1919}, kuzeydoğudaki yolun yanındaki yıkık kampta bekliyor: kalıntılarını köy mezarlığının ön sırasındaki {object:178090} içine göm.",
+	["The {object:164662} are all around the village. {quest:380} is the mine to the north-west, with the {npc:271961} inside. {npc:1919} is at the ruined camp by the road to the north-east, and {object:178090} is in the front row of the village graveyard."] = "{object:164662} köyün her yanında. {quest:380} kuzeybatıdaki maden, içinde {npc:271961} var. {npc:1919} kuzeydoğuya giden yolun yanındaki yıkık kampta, {object:178090} de köy mezarlığının ön sırasında.",
 	-- {npc:271961} Webbed Forsaken
 	["{npc:271961} freed"] = "{npc:271961} serbest",
 	-- {object:178090} Marla's Grave · {item:16333} Samuel's Remains
@@ -59,8 +59,8 @@ return {
 	-- Step 9: Around Brill
 	-- {area:159} Brill
 	["Around {area:159}"] = "{area:159} çevresi",
-	-- {item:286176} Executor's Motivator · {area:159} Brill · {quest:99141} Patience · {npc:1496} Deathguard Dillinger · {npc:251001} Deathguard Kristof · {npc:10666} Gordo · {npc:1525} Rotting Dead
-	["Use the {item:286176} on five Deathguards around {area:159}. For {quest:99141}, talk to {npc:1496} west of {area:159}, {npc:251001} at the waystation east of it and {npc:10666} on the road. The Rot Hide gnolls dig at the mass grave north of {area:159}. The {npc:1525} walk around the old bridge west of {area:159}; the dry branches lie under the trees there. Darkhounds roam everywhere."] = "{item:286176} eşyasını {area:159} çevresindeki beş Deathguard üzerinde kullan. {quest:99141} için {area:159} batısındaki {npc:1496}, doğusundaki konaklama yerinde {npc:251001} ve yoldaki {npc:10666} ile konuş. Rot Hide gnoll'ları {area:159} kuzeyindeki toplu mezarda kazıyor. {npc:1525}, {area:159} batısındaki eski köprünün çevresinde yürüyor. Kuru dallar oradaki ağaçların altında yatıyor. Darkhound'lar her yerde dolaşıyor.",
+	-- {area:159} Brill · {npc:10666} Gordo · {npc:1525} Rotting Dead
+	["The Deathguards are around {area:159}: Dillinger west of town, Kristof at the waystation east of it and {npc:10666} on the road. The Rot Hide gnolls dig at the mass grave north of {area:159}, the {npc:1525} walk around the old bridge west of it with the dry branches under the trees there, and Darkhounds roam everywhere."] = "Deathguard'lar {area:159} çevresinde: Dillinger kasabanın batısında, Kristof doğusundaki konak yerinde, {npc:10666} de yolda. Rot Hide gnoll'ları {area:159} kasabasının kuzeyindeki toplu mezarı kazıyor. {npc:1525} yaratıkları batıdaki eski köprünün çevresinde dolaşır, kuru dallar da oradaki ağaçların altında. Darkhound'lar her yerde dolaşır.",
 	-- {area:159} Brill
 	["Motivate 5 Deathguards: the Deathguards around {area:159}"] = "5 Deathguard'ı motive et: {area:159} çevresindeki Deathguard'lar",
 
@@ -108,8 +108,8 @@ return {
 	["The level 55 to 60 quests pay in full. First the {area:152}: {npc:10879}, by the {faction:68}'s elevators, sends you there. Lady Sylvanas in the {object:36126} gives {quest:5961}, an introduction to {npc:11878}: {quest:6136}, his last quest here, needs it handed in."] = "55-60. seviye görevler tam ödül verir. Önce {area:152}: {faction:68} asansörlerinin yanındaki {npc:10879} seni oraya yollar. {object:36126} içindeki Lady Sylvanas, {npc:11878} için bir tanıştırma olan {quest:5961} görevini verir: buradaki son görevi {quest:6136}, onun teslim edilmiş olmasını ister.",
 
 	-- Step 18: Bulwark: Scarlet Diversions
-	-- {area:152} Bulwark · {zone:1422} Western Plaguelands · {npc:10837} High Executor Derrington · {faction:68} Undercity · {item:12814} Flame in a Bottle · {area:200} Dalson's Tears · {area:199} Felstone Field · {item:12807} Scourge Banner
-	["{area:152} is the Forsaken camp on the road from Tirisfal into the {zone:1422}. {npc:10837}'s chain sends you against the Scourge cauldrons of the {zone:1422}: about 820 {faction:68} reputation. Take a {item:12814} from the box beside him; burn the command tent of the Scarlet camp between {area:200} and {area:199} and plant the {item:12807} beside it."] = "{area:152}, Tirisfal'dan {zone:1422} bölgesine giden yoldaki Forsaken kampı. {npc:10837} zinciri seni {zone:1422} bölgesinin Scourge kazanlarına karşı gönderir: yaklaşık 820 {faction:68} itibarı. Yanındaki kutudan bir {item:12814} al. {area:200} ile {area:199} arasındaki Scarlet kampının komuta çadırını yak ve yanına {item:12807} dik.",
+	-- {area:152} Bulwark · {zone:1422} Western Plaguelands · {npc:10837} High Executor Derrington · {faction:68} Undercity
+	["{area:152} is the Forsaken camp on the road from Tirisfal into the {zone:1422}. {npc:10837}'s chain against the Scourge cauldrons is worth about 820 {faction:68} reputation."] = "{area:152}, Tirisfal'dan {zone:1422} bölgesine giden yoldaki Forsaken kampı. {npc:10837} adlı NPC'nin Scourge kazanlarına karşı zinciri yaklaşık 820 {faction:68} itibarı değerinde.",
 	-- {quest:5096} Scarlet Diversions
 	["{quest:5096}, +100 (level 53)"] = "{quest:5096}, +100 (seviye 53)",
 	-- {object:176088} Scarlet Crusade Forward Camp (no name in this language: may be words)
@@ -124,8 +124,8 @@ return {
 	-- Step 20: Felstone Field and the Andorhal towers
 	-- {area:199} Felstone Field
 	["{area:199} and the Andorhal towers"] = "{area:199} ve Andorhal kuleleri",
-	-- {npc:11075} Cauldron Lord Bilemaw · {area:199} Felstone Field · {quest:5230} Return to the Bulwark · {item:12815} Beacon Torch
-	["{npc:11075} guards the cauldron at {area:199}. Click the cauldron after the kill to start {quest:5230}. Mark the four towers of Andorhal with the {item:12815} at their doors."] = "{npc:11075}, {area:199} içindeki kazanı koruyor. {quest:5230} görevini başlatmak için öldürmeden sonra kazana tıkla. Andorhal'ın dört kulesini kapılarında {item:12815} ile işaretle.",
+	-- {npc:11075} Cauldron Lord Bilemaw · {area:199} Felstone Field
+	["{npc:11075} guards the cauldron at {area:199}."] = "{npc:11075}, {area:199} tarlasındaki kazanı korur.",
 	-- {object:176361} Scourge Cauldron
 	["the {object:176361}"] = "{object:176361}",
 	-- {npc:10902} Andorhal Tower One · {item:12815} Beacon Torch
@@ -174,9 +174,9 @@ return {
 	-- Step 29: Plaguebats, Quel'Lithien Lodge and Corin's Crossing
 	-- {area:2276} Quel'Lithien Lodge · {area:2264} Corin's Crossing
 	["Plaguebats, {area:2276} and {area:2264}"] = "Plaguebat'lar, {area:2276} ve {area:2264}",
-	-- {area:2276} Quel'Lithien Lodge · {area:2268} Light's Hope Chapel · {item:15847} Quel'Thalas Registry · {area:2264} Corin's Crossing · {item:15447} Living Rot · {item:15454} Mortar and Pestle · {item:15448} Coagulated Rot
+	-- {area:2276} Quel'Lithien Lodge · {item:15847} Quel'Thalas Registry · {area:2268} Light's Hope Chapel · {area:2264} Corin's Crossing · {item:15447} Living Rot
 	-- plural, as words: Noxious Plaguebats = {npc:8601} Noxious Plaguebat · Monstrous Plaguebats = {npc:8602} Monstrous Plaguebat
-	["The Noxious Plaguebats fly in the south of the zone, the Monstrous Plaguebats further north-west. {area:2276} is north-west of {area:2268}; the {item:15847} lies inside. Do {area:2264} last: its Scourge drop {item:15447}, which lasts only 10 minutes. With 7 in your bags, use the {item:15454} at once for the {item:15448}."] = "Noxious Plaguebat'lar bölgenin güneyinde, Monstrous Plaguebat'lar daha kuzeybatıda uçuyor. {area:2276}, {area:2268} kuzeybatısında, {item:15847} içeride yatıyor. {area:2264} kesimini en sona bırak: Scourge'ları yalnızca 10 dakika dayanan {item:15447} düşürür. Çantanda 7 tane olunca {item:15448} için hemen {item:15454} eşyasını kullan.",
+	["Noxious Plaguebats fly in the south of the zone and Monstrous Plaguebats further north-west. {area:2276}, with the {item:15847} inside, is north-west of {area:2268}. The Scourge at {area:2264} drop {item:15447}, which lasts only 10 minutes."] = "Noxious Plaguebat'lar bölgenin güneyinde, Monstrous Plaguebat'lar daha kuzeybatıda uçar. İçinde {item:15847} olan {area:2276}, {area:2268} kesiminin kuzeybatısında. {area:2264} kesimindeki Scourge yaratıkları yalnız 10 dakika süren {item:15447} düşürür.",
 	-- {item:15448} Coagulated Rot · {item:15447} Living Rot · {item:15454} Mortar and Pestle
 	["{item:15448}: 7 {item:15447} and the {item:15454}"] = "{item:15448}: 7 {item:15447} ve {item:15454}",
 
@@ -222,13 +222,14 @@ return {
 	-- {area:978} Zul'Farrak · {object:142715} Tablet of Theka
 	["{area:978}: the {object:142715}"] = "{area:978}: {object:142715}",
 	-- {area:978} Zul'Farrak · {zone:1446} Tanaris · {npc:7272} Theka the Martyr · {object:142715} Tablet of Theka
-	["{area:978} is a level 44 to 54 dungeon in northern {zone:1446}; a level 60 can clear the way alone, or bring a group. {npc:7272}, an elite troll, guards his tomb in the instance: kill him and read the {object:142715} there."] = "{area:978}, {zone:1446} bölgesinin kuzeyinde seviye 44 ila 54 bir zindan. Seviye 60 biri yolu tek başına temizleyebilir ya da bir grup getir. Elit bir trol olan {npc:7272}, instance içinde mezarını koruyor: onu öldür ve oradaki {object:142715} nesnesini oku.",
+	-- was: ["{area:978} is a level 44 to 54 dungeon in northern {zone:1446}; a level 60 can clear the way alone, or bring a group. {npc:7272}, an elite troll, guards his tomb in the instance: kill him and read the {object:142715} there."] = "{area:978} ist ein Dungeon der Stufen 44 bis 54 im Norden von {zone:1446}; ein Spieler der Stufe 60 kann den Weg allein räumen, oder bring eine Gruppe mit. {npc:7272}, ein Elite-Troll, bewacht sein Grab in der Instanz: Töte ihn und lies dort die {object:142715}."
+	["{area:978} is a level 44 to 54 dungeon in northern {zone:1446}; a level 60 can clear the way alone, or bring a group. {npc:7272}, an elite troll, guards his tomb and the {object:142715} in the instance."] = "{area:978}, kuzey {zone:1446} bölgesinde seviye 44 ila 54 bir zindan. Seviye 60 biri yolu tek başına temizleyebilir ya da bir grup getir. Elit bir trol olan {npc:7272}, instance içinde mezarını ve {object:142715} nesnesini koruyor.",
 	-- {object:142715} Tablet of Theka
 	["read the {object:142715}"] = "{object:142715} nesnesini oku",
 
 	-- Step 38: Shadra'Alor: Shadra
-	-- {item:9323} Gadrin's Parchment · {area:353} Shadra'Alor · {npc:2707} Shadra
-	["Read {item:9323} at the altar of {area:353} to call {npc:2707}, an elite level 55 spider: she drops her venom every time."] = "Seviye 55 elit bir örümcek olan {npc:2707} yaratığını çağırmak için {area:353} sunağında {item:9323} eşyasını oku: zehrini her seferinde düşürür.",
+	-- {npc:2707} Shadra
+	["{npc:2707}, an elite level 55 spider, always drops her venom."] = "Seviye 55 elit bir örümcek olan {npc:2707} zehrini her zaman düşürür.",
 	-- {item:9324} Shadra's Venom · {npc:2707} Shadra
 	["{item:9324}, from {npc:2707}"] = "{item:9324}, kaynak: {npc:2707}",
 
