@@ -30,12 +30,8 @@ return {
 	["{quest:4084}'s {item:11172} and {item:11173} come from {area:1767} on this guide's ride north; {npc:9116} takes them at the end of the guide, back here."] = "{quest:4084} görevinin {item:11172} ve {item:11173} eşyaları bu rehberin kuzey yolculuğunda {area:1767} ormanından gelir. Onları rehberin sonunda, burada {npc:9116} alır.",
 
 	-- Step 7: Rakaiah
-	-- {npc:11019} Jessir Moonbow · {npc:9518} Rakaiah · {item:13140} Blood Red Key · {area:1763} Jaedenar
-	["Only if {npc:11019} sent you after {npc:9518} (the {item:13140}'s chain): on the ride north, turn west into {area:1763}. {npc:9518} (56) stands by the remains of Trey Lightforge at the edge of the camp, well under you now; Trey's remains go back to {npc:11019} at the end of this guide."] = "Yalnız {npc:11019} seni {npc:9518} yaratığının peşine gönderdiyse ({item:13140} zinciri): kuzeye giderken batıya, {area:1763} tapınağına dön. {npc:9518} (56) kampın kenarında Trey Lightforge'un kalıntılarının yanında duruyor, artık senden epey düşük. Trey'in kalıntılarını bu rehberin sonunda {npc:11019} yanına geri götür.",
-
-	-- Step 8: Remains of Trey Lightforge
-	-- {area:1763} Jaedenar · {npc:11019} Jessir Moonbow
-	["Trey Lightforge's remains lie at the edge of the {area:1763} camp, west of the road: they go back to {npc:11019} at the end of this guide."] = "Trey Lightforge'un kalıntıları {area:1763} kampının kenarında, yolun batısında: bu rehberin sonunda {npc:11019} yanına geri gider.",
+	-- {npc:11019} Jessir Moonbow · {npc:9518} Rakaiah · {item:13140} Blood Red Key · {area:1763} Jaedenar · {area:1770} Shadow Hold
+	["Only if {npc:11019} sent you after {npc:9518} (the {item:13140}'s chain): on the ride north, turn west into {area:1763} and go into {area:1770}, the cave at the back of the camp. {npc:9518} (56) and the remains of Trey Lightforge are inside: kill her first, then the remains take her quest and give the next, which goes back to {npc:11019} at the end of this guide."] = "Yalnız {npc:11019} seni {npc:9518} peşine gönderdiyse ({item:13140} zinciri): kuzeye giderken batıya, {area:1763} kesimine dön ve kampın arkasındaki mağara {area:1770} içine gir. {npc:9518} (56) ve Trey Lightforge'un kalıntıları içeride: önce onu öldür, sonra kalıntılar görevini alıp sonrakini verir. O da bu rehberin sonunda {npc:11019} yanına gider.",
 
 	-- Step 9: Trull Failbane
 	-- {area:1763} Jaedenar · {area:1997} Bloodvenom Post
@@ -49,7 +45,6 @@ return {
 	-- Step 11: Toxic Horrors
 	-- {zone:1448} Felwood · {area:1767} Irontree Woods · {quest:5086} Toxic Horrors · {npc:9116} Eridan Bluewind · {item:11173} Irontree Heart · {item:11172} Silvery Claws · {npc:14524} Vartrus the Ancient
 	-- plural, as words: Irontree Wanderers = {npc:7138} Irontree Wanderer · Ancient Irontree Walkers = {npc:235912} Ancient Irontree Walker
-	-- was: ["Ride north up the {zone:1448} road to {area:1767}; the {quest:5086} ooze between the trees, and most of them drop a droplet.\nCareful: Ancient Irontree Walkers, level 59 elites, walk among the {quest:5086}, and {npc:14524} (63, elite) roams the woods: work the Horrors at the north tip of {area:1767}, one at a time."] = "Reite die Straße von {zone:1448} nach Norden zu {area:1767}; die {quest:5086} sickern zwischen den Bäumen umher, und die meisten lassen ein Tröpfchen fallen.\nVorsicht: Uralte Eisenbaumwandler, Elites der Stufe 59, laufen zwischen den {quest:5086} umher, und {npc:14524} (63, Elite) streift durch die Wälder: Kümmere dich einzeln um die Schrecken an der Nordspitze von {area:1767}."
 	["Ride north up the {zone:1448} road to {area:1767}; the {quest:5086} ooze between the trees, and most of them drop a droplet. The Irontree Wanderers and Stompers (52-53) there carry {npc:9116}'s {item:11173}, the Angerclaw bears and Felpaw wolves his {item:11172}.\nCareful: Ancient Irontree Walkers, level 59 elites, walk among the {quest:5086}, and {npc:14524} (63, elite) roams the woods: work the Horrors at the north tip of {area:1767}, one at a time."] = "{zone:1448} yolu boyunca kuzeye, {area:1767} ormanına sür. {quest:5086} yaratıkları ağaçların arasında sızıyor, çoğu bir damla düşürür. Oradaki Irontree Wanderer ve Stomper yaratıkları (52-53) {npc:9116} için {item:11173}, Angerclaw ayıları ve Felpaw kurtları da {item:11172} taşıyor.\nDikkat: {quest:5086} yaratıklarının arasında 59. seviye elit Ancient Irontree Walker'lar yürüyor, {npc:14524} (63, elit) de ormanda dolaşıyor: Horror'ları {area:1767} ormanının kuzey ucunda tek tek avla.",
 
 	-- Step 13: Umber
@@ -117,10 +112,10 @@ return {
 	["On the ride north to {area:2255}, the Ice Thistle Yetis (55-56) in the hills south-east of the town carry Vizzie's {item:258323}: four pieces."] = "Kuzeye, {area:2255} kasabasına sürerken kasabanın güneydoğusundaki tepelerde Ice Thistle Yeti yaratıkları (55-56) Vizzie'nin {item:258323} postasını taşıyor: dört parça.",
 
 	-- Step 30: Are We There, Yeti?
-	-- {area:2255} Everlook
-	["Ride north to {area:2255}."] = "Kuzeye, {area:2255} kasabasına sür.",
-	-- {npc:10978} Legacki · {npc:10980} Umi's Mechanical Yeti
-	["Scare {npc:10978} with {npc:10980}"] = "{npc:10978} adlı NPC'yi {npc:10980} ile korkut",
+	-- {npc:10978} Legacki · {area:2255} Everlook
+	["{npc:10978} is in {area:2255}, to the north."] = "{npc:10978} kuzeyde, {area:2255} kasabasında.",
+	-- {npc:10978} Legacki · {item:12928} Umi's Mechanical Yeti
+	["Scare {npc:10978} with {item:12928}"] = "{npc:10978} adlı NPC'yi {item:12928} ile korkut",
 
 	-- Step 31: Everlook
 	-- {npc:11118} Innkeeper Vizzie · {quest:93406} Unfrozen Deliveries

@@ -78,15 +78,15 @@ return {
 	["Back east to {area:358}: the Bristleback Shamans stand among the quilboar there."] = "Doğuya, {area:358} vadisine dön: Bristleback Shaman yaratıkları oradaki quilboarların arasında duruyor.",
 
 	-- Step 14: Call of Earth
-	-- {npc:5888} Seer Ravenfeather · {npc:5891} Minor Manifestation of Earth · {item:6635} Earth Sapta · {item:6656} Rough Quartz
-	["Back to {npc:5888} in the camp. The {npc:5891} waits on the mesa east of the camp: drink the {item:6635} there to see it, then take the {item:6656} back to the Seer."] = "Kamptaki {npc:5888} yanına dön. {npc:5891} kampın doğusundaki platoda bekliyor: onu görmek için orada {item:6635} iç, sonra {item:6656} eşyasını kâhine geri götür.",
+	-- {item:6635} Earth Sapta · {npc:5891} Minor Manifestation of Earth
+	["Only the {item:6635} shows the {npc:5891}, on the mesa east of the camp."] = "Kampın doğusundaki yayladaki {npc:5891} yaratığını yalnız {item:6635} gösterir.",
 	-- {npc:5888} Seer Ravenfeather · {npc:5873} Stoneskin Totem · {item:5175} Earth Totem
 	["{npc:5888}: {npc:5873} and your {item:5175}"] = "{npc:5888}: {npc:5873} ve {item:5175}",
 
 	-- Step 15: Kaga Wildhoof
-	-- {area:220} Red Cloud Mesa · {npc:265810} Kaga Wildhoof · {area:222} Bloodhoof Village · {spell:1229451} Boosted Rest · {zone:1456} Thunder Bluff · {zone:1413} Barrens
-	-- was: ["Follow the road north out of {area:220}. {npc:265810} waits on the road just south of {area:222}; /sit by her campfire until you get Boosted Rest. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof or on the {zone:1456} stop."] = "Folge der Straße nach Norden aus {area:220} hinaus. {npc:265810} wartet an der Straße kurz südlich von {area:222}; /sit an ihrem Lagerfeuer, bis du Verbesserter Ruhebonus bekommst. Hast du einen Beruf gelernt, bietet Kaga auch Camping 101 an, das ihr Lehrer annimmt: in Bluthuf oder an der Haltestelle in {zone:1456}."
-	["Follow the road north out of {area:220}. {npc:265810} waits on the road just south of {area:222}; /sit by her campfire until you get {spell:1229451}. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof, on the {zone:1456} stop, or in the western {zone:1413} for engineering."] = "{area:220} tepesinden kuzeye çıkan yolu izle. {npc:265810}, {area:222} köyünün hemen güneyinde yolda bekliyor. {spell:1229451} gelene dek kamp ateşinin yanında /sit ile otur. Bir meslek öğrendiysen Kaga o mesleğin Camping 101 görevini de verir. Görevi mesleğin eğitmeni teslim alır: Bloodhoof'ta, {zone:1456} durağında ya da engineering için batı {zone:1413} bölgesinde.",
+	-- {npc:265810} Kaga Wildhoof · {area:222} Bloodhoof Village · {area:220} Red Cloud Mesa · {spell:1229451} Boosted Rest · {zone:1456} Thunder Bluff · {zone:1413} Barrens
+	-- was: ["Follow the road north out of {area:220}. {npc:265810} waits on the road just south of {area:222}; /sit by her campfire until you get {spell:1229451}. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof, on the {zone:1456} stop, or in the western {zone:1413} for engineering."] = "Folge der Straße nach Norden aus {area:220} hinaus. {npc:265810} wartet an der Straße direkt südlich von {area:222}; /sit an ihrem Lagerfeuer, bis du {spell:1229451} bekommst. Mit einem erlernten Beruf bietet Kaga auch dessen Camping 101 an, das sein Lehrer annimmt: im Dorf der Bluthufe, beim Stopp in {zone:1456} oder im Westen von {zone:1413} für Ingenieurskunst."
+	["{npc:265810} waits on the road just south of {area:222}, north out of {area:220}, and sitting by her campfire gives {spell:1229451}. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof, on the {zone:1456} stop, or in the western {zone:1413} for engineering."] = "{npc:265810}, {area:220} yaylasından kuzeye çıkınca, {area:222} köyünün hemen güneyinde yolda bekliyor. Kamp ateşinin yanında oturmak {spell:1229451} verir. Bir meslek öğrendiysen Kaga o mesleğin Camping 101 görevini de verir. Görevi mesleğin eğitmeni teslim alır: Bloodhoof'ta, {zone:1456} durağında ya da Engineering için batı {zone:1413} bölgesinde.",
 	-- {spell:1229451} Boosted Rest
 	["/sit by Kaga's campfire until you get {spell:1229451}"] = "{spell:1229451} gelene kadar Kaga'nın kamp ateşinin yanında otur (/sit)",
 
@@ -252,7 +252,7 @@ return {
 	-- Step 50: Dwarven Digging
 	-- {area:404} Bael'dun Digsite
 	-- plural, as words: Prospector's Picks = {item:4702} Prospector's Pick
-	["The dwarves of the {area:404} carry the Prospector's Picks. Smash them at the dwarves' forge in the digsite."] = "Prospector's Pick eşyalarını {area:404} kazı alanındaki cüceler taşıyor. Onları kazı alanındaki cüce ocağında parçala.",
+	["The dwarves of the {area:404} carry the Prospector's Picks."] = "{area:404} kazısındaki cüceler Prospector's Pick'leri taşır.",
 	-- {item:4703} Broken Tools
 	["{item:4703}, at the digsite forge"] = "{item:4703}, kazı alanındaki ocakta",
 
@@ -291,8 +291,8 @@ return {
 	["Ride a lift up to the mesas. {npc:2995} keeps the wind riders on the central rise; {npc:3057} stands in the great tent there."] = "Bir asansörle platolara çık. {npc:2995} ortadaki tepede rüzgâr binicilerine bakıyor. {npc:3057} oradaki büyük çadırda duruyor.",
 
 	-- Step 57: Traditions of the Bluff
-	-- {npc:269068} Eylah Sunhorn · {npc:3014} Nida Winterhoof · {npc:3012} Nata Dawnstrider · {npc:3005} Mahu · {npc:3027} Naal Mistrunner · {item:278078} Prepared Incense
-	["{npc:269068} wants tauren incense: buy its four parts from {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier, then combine them into {item:278078}."] = "{npc:269068} tauren tütsüsü istiyor: dört parçasını şifalı ot satıcısı {npc:3014}, Enchanting satıcısı {npc:3012}, Leatherworking satıcısı {npc:3005} ve Cooking satıcısı {npc:3027} adlı NPC'lerden satın al, sonra bunları birleştirerek {item:278078} yap.",
+	-- {npc:269068} Eylah Sunhorn · {npc:3014} Nida Winterhoof · {npc:3012} Nata Dawnstrider · {npc:3005} Mahu · {npc:3027} Naal Mistrunner
+	["{npc:269068} wants tauren incense, made from four parts that {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier sell."] = "{npc:269068} tauren tütsüsü istiyor. Tütsü dört parçadan yapılır: bunları şifacı {npc:3014}, enchanting malzemecisi {npc:3012}, leatherworking malzemecisi {npc:3005} ve aşçılık malzemecisi {npc:3027} satar.",
 	-- {npc:2987} Eyahn Eagletalon · {npc:269068} Eylah Sunhorn
 	["{npc:2987}, beside {npc:269068}"] = "{npc:2987}, {npc:269068} yanında",
 	-- {item:278079} Bundle of Herbs · {npc:3014} Nida Winterhoof

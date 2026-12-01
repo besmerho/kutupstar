@@ -114,8 +114,9 @@ return {
 	-- Step 15: Gelkis: Test Your Theory
 	-- {quest:93045} Test Your Theory
 	["Gelkis: {quest:93045}"] = "Gelkis: {quest:93045}",
-	-- {npc:5397} Uthek the Wise · {item:6071} Draenethyst Crystal · {item:256061} Uthek's Draenethyst Staff · {item:255945} Accursed Skull · {npc:253177} Nerlokh
-	["From the quest data: {npc:5397} gives you her staff and a {item:6071}. Put them together into {item:256061}, take it to the ritual site by the pond just east of the village and dispel the curse on the {item:255945}. Then east again to {npc:253177}."] = "Görev verisine göre: {npc:5397} sana asasını ve bir {item:6071} verir. Onları birleştirip {item:256061} yap, köyün hemen doğusundaki göletin yanındaki ayin yerine götür ve {item:255945} üzerindeki laneti boz. Sonra yine doğuya, {npc:253177} yanına.",
+	-- {npc:5397} Uthek the Wise · {item:6071} Draenethyst Crystal · {item:258661} Uthek's Draenethyst Staff · {item:255945} Accursed Skull · {npc:253177} Nerlokh
+	-- was: ["From the quest data: {npc:5397} gives you her staff and a {item:6071}. Put them together into {item:256061}, take it to the ritual site by the pond just east of the village and dispel the curse on the {item:255945}. Then east again to {npc:253177}."] = "Aus den Questdaten: {npc:5397} gibt dir ihren Stab und {item:6071}. Füge sie zu {item:256061} zusammen, bring ihn zum Ritualplatz am Teich gleich östlich des Dorfes und brich den Fluch auf {item:255945}. Dann wieder nach Osten zu {npc:253177}."
+	["From the quest data: {npc:5397} gives you her staff and a {item:6071}. Put them together into {item:258661}, take it to the ritual site by the pond just east of the village and dispel the curse on the {item:255945}. Then east again to {npc:253177}."] = "Görev verisine göre: {npc:5397} sana asasını ve bir {item:6071} verir. Onları birleştirip {item:258661} yap, köyün hemen doğusundaki göletin yanındaki ayin yerine götür ve {item:255945} üzerindeki laneti boz. Sonra yine doğuya, {npc:253177} yanına.",
 	-- {item:255945} Accursed Skull
 	["dispel the {item:255945} by the pond"] = "göletin yanında {item:255945} lanetini boz",
 
@@ -127,9 +128,9 @@ return {
 
 	-- Step 17: Gelkis: the heart of the valley
 	["Gelkis: the heart of the valley"] = "Gelkis: vadinin kalbi",
-	-- {npc:253177} Nerlokh · {npc:253446} Haggard Bones · {item:256061} Uthek's Draenethyst Staff
-	-- plural, as words: Gelkis Captives = {npc:253431} Gelkis Captive · Magram Necrokhans = {npc:253274} Magram Necrokhan
-	["From the quest data: east of {npc:253177}, in the heart of the valley, the Magram hold Gelkis Captives: free five. Among them lie {npc:253446}, failed summons stuck in the ground: lay eight to rest with {item:256061}, which the quest gives you. Corpsefeeders and Magram Necrokhans, elite and level 45, walk the valley and attack a friend of the Gelkis: let them pass before you pull."] = "Görev verisine göre: {npc:253177} yanının doğusunda, vadinin ortasında Magram'lar Gelkis Captive'leri tutuyor: beşini serbest bırak. Aralarında yere saplanıp kalmış başarısız çağrılar olan {npc:253446} yatıyor: görevin verdiği {item:256061} ile sekizini huzura kavuştur. Elit ve 45. seviye Corpsefeeder ve Magram Necrokhan'lar vadide yürür ve Gelkis'lerin dostuna saldırır: çekmeden önce geçmelerine izin ver.",
+	-- {npc:253446} Haggard Bones
+	-- plural, as words: Magram Necrokhans = {npc:253274} Magram Necrokhan
+	["The {npc:253446} are failed summons stuck in the ground. Corpsefeeders and Magram Necrokhans, level 45 elites, patrol the valley and attack friends of the Gelkis."] = "{npc:253446} yaratıkları yere saplanıp kalmış başarısız çağırmalar. Seviye 45 elit Corpsefeeder ve Magram Necrokhan'lar vadide devriye gezer, Gelkis dostlarına saldırır.",
 	-- {npc:253446} Haggard Bones
 	["Lay {npc:253446} to rest"] = "{npc:253446} yaratığını huzura kavuştur",
 	-- plural, as words: Gelkis Captives = {npc:253431} Gelkis Captive
@@ -243,7 +244,7 @@ return {
 	["Magram: {quest:92873}"] = "Magram: {quest:92873}",
 	-- {npc:253136} Orgrul · {item:254870} Rudimentary Necromancy Staff
 	-- plural, as words: Nascent Undead Ravagers = {npc:253360} Nascent Undead Ravager · Well Cursed Bones = {item:254842} Well Cursed Bone
-	["From the quest data: {npc:253136} gives you a {item:254870}. He laid out two skeletons on the hill just east of his post: put the staff to use there, and the Nascent Undead Ravagers give the Well Cursed Bones."] = "Görev verisine göre: {npc:253136} sana bir {item:254870} verir. Karakolunun hemen doğusundaki tepeye iki iskelet serdi: asayı orada kullan, Nascent Undead Ravager yaratıkları Well Cursed Bone kemiklerini verir.",
+	["From the quest data: {npc:253136}'s {item:254870} raises the two skeletons he laid out on the hill just east of his post, and the Nascent Undead Ravagers give the Well Cursed Bones."] = "Görev verisine göre: {npc:253136} adlı NPC'nin {item:254870} eşyası, karakolunun hemen doğusundaki tepeye serdiği iki iskeleti kaldırır. Nascent Undead Ravager'lar Well Cursed Bone'ları verir.",
 	-- plural, as words: Well Cursed Bones = {item:254842} Well Cursed Bone · Nascent Undead Ravagers = {npc:253360} Nascent Undead Ravager
 	["Well Cursed Bones: Nascent Undead Ravagers"] = "Well Cursed Bone kemikleri: Nascent Undead Ravager yaratıkları",
 
@@ -255,9 +256,9 @@ return {
 
 	-- Step 35: Magram: the heart of the valley
 	["Magram: the heart of the valley"] = "Magram: vadinin kalbi",
-	-- {npc:253136} Orgrul · {npc:253446} Haggard Bones
-	-- plural, as words: Gelkis Captives = {npc:253431} Gelkis Captive · Magram Necrokhans = {npc:253274} Magram Necrokhan
-	["From the quest data: south-east of {npc:253136}, in the heart of the valley, the Magram keep Gelkis Captives: kill five. The {npc:253446} there are failed summons stuck in the ground: raise ten with the Enhanced Necromancy Staff Orgrul gave you, and kill the ones that fight back. Corpsefeeders, elite and level 45, walk the valley and attack anyone; the Magram Necrokhans, elite too, leave a friend of the Magram alone."] = "Görev verisine göre: {npc:253136} yanının güneydoğusunda, vadinin ortasında Magram'lar Gelkis Captive'leri tutuyor: beşini öldür. Oradaki {npc:253446} yere saplanıp kalmış başarısız çağrılar: Orgrul'un verdiği Enhanced Necromancy Staff ile onunu kaldır, karşı koyanları öldür. Elit ve 45. seviye Corpsefeeder'lar vadide yürür ve herkese saldırır. Yine elit olan Magram Necrokhan'lar Magram'ların dostuna dokunmaz.",
+	-- {npc:253446} Haggard Bones
+	-- plural, as words: Magram Necrokhans = {npc:253274} Magram Necrokhan
+	["The {npc:253446} are failed summons stuck in the ground, and some fight back once raised. Corpsefeeders (level 45 elites) attack anyone, while the elite Magram Necrokhans leave friends of the Magram alone."] = "{npc:253446} yaratıkları yere saplanıp kalmış başarısız çağırmalar, bazıları kaldırılınca karşılık verir. Corpsefeeder'lar (seviye 45 elit) herkese saldırır, elit Magram Necrokhan'lar ise Magram dostlarına dokunmaz.",
 	-- {npc:253446} Haggard Bones
 	["Raise or slay {npc:253446}"] = "{npc:253446} yaratığını kaldır ya da öldür",
 

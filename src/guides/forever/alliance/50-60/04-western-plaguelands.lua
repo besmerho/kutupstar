@@ -184,7 +184,7 @@ return {
 	-- {npc:10926} Pamela Redpath
 	["{npc:10926}'s doll"] = "{npc:10926} adlı NPC'nin bebeği",
 	-- {area:2262} Darrowshire
-	["The three pieces of the doll lie in the ruined houses of {area:2262}; picking one up can call out ghosts. Combine them into the doll."] = "Bebeğin üç parçası {area:2262} köyünün yıkık evlerinde. Birini almak hayaletleri çağırabilir. Parçaları birleştirip bebeği yap.",
+	["The three doll pieces are in the ruined houses of {area:2262}. Picking one up can call out ghosts."] = "Üç bebek parçası {area:2262} kasabasının yıkık evlerinde. Birini almak hayaletleri çağırabilir.",
 	-- {item:12886} Pamela's Doll's Head
 	["{item:12886}; inside"] = "{item:12886}, içeride",
 	-- {item:12888} Pamela's Doll's Right Side
@@ -389,9 +389,8 @@ return {
 	-- Step 72: Plaguewood: kill these as you meet them
 	-- {area:2277} Plaguewood
 	["{area:2277}: kill these as you meet them"] = "{area:2277}: bunları karşılaştıkça öldür",
-	-- {area:2277} Plaguewood · {area:2627} Terrordale · {item:15042} Empty Termite Jar
-	-- plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound · Carrion Devourers = {npc:8605} Carrion Devourer
-	["West through the {area:2277} to {area:2627}: fill the {item:15042} at the big termite mounds, and kill the Frenzied Plaguehounds and the Carrion Devourers on the way.\nCareful: the Frenzied Plaguehounds are 57-58: pull them one at a time."] = "{area:2277} içinden batıya, {area:2627} kesimine geç: büyük termit yuvalarında {item:15042} eşyasını doldur, yolda Frenzied Plaguehound ve Carrion Devourer yaratıklarını öldür.\nDikkat: Frenzied Plaguehound'lar 57-58: tek tek çek.",
+	-- plural, as words: Frenzied Plaguehounds = {npc:8598} Frenzied Plaguehound
+	["The Frenzied Plaguehounds are level 57-58, so pulling more than one is dangerous."] = "Frenzied Plaguehound'lar seviye 57-58, birden fazlasını çekmek tehlikeli.",
 
 	-- Step 73: Augustus the Touched
 	-- {npc:12384} Augustus the Touched · {area:2627} Terrordale · {npc:11140} Egan · {npc:16184} Nerubian Overseer · {area:2626} Terrorweb Tunnel

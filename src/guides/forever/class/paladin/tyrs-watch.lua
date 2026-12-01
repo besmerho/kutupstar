@@ -11,7 +11,7 @@ return {
 
 	-- Step 1: Aramis Hammerhand
 	-- {npc:1569} Shadow Priest Sarvis · {item:282423} Consecrated Scroll · {quest:364} The Mindless Ones · {npc:244808} Aramis Hammerhand · {npc:259377} Injured Deathguard · {area:154} Deathknell · {spell:635} Holy Light
-	["{npc:1569} gives you a {item:282423} after {quest:364}: read it, then bring it to {npc:244808} by the church. He asks you to heal five {npc:259377} lying around {area:154}. {spell:635} hurts a Forsaken paladin a little each time: watch your health."] = "{quest:364} görevinden sonra {npc:1569} sana bir {item:282423} verir: oku, sonra onu kilisenin yanındaki {npc:244808} yanına götür. Senden {area:154} köyünün çevresinde yatan beş {npc:259377} yaratığını iyileştirmeni ister. {spell:635} bir Forsaken paladin'e her seferinde biraz hasar verir: canına dikkat et.",
+	["{npc:1569}'s {item:282423}, after {quest:364}, goes to {npc:244808} by the church, who wants five {npc:259377} around {area:154} healed. {spell:635} hurts a Forsaken paladin a little each time."] = "{quest:364} görevinden sonra {npc:1569} adlı NPC'nin {item:282423} eşyası kilisenin yanındaki {npc:244808} yanına gider. O da {area:154} çevresinde beş {npc:259377} iyileştirmeni ister. {spell:635} Forsaken bir Paladin'e her seferinde biraz hasar verir.",
 	-- {npc:259377} Injured Deathguard · {spell:635} Holy Light
 	["Heal 5 {npc:259377} with {spell:635}"] = "{spell:635} ile 5 {npc:259377} iyileştir",
 
@@ -121,7 +121,7 @@ return {
 	-- Step 21: Deathguard Falgan
 	-- {area:812} Venomweb Vale · {item:6866} Symbol of Life
 	-- plural, as words: Scarlet Crusaders = {npc:238286} Scarlet Crusader
-	["{area:812} is at the far east end of the glades, a long walk. Falgan lies dead among the Scarlet Crusaders there: target his body and use the {item:6866}, then talk to him at once, as he does not stay alive long. If he is already up (another player), just talk to him; if he died again, raise him again."] = "{area:812}, bozkırların en doğu ucunda, uzun bir yürüyüş. Falgan oradaki Scarlet Crusader yaratıklarının arasında ölü yatıyor: cesedini hedef al ve {item:6866} kullan, sonra hemen onunla konuş, çünkü uzun süre hayatta kalmaz. Zaten ayaktaysa (başka bir oyuncu), sadece onunla konuş. Yeniden öldüyse yeniden dirilt.",
+	["{area:812} is at the far east end of the glades, a long walk. Falgan lies dead among the Scarlet Crusaders there. Raised with the {item:6866}, he does not stay alive long, and another player may have raised him already."] = "{area:812} açıklıkların en doğu ucunda, uzun bir yürüyüş. Falgan oradaki Scarlet Crusader'ların arasında ölü yatıyor. {item:6866} ile diriltilse de uzun yaşamaz, onu başka bir oyuncu çoktan diriltmiş de olabilir.",
 
 	-- Step 22: The Scarlet attack plans
 	["The Scarlet attack plans"] = "Scarlet saldırı planları",

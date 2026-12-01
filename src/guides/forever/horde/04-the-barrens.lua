@@ -49,9 +49,8 @@ return {
 	["{npc:5911}: the soldiers and the pillager camp just east of {npc:3341}, on the way south"] = "{npc:5911}: askerler ve yağmacı güney yolunda, {npc:3341} adlı NPC'nin hemen doğusunda kamp kurmuş",
 
 	-- Step 8: Field of Giants
-	-- {npc:3341} Gann Stonespire · {area:390} Field of Giants
-	-- plural, as words: Silithid Mounds = {object:3685} Silithid Mound · Silithid Swarmers = {npc:3252} Silithid Swarmer
-	["South of Camp Taurajo, on the road to {npc:3341}, the Silithid Mounds dot the {area:390}; the eggs lie in them, and Silithid Swarmers come out to defend them.\nCareful: Silithid Swarmers in the area release many tiny adds that interrupt spells; damage shields such as Thorns kill them in one hit."] = "Camp Taurajo'nun güneyinde, {npc:3341} yolunda Silithid Mound yığınları {area:390} her yanına serpilmiş. Yumurtalar içlerinde, Silithid Swarmer yaratıkları da onları korumak için dışarı çıkar.\nDikkat: bölgedeki Silithid Swarmer yaratıkları büyüleri kesen çok sayıda minik yaratık salar. Thorns gibi hasar kalkanları onları tek vuruşta öldürür.",
+	-- plural, as words: Silithid Swarmers = {npc:3252} Silithid Swarmer
+	["Silithid Swarmers defend the mounds and release many tiny adds that interrupt spells, and damage shields such as Thorns kill those adds in one hit."] = "Silithid Swarmer'lar tümsekleri korur ve büyüleri kesen bir sürü minik yaratık salar. Thorns gibi hasar kalkanları bu yaratıkları tek vuruşta öldürür.",
 
 	-- Step 10: Brine
 	-- {npc:5899} Brine · {area:378} Camp Taurajo · {area:359} Bael Modan
@@ -102,8 +101,8 @@ return {
 
 	-- Step 20: The flying machine
 	["The flying machine"] = "Uçan makine",
-	-- {item:5021} Explosive Stick of Gann · {npc:3341} Gann Stonespire
-	["The dwarves' flying machine sits on its platform inside the dig site. Use the {item:5021} that {npc:3341} gave you on it."] = "Cücelerin uçan makinesi kazı alanının içindeki platformunda duruyor. {npc:3341} adlı NPC'nin sana verdiği {item:5021} eşyasını onun üzerinde kullan.",
+	-- {item:5021} Explosive Stick of Gann
+	["The {item:5021} destroys the dwarves' flying machine, on its platform inside the dig site."] = "{item:5021} cücelerin uçan makinesini, kazı alanındaki platformunda yok eder.",
 
 	-- Step 22: To Camp Taurajo
 	-- {area:378} Camp Taurajo
@@ -230,8 +229,8 @@ return {
 	-- {area:465} The Charred Vale
 	["{area:465}: kill these as you meet them"] = "{area:465}: bunları karşılaştıkça öldür",
 	-- {area:465} The Charred Vale · {item:16312} Incendrites
-	-- plural, as words: Gaea Seeds = {item:16205} Gaea Seed · Burning Destroyers = {npc:4038} Burning Destroyer · Scorched Basilisks = {npc:4041} Scorched Basilisk
-	["South-west of Sun Rock lies the burned {area:465}. Plant the Gaea Seeds in the dirt mounds on the valley floor; the fire elementals drop {item:16312}. Bloodfury Harpies and Ambushers nest on the north side, Slayers and Roguefeathers to the south. Careful: the Burning Destroyers, Scorched Basilisks and Bloodfury Storm Witches here are level 27 and the valley floor is crowded: pull one at a time and keep to its edges."] = "Sun Rock'un güneybatısında yanmış {area:465} vadisi uzanıyor. Gaea Seed tohumlarını vadi tabanındaki toprak tümseklerine ek, ateş elementalleri {item:16312} düşürür. Bloodfury Harpy ve Ambusher yaratıkları kuzey yakasında, Slayer ve Roguefeather'lar güneyde yuva yapmış. Dikkat: buradaki Burning Destroyer, Scorched Basilisk ve Bloodfury Storm Witch yaratıkları 27. seviye ve vadi tabanı kalabalık: tek tek çek ve kenarlarda kal.",
+	-- plural, as words: Burning Destroyers = {npc:4038} Burning Destroyer · Scorched Basilisks = {npc:4041} Scorched Basilisk
+	["{area:465} is south-west of Sun Rock, and its fire elementals drop {item:16312}. Bloodfury Harpies and Ambushers nest on the north side, Slayers and Roguefeathers to the south. Careful: Burning Destroyers, Scorched Basilisks and Bloodfury Storm Witches are level 27, and the valley floor is crowded."] = "{area:465}, Sun Rock'ın güneybatısında, ateş elementalleri de {item:16312} düşürür. Kuzey yakasında Bloodfury Harpy'ler ve Ambusher'lar, güneyde Slayer ve Roguefeather'lar yuvalanmış. Dikkat: Burning Destroyer, Scorched Basilisk ve Bloodfury Storm Witch'ler seviye 27, vadinin dibi de kalabalık.",
 	-- {item:277936} Glittering Sunstone
 	["{item:277936}, from any Bloodfury harpy"] = "{item:277936}: herhangi bir Bloodfury harpy yaratığından",
 	-- plural, as words: Gaea Dirt Mounds = {object:177929} Gaea Dirt Mound
@@ -254,8 +253,8 @@ return {
 	["{item:5736}, from {quest:1096}"] = "{item:5736}, kaynak: {quest:1096}",
 
 	-- Step 49: The Flying Machine Airport
-	-- {object:19594} Venture Co. Copter Pad · {npc:4202} Gerenzo Wrenchwhistle · {item:5638} Toxic Fogger · {zone:1456} Thunder Bluff
-	["The {object:19594} is the platform just south-east of {npc:4202}'s tower: place Zamah's {item:5638} on it. Zamah takes it back on the next guide's {zone:1456} stop."] = "{object:19594}, {npc:4202} kulesinin hemen güneydoğusundaki platform: Zamah'ın {item:5638} eşyasını üstüne yerleştir. Zamah onu sonraki rehberin {zone:1456} durağında teslim alır.",
+	-- {zone:1456} Thunder Bluff
+	["Zamah takes the fogger back at the next guide's {zone:1456} stop."] = "Zamah sisleyiciyi sonraki rehberin {zone:1456} durağında geri alır.",
 	-- {item:5638} Toxic Fogger · {object:19594} Venture Co. Copter Pad
 	["Place the {item:5638} on the {object:19594}"] = "{item:5638} eşyasını {object:19594} üstüne yerleştir",
 

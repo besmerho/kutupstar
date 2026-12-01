@@ -29,8 +29,7 @@ return {
 
 	-- Step 3: Boars, weapons and peons
 	["Boars, weapons and peons"] = "Domuzlar, silahlar ve peon'lar",
-	-- {npc:10556} Lazy Peon · {item:16114} Foreman's Blackjack
-	["The training weapons lie on the ground in the Den and among the boars to the north. For the peons: target a sleeping {npc:10556} and use the {item:16114} on it."] = "Eğitim silahları Den'de ve kuzeydeki domuzların arasında yerde yatıyor. Peon'lar için: uyuyan bir {npc:10556} hedefle ve üzerinde {item:16114} kullan.",
+	["The training weapons lie on the ground in the Den and among the boars to the north."] = "Eğitim silahları Den'de ve kuzeydeki domuzların arasında yerde yatıyor.",
 	-- {npc:10556} Lazy Peon · {item:16114} Foreman's Blackjack
 	["{npc:10556}: hit it with the {item:16114}"] = "{npc:10556}: {item:16114} ile vur",
 	-- {npc:10556} Lazy Peon

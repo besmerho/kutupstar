@@ -381,7 +381,6 @@ return {
 	-- Step 81: The pirates' ships
 	["The pirates' ships"] = "Korsan gemileri",
 	-- {quest:95124} Admiral Lamora · {npc:259758} Gul'gash
-	-- was: ["Out to the pirates' cliffs once more. Plant Whizzbuzz's charges on the three ships moored below the camp, south to north; {quest:95124} stands by the middle one, with her loot chest beside her. Keep an eye out for {npc:259758} on the way.\nCareful: {quest:95124} is level 45, a level or two over you here: clear the deck around her first and come in with full health."] = "Noch einmal hinaus zu den Klippen der Piraten. Platziere Whizzbuzz' Sprengladungen auf den drei Schiffen, die unterhalb des Lagers vor Anker liegen, von Süden nach Norden; {quest:95124} steht beim mittleren, ihre Beutetruhe neben ihr. Halte unterwegs Ausschau nach {npc:259758}.\nVorsicht: {quest:95124} ist Stufe 45, hier ein oder zwei Stufen über dir: Räum zuerst das Deck um sie herum und geh mit voller Gesundheit rein."
 	["Out to the pirates' cliffs once more. Plant Whizzbuzz's charges on the three ships moored below the camp, south to north. {quest:95124} walks the middle ship's top deck; her loot chest is below deck. Keep an eye out for {npc:259758} on the way.\nCareful: {quest:95124} is level 45, a level or two over you here: clear the deck around her first and come in with full health."] = "Bir kez daha korsanların kayalıklarına çık. Whizzbuzz'ın patlayıcılarını kampın aşağısında demirli üç gemiye, güneyden kuzeye yerleştir. {quest:95124} ortadaki geminin üst güvertesinde dolaşıyor, loot sandığı güvertenin altında. Yolda {npc:259758} yaratığına göz kulak ol.\nDikkat: {quest:95124} seviye 45, burada senden bir iki seviye yüksek: önce çevresindeki güverteyi temizle, canın tamken gir.",
 	["on board, at the arrow"] = "gemide, okun gösterdiği yerde",
 	-- {item:268505} Remote Explosive Charge
@@ -410,7 +409,7 @@ return {
 
 	-- Step 85: The Monster Surfaces
 	-- {npc:260244} Monstrous Threshadon · {npc:257001} Old Rot-Chum
-	["The {npc:260244} comes up when you call him: right-click the thing floating in the water at the arrow, in the shallows south-west of the port, and he surfaces there. {npc:257001}, an elite, walks the shore close by: give him room."] = "{npc:260244} sen çağırınca yüzeye çıkar: limanın güneybatısındaki sığlıklarda, okun gösterdiği yerde suda yüzen şeye sağ tıkla, orada su yüzüne çıkar. Elit {npc:257001} yakında kıyıda yürüyor: ona yol ver.",
+	["The {npc:260244} only surfaces when called with the bait, in the shallows south-west of the port. {npc:257001}, an elite, walks the shore close by."] = "{npc:260244} yalnız yemle çağrılınca, limanın güneybatısındaki sığlıkta yüzeye çıkar. Elit {npc:257001} hemen yakında kıyıda dolaşır.",
 	-- {item:268633} Sea Monster's Head
 	["{item:268633}, where the Threshadon surfaces when you call him"] = "{item:268633}, Threshadon'u çağırınca su yüzüne çıktığı yerde",
 
@@ -467,7 +466,8 @@ return {
 	-- Step 98: The ogre mine
 	["The ogre mine"] = "Ogre madeni",
 	-- plural, as words: Twilight Enforcers = {npc:256800} Twilight Enforcer
-	["North of the camps the cult works ogre miners in a mine: talk five of them into rising up against their masters.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in."] = "Kampların kuzeyinde tarikat bir madende ogre madencileri çalıştırıyor: beşini efendilerine karşı ayaklanmaya ikna et.\nDikkat: Twilight Enforcer yaratıkları (elit, 45. seviye) kamplardan geçerken maden ağzının önünden yürür. İçeri girmeden önce birinin geçmesini bekle.",
+	-- was: ["North of the camps the cult works ogre miners in a mine: talk five of them into rising up against their masters.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in."] = "Nördlich der Lager lässt der Kult Ogerminenarbeiter in einer Mine schuften: Überrede fünf von ihnen, sich gegen ihre Herren zu erheben.\nVorsicht: Twilight-Vollstrecker (Elite, Stufe 45) laufen auf ihrem Weg durch die Lager am Mineneingang vorbei. Warte, bis einer vorbei ist, bevor du hineingehst."
+	["North of the camps the cult works ogre miners in a mine, and five of them can be talked into rising up against their masters.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in."] = "Kampların kuzeyinde tarikat bir madende ogre madencileri çalıştırıyor, beşi efendilerine karşı ayaklanmaya ikna edilebilir.\nDikkat: Twilight Enforcer yaratıkları (elit, 45. seviye) kamplardan geçerken maden ağzının önünden yürür. İçeri girmeden önce birinin geçmesini bekle.",
 	-- plural, as words: Ogre Miners = {npc:260995} Ogre Miner
 	["recruit five Ogre Miners"] = "beş Ogre Miner kazan",
 

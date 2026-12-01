@@ -1,0 +1,253 @@
+-- Türkçe (trTR): rehber forever/class/priest/dungeon-set-2.
+-- Kutupstar (Polestar TR). Sağ tarafı çevir; "" İngilizce görünür. Her {tür:no} belirteci olduğu gibi kalır:
+-- oyun orada adı İngilizce gösterir (yukarıdaki yorum satırında yazıyor). Belirtecin hemen ardına ek getirme;
+-- "bölgesine", "görevini", "ile" gibi bir sözcük kullan (docs/STIL.md).
+return {
+	-- Guide
+	["Vestments of the Virtuous (Dungeon Set 2)"] = "Vestments of the Virtuous (Dungeon Set 2)",
+	["The level 60 upgrade of your Vestments of the Devout: a long chain, most of it dungeon runs for a group."] = "Vestments of the Devout'un 60. seviye yükseltmesi: çoğu grupla zindan koşusu olan uzun bir zincir.",
+
+	-- Step 1: Deliana
+	-- {zone:1446} Tanaris · {area:254} Blackrock Mountain · {area:976} Gadgetzan · {zone:1428} Burning Steppes · {zone:1451} Silithus · {zone:1452} Winterspring · {zone:1423} Eastern Plaguelands · {area:2279} Stratholme · {area:2577} Dire Maul · {area:1584} Blackrock Depths · {area:2057} Scholomance · {npc:16042} Lord Valthalak · {npc:230319} Deliana · {object:171709} High Seat
+	["What the chain asks, so you can plan: about 30 quests from {zone:1446} to {area:254}. The first part is solo ({area:976}, the {zone:1428}, {zone:1451}, {zone:1452}, the {zone:1423}). Then come runs of {area:2279}, {area:2577}, {area:1584}, Lower and Upper Blackrock Spire and {area:2057}, a summoned Duke in {zone:1451}, two bosses your class's brazier calls, {npc:16042}, and elites in the open world: that part needs a group, and the guide asks before each quest of it. {npc:230319} stands in the {object:171709}, King Magni's throne room."] = "Plan yapabilmen için zincirin istedikleri: {zone:1446} bölgesinden {area:254} dağına yaklaşık 30 görev. İlk bölüm tek başına ({area:976}, {zone:1428}, {zone:1451}, {zone:1452}, {zone:1423}). Sonra {area:2279}, {area:2577}, {area:1584}, Lower ve Upper Blackrock Spire ve {area:2057} koşuları, {zone:1451} bölgesinde çağrılan bir Duke, sınıfının mangalının çağırdığı iki boss, {npc:16042} ve açık dünyada elitler gelir: bu bölüm grup ister, rehber de her görevinden önce sorar. {npc:230319}, King Magni'nin taht odası {object:171709} içinde duruyor.",
+	-- {item:16006} Delicate Arcanite Converter · {item:16203} Greater Eternal Essence · {item:13423} Stonescale Oil · {item:9061} Goblin Rocket Fuel · {item:12810} Enchanted Leather · {item:14342} Mooncloth · {item:13512} Flask of Supreme Power · {item:21939} Fel Elemental Rod · {item:22014} Hallowed Brazier · {faction:529} Argent Dawn
+	-- plural, as words: Dark Iron Bars = {item:11371} Dark Iron Bar · Cured Rugged Hides = {item:15407} Cured Rugged Hide · Dark Runes = {item:20520} Dark Rune · Large Brilliant Shards = {item:14344} Large Brilliant Shard
+	["Before you start, gather what can be bought or crafted, so you never ride back for it: a {item:16006} (engineers make it), 4 {item:16203}, 10 {item:13423} (alchemists make it), a stack of {item:9061}, 3 Dark Iron Bars, 20 {item:12810}, 3 {item:14342}, 4 Cured Rugged Hides, 4 Dark Runes, 8 Large Brilliant Shards and a {item:13512}. Gold: 20, then 40, then 40 for the {item:21939}, and about 120-133 for the {item:22014}, which needs Honored with the {faction:529}."] = "Başlamadan önce satın alınabilen ya da üretilebilenleri topla, hiçbiri için geri dönmek zorunda kalma: bir {item:16006} (Engineering ile yapılır), 4 {item:16203}, 10 {item:13423} (Alchemy ile yapılır), bir deste {item:9061}, 3 Dark Iron Bar, 20 {item:12810}, 3 {item:14342}, 4 Cured Rugged Hide, 4 Dark Rune, 8 Large Brilliant Shard ve bir {item:13512}. Altın: 20, sonra 40, sonra {item:21939} için 40, {faction:529} itibarında Honored isteyen {item:22014} için de yaklaşık 120-133.",
+	["Your eight Vestments of the Devout pieces are handed in along the way (bracers first, then belt and gloves, then boots, legs and shoulders, then helm and chest): bank spares, a hand-in takes the one in your bags. Where a hand-in offers a choice of pieces, each is cut for a different spec: take the one you play."] = "Sekiz Vestments of the Devout parçan yol boyunca teslim edilir (önce bilezikler, sonra kemer ve eldivenler, sonra çizmeler, bacaklar ve omuzlar, sonra miğfer ve göğüslük): yedekleri bankaya koy, teslim çantandakini alır. Bir teslim parça seçeneği sunduğunda her biri farklı bir uzmanlık için: oynadığını al.",
+
+	-- Step 2: Mokvar
+	-- {zone:1446} Tanaris · {area:254} Blackrock Mountain · {area:976} Gadgetzan · {zone:1428} Burning Steppes · {zone:1451} Silithus · {zone:1452} Winterspring · {zone:1423} Eastern Plaguelands · {area:2279} Stratholme · {area:2577} Dire Maul · {area:1584} Blackrock Depths · {area:2057} Scholomance · {npc:16042} Lord Valthalak · {npc:230317} Mokvar · {object:172957} Valley of Wisdom
+	["What the chain asks, so you can plan: about 30 quests from {zone:1446} to {area:254}. The first part is solo ({area:976}, the {zone:1428}, {zone:1451}, {zone:1452}, the {zone:1423}). Then come runs of {area:2279}, {area:2577}, {area:1584}, Lower and Upper Blackrock Spire and {area:2057}, a summoned Duke in {zone:1451}, two bosses your class's brazier calls, {npc:16042}, and elites in the open world: that part needs a group, and the guide asks before each quest of it. {npc:230317} stands in Grommash Hold, in the {object:172957}."] = "Plan yapabilmen için zincirin istedikleri: {zone:1446} bölgesinden {area:254} dağına yaklaşık 30 görev. İlk bölüm tek başına ({area:976}, {zone:1428}, {zone:1451}, {zone:1452}, {zone:1423}). Sonra {area:2279}, {area:2577}, {area:1584}, Lower ve Upper Blackrock Spire ve {area:2057} koşuları, {zone:1451} bölgesinde çağrılan bir Duke, sınıfının mangalının çağırdığı iki boss, {npc:16042} ve açık dünyada elitler gelir: bu bölüm grup ister, rehber de her görevinden önce sorar. {npc:230317}, {object:172957} içindeki Grommash Hold'da duruyor.",
+
+	-- Step 3: Winterspring Blood Samples
+	-- plural, as words: Winterspring Blood Samples = {item:21928} Winterspring Blood Sample
+	["Winterspring Blood Samples"] = "Winterspring Blood Sample'lar",
+	-- {zone:1452} Winterspring · {area:2255} Everlook
+	-- plural, as words: Frostsaber Stalkers = {npc:7432} Frostsaber Stalker · Rabid Shardtooths = {npc:7446} Rabid Shardtooth
+	["The Frostsabers and Shardtooth bears of northern {zone:1452}, north of {area:2255}, drop the samples (level 53-60, not elite: at 58 leave the level 60 Frostsaber Stalkers, Pride Watchers and Rabid Shardtooths alone). Fly to {area:2255}."] = "Kuzey {zone:1452} bölgesinde, {area:2255} kasabasının kuzeyindeki Frostsaber'lar ve Shardtooth ayıları örnekleri düşürür (seviye 53-60, elit değil: 58'de seviye 60 Frostsaber Stalker, Pride Watcher ve Rabid Shardtooth'lara bulaşma). {area:2255} kasabasına uç.",
+
+	-- Step 4: Silithus Venom Samples
+	-- plural, as words: Silithus Venom Samples = {item:22381} Silithus Venom Sample
+	["Silithus Venom Samples"] = "Silithus Venom Sample'lar",
+	-- {area:3425} Cenarion Hold
+	-- plural, as words: Sand Skitterers = {npc:11738} Sand Skitterer · Rock Stalkers = {npc:11739} Rock Stalker
+	["The Stonelash scorpids, Sand Skitterers and Rock Stalkers of Silithus drop the samples (level 54-59, not elite). Fly to {area:3425}."] = "Silithus'taki Stonelash akrepleri, Sand Skitterer ve Rock Stalker'lar örnekleri düşürür (seviye 54-59, elit değil). {area:3425} kampına uç.",
+
+	-- Step 5: Deliana: A Supernatural Device
+	-- {item:16697} Devout Bracers · {area:2279} Stratholme · {item:21985} Sealed Blood Container · {area:976} Gadgetzan
+	["Bring the samples, 20 gold and your {item:16697}: a rare drop from the mobs of {area:2279}, or the auction house. She gives you a {item:21985} for Mux in {area:976}."] = "Örnekleri, 20 altını ve {item:16697} eşyanı getir: {area:2279} yaratıklarının nadir düşürdüğü bir eşya ya da Auction House. Karşılığında {area:976} kasabasındaki Mux için bir {item:21985} verir.",
+
+	-- Step 6: Mokvar: A Supernatural Device
+	-- {item:16697} Devout Bracers · {area:2279} Stratholme · {item:21985} Sealed Blood Container · {area:976} Gadgetzan
+	["Bring the samples, 20 gold and your {item:16697}: a rare drop from the mobs of {area:2279}, or the auction house. He gives you a {item:21985} for Mux in {area:976}."] = "Örnekleri, 20 altını ve {item:16697} eşyanı getir: {area:2279} yaratıklarının nadir düşürdüğü bir eşya ya da Auction House. Karşılığında {area:976} kasabasındaki Mux için bir {item:21985} verir.",
+
+	-- Step 7: Mux Manascrambler
+	-- {area:976} Gadgetzan · {item:21946} Ectoplasmic Distiller · {item:22338} Volcanic Ash · {zone:1428} Burning Steppes
+	["Mux works in the north-eastern hut of {area:976}, the engineers' hut. He builds the {item:21946} for 40 gold and the parts on your shopping list, plus 25 {item:22338} from the {zone:1428}."] = "Mux, {area:976} kasabasının kuzeydoğusundaki kulübede, engineer'ların kulübesinde çalışır. {item:21946} eşyasını 40 altına, alışveriş listendeki parçalara ve {zone:1428} bölgesinden 25 {item:22338} karşılığında yapar.",
+
+	-- Step 8: Volcanic Ash
+	-- {zone:1428} Burning Steppes
+	["Click the ash piles along the lava river in the west and centre of the {zone:1428}: each gives a few. They only drop while you have the quest."] = "{zone:1428} bölgesinin batısında ve ortasında lav nehri boyunca duran kül yığınlarına tıkla: her biri birkaç tane verir. Yalnız görev sendeyken düşer.",
+
+	-- Step 9: Mux Manascrambler: the Distiller
+	-- {npc:16014} Mux Manascrambler
+	["{npc:16014}: the Distiller"] = "{npc:16014}: Distiller",
+	-- {item:22320} Mux's Quality Goods · {item:9061} Goblin Rocket Fuel · {quest:8924} Hunting for Ectoplasm · {item:21946} Ectoplasmic Distiller
+	["Hand in the parts and pay 40 gold: Mux pays you with {item:22320}, a bag holding 8 {item:9061}, and {quest:8924} hands you the {item:21946}. Each placement of the distiller uses one fuel, so carry spares."] = "Parçaları teslim edip 40 altın öde: Mux sana içinde 8 {item:9061} olan bir çanta, yani {item:22320} verir, {quest:8924} de {item:21946} eşyasını verir. Distiller'ı her yere koyuşun bir yakıt harcar, yedek taşı.",
+
+	-- Step 10: Scorched Ectoplasm
+	-- {area:2738} Southwind Village
+	-- plural, as words: Tortured Druids = {npc:12178} Tortured Druid
+	["Tortured Druids and Sentinels (level 55-57, not elite) haunt {area:2738}, and silithid can join when they die. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes."] = "Tortured Druid ve Sentinel'ler (seviye 55-57, elit değil) {area:2738} köyünde dolaşır, ölünce silithid'ler de gelebilir. Ectoplasm yalnız Distiller'ın birkaç dakika süren ışığı içinde ölen bir hayaletten düşer.",
+
+	-- Step 11: Frozen Ectoplasm and the Fel Elemental Rod
+	-- {item:21936} Frozen Ectoplasm · {item:21939} Fel Elemental Rod
+	["{item:21936} and the {item:21939}"] = "{item:21936} ve {item:21939}",
+	-- {spell:17735} Suffering · {npc:7524} Anguished Highborne · {area:2251} Lake Kel'Theril · {npc:16015} Vi'el · {area:2256} Darkwhisper Gorge · {quest:8928} A Shifty Merchant
+	["The {spell:17735} and {npc:7524} around {area:2251} are level 54-56, not elite, and ectoplasm drops only from a ghost that dies inside the Distiller's glow. {npc:16015} sells the rod (40 gold) in the cave at the mouth of {area:2256}, with elite demons in the gorge behind. {quest:8928} asks for the rod later, so buying it now saves a trip back."] = "{area:2251} gölünün çevresindeki {spell:17735} ve {npc:7524} yaratıkları seviye 54-56, elit değil. Ectoplasm yalnız Distiller'ın ışığı içinde ölen bir hayaletten düşer. {npc:16015} çubuğu (40 altın) {area:2256} geçidinin ağzındaki mağarada satar, arkadaki geçitte elit iblisler var. {quest:8928} çubuğu sonra ister, şimdi almak bir dönüş yolculuğu kazandırır.",
+
+	-- Step 12: Stable Ectoplasm
+	-- {area:2272} Northdale
+	-- plural, as words: Unseen Servants = {npc:8538} Unseen Servant · Eyeless Watchers = {npc:8539} Eyeless Watcher · Death Singers = {npc:8542} Death Singer · Hate Shriekers = {npc:8541} Hate Shrieker
+	["Unseen Servants, Eyeless Watchers, Death Singers and Hate Shriekers (level 55-59, not elite) drop it, many of them around {area:2272} in the north-east. Ectoplasm drops only from a ghost that dies inside the Distiller's glow, which lasts a few minutes, and the Shriekers' fear can carry you out of it."] = "Unseen Servant, Eyeless Watcher, Death Singer ve Hate Shrieker'lar (seviye 55-59, elit değil) düşürür, çoğu kuzeydoğuda {area:2272} çevresinde. Ectoplasm yalnız Distiller'ın birkaç dakika süren ışığı içinde ölen bir hayaletten düşer, Shrieker'ların korkutması da seni ışığın dışına taşıyabilir.",
+
+	-- Step 13: Mux Manascrambler: Magma Lord Bokk
+	["Bring the distiller back with the ectoplasm: it is handed in too."] = "Distiller'ı ectoplasm ile birlikte geri getir: o da teslim edilir.",
+
+	-- Step 14: Magma Lord Bokk
+	-- {npc:16043} Magma Lord Bokk · {zone:1428} Burning Steppes
+	["{npc:16043} (level 58-60, not elite) stands in a lava pool in the south-west of the {zone:1428}. His earth shock hits for about 600 and knocks you back; pull him away from the lava. Careful: elite dragonkin patrol nearby."] = "{npc:16043} (seviye 58-60, elit değil) {zone:1428} bölgesinin güneybatısında bir lav havuzunda duruyor. Earth shock'u yaklaşık 600 vurup seni geri iter. Onu lavdan uzağa çek. Dikkat: yakınlarda elit dragonkin'ler devriye gezer.",
+
+	-- Step 15: Mux Manascrambler: the Ghost Revealer
+	-- {npc:16014} Mux Manascrambler
+	["{npc:16014}: the Ghost Revealer"] = "{npc:16014}: Ghost Revealer",
+	-- {item:21938} Magma Core · {item:21939} Fel Elemental Rod · {item:22115} Extra-Dimensional Ghost Revealer · {npc:16016} Anthion Harmon · {npc:16033} Bodley
+	["Mux takes the {item:21938}, then asks for the {item:21939} you already have, and gives you the {item:22115}. Keep the Revealer to the end: it is the only way to see {npc:16016} and {npc:16033}."] = "Mux {item:21938} eşyasını alır, sonra zaten elinde olan {item:21939} eşyasını ister ve sana {item:22115} verir. Revealer'ı sona kadar sakla: {npc:16016} ve {npc:16033} ancak onunla görünür.",
+
+	-- Step 16: Deliana: Just Compensation
+	-- {quest:84163} Just Compensation · {item:16696} Devout Belt · {area:1583} Blackrock Spire · {item:16692} Devout Gloves · {npc:10811} Archivist Galford · {area:2279} Stratholme
+	["{quest:84163} takes your {item:16696}: a rare drop from the mobs of {area:1583}, or the auction house, and your {item:16692}: {npc:10811} in {area:2279} (about 18%), or the auction house."] = "{quest:84163} görevi {item:16696} ister: {area:1583} yaratıklarının nadir düşürdüğü bir eşya ya da Auction House. Bir de {item:16692} ister: {area:2279} içinde {npc:10811} (yaklaşık %18) ya da Auction House.",
+
+	-- Step 17: Mokvar: Just Compensation
+	-- {quest:84171} Just Compensation · {item:16696} Devout Belt · {area:1583} Blackrock Spire · {item:16692} Devout Gloves · {npc:10811} Archivist Galford · {area:2279} Stratholme
+	["{quest:84171} takes your {item:16696}: a rare drop from the mobs of {area:1583}, or the auction house, and your {item:16692}: {npc:10811} in {area:2279} (about 18%), or the auction house."] = "{quest:84171} görevi {item:16696} ister: {area:1583} yaratıklarının nadir düşürdüğü bir eşya ya da Auction House. Bir de {item:16692} ister: {area:2279} içinde {npc:10811} (yaklaşık %18) ya da Auction House.",
+
+	-- Step 18: Anthion Harmon
+	-- {npc:16016} Anthion Harmon · {area:2279} Stratholme · {item:22115} Extra-Dimensional Ghost Revealer
+	["{npc:16016}'s ghost is on the bridge before {area:2279}'s main gate, and only the {item:22115} shows him."] = "{npc:16016} adlı NPC'nin hayaleti {area:2279} şehrinin ana kapısının önündeki köprüde. Onu yalnız {item:22115} gösterir.",
+
+	-- Step 19: Dead Man's Plea
+	-- {quest:8945} Dead Man's Plea · {npc:16016} Anthion Harmon · {npc:16031} Ysida Harmon · {npc:10440} Baron Rivendare · {area:2279} Stratholme
+	["From here the chain is group content. {quest:8945}: save {npc:16016}'s wife {npc:16031} from {npc:10440} in {area:2279} with a group of five."] = "Buradan sonra zincir grup içeriği. {quest:8945}: {npc:16016} adlı NPC'nin karısı {npc:16031} yanına ulaşıp onu {area:2279} içinde {npc:10440} elinden beş kişilik grupla kurtar.",
+
+	-- Step 20: Stratholme: the Baron in 45 minutes
+	-- {area:2279} Stratholme
+	["{area:2279}: the Baron in 45 minutes"] = "{area:2279}: 45 dakikada Baron",
+	-- {npc:10440} Baron Rivendare · {npc:16031} Ysida Harmon · {npc:250660} The Baron · {item:16694} Devout Skirt
+	["Go in by the service entrance (the undead side). The gate behind it starts a 45-minute clock: kill the three ziggurat bosses, Ramstein and the waves after him, and start the fight with {npc:10440} before the clock runs out (you only need to pull him in time). Then {npc:16031} stands free in his room: talk to her there. {npc:250660} also drops the {item:16694} you need later."] = "Servis girişinden gir (undead tarafı). Arkasındaki kapı 45 dakikalık bir sayaç başlatır: üç zigurat boss'unu, Ramstein'ı ve ondan sonraki dalgaları öldür, sayaç bitmeden {npc:10440} ile dövüşü başlat (onu zamanında çekmen yeter). Sonra {npc:16031} odasında serbest kalır: orada onunla konuş. {npc:250660} sonra gereken {item:16694} eşyasını da düşürür.",
+	["Ysida Freed"] = "Ysida kurtarıldı",
+	-- {npc:16031} Ysida Harmon
+	["{npc:16031}, in the Baron's room"] = "{npc:16031}, Baron'un odasında",
+	["she gives you her locket"] = "sana madalyonunu verir",
+
+	-- Step 21: Lhara
+	-- {quest:8947} Anthion's Strange Request · {item:12810} Enchanted Leather · {npc:14846} Lhara · {zone:1429} Elwynn Forest · {zone:1412} Mulgore
+	["{quest:8947} takes 20 {item:12810}. Enchanters make it and the auction house has it; {npc:14846} sells it at the Darkmoon Faire, which stands in {zone:1429} or {zone:1412} in turn: go to the one where it is now."] = "{quest:8947} görevi 20 {item:12810} ister. Enchanting bilenler yapar, Auction House'ta da bulunur. {npc:14846} onu Darkmoon Faire'de satar. Panayır sırayla {zone:1429} ya da {zone:1412} bölgesinde kurulur: şu an olduğu yere git.",
+
+	-- Step 23: Anthion Harmon: Anthion's Strange Request
+	-- {item:12810} Enchanted Leather · {item:14342} Mooncloth · {npc:14846} Lhara
+	-- plural, as words: Dark Iron Bars = {item:11371} Dark Iron Bar · Cured Rugged Hides = {item:15407} Cured Rugged Hide
+	["Back at the bridge (Ghost Revealer again). His Strange Request is the cloth and leather on your shopping list: 3 Dark Iron Bars, 20 {item:12810}, 3 {item:14342} and 4 Cured Rugged Hides; {npc:14846} at the Darkmoon Faire sells {item:12810}."] = "Köprüye dönüş (yine Ghost Revealer ile). Strange Request alışveriş listendeki kumaş ve deri: 3 Dark Iron Bar, 20 {item:12810}, 3 {item:14342} ve 4 Cured Rugged Hide. {item:12810} eşyasını Darkmoon Faire'de {npc:14846} satar.",
+
+	-- Step 24: Anthion's Old Friend
+	-- {npc:16016} Anthion Harmon · {item:21986} Banner of Provocation · {npc:16032} Falrin Treeshaper
+	["{npc:16016} sends his incomplete {item:21986} to {npc:16032} in the Athenaeum of Dire Maul West, a dungeon for a group of five."] = "{npc:16016}, yarım kalmış {item:21986} eşyasını, beş kişilik bir zindan olan Dire Maul West'teki Athenaeum'da {npc:16032} yanına gönderir.",
+
+	-- Step 25: Falrin Treeshaper
+	-- {area:2577} Dire Maul · {area:1136} High Wilderness · {zone:1444} Feralas · {npc:16032} Falrin Treeshaper · {item:18249} Crescent Key · {quest:8949} Falrin's Vendetta · {item:21982} Ogre Warbeads
+	["{area:2577} is in the {area:1136} of central {zone:1444}. {npc:16032} waits in the Athenaeum, the library at the far end of Dire Maul West: the West door needs the {item:18249} (Pusillin in Dire Maul East drops it) or a rogue's lockpicking. {quest:8949}: 25 {item:21982} from the Gordok ogres of Dire Maul North (a full run, not a tribute run, pays best; the Spirestone ogres of Lower Blackrock Spire drop them too, less often). They only drop while you have the quest."] = "{area:2577}, orta {zone:1444} bölgesindeki {area:1136} kesiminde. {npc:16032}, Dire Maul West'in en ucundaki kütüphane Athenaeum'da bekliyor: West kapısı {item:18249} eşyasını (Dire Maul East'te Pusillin düşürür) ya da bir Rogue'un kilit açmasını ister. {quest:8949}: Dire Maul North'un Gordok ogrelerinden 25 {item:21982} (tribute koşusu değil, tam koşu en iyisini verir. Lower Blackrock Spire'ın Spirestone ogreleri de daha seyrek düşürür). Yalnız görev sendeyken düşer.",
+	-- {npc:16032} Falrin Treeshaper
+	["{npc:16032}, in the Athenaeum"] = "{npc:16032}, Athenaeum'da",
+
+	-- Step 27: Ogre Warbeads
+	-- {npc:11501} King Gordok
+	["A Dire Maul North run with a group of five: kill every Gordok ogre on the way to {npc:11501}."] = "Beş kişilik grupla bir Dire Maul North koşusu: {npc:11501} yanına giderken yoldaki her Gordok ogresini öldür.",
+	-- {npc:16032} Falrin Treeshaper
+	["{npc:16032}: choose your reward"] = "{npc:16032}: ödülünü seç",
+
+	-- Step 28: The Instigator's Enchantment
+	-- {npc:16032} Falrin Treeshaper · {item:22224} Jeering Spectre's Essence · {npc:11496} Immol'thar · {area:2057} Scholomance · {item:13704} Skeleton Key
+	-- plural, as words: Eldreth Seethers = {npc:11469} Eldreth Seether · Dark Runes = {item:20520} Dark Rune · Large Brilliant Shards = {item:14344} Large Brilliant Shard
+	["{npc:16032} wants a {item:22224} (the Eldreth ghosts of Dire Maul West, best the Eldreth Seethers, and the invisible spectres around {npc:11496}'s prison), 4 Dark Runes (the necromancers and summoners of {area:2057}, whose gate opens to a {item:13704}: one in the group is enough; or the auction house) and 8 Large Brilliant Shards (enchanters, or the auction house)."] = "{npc:16032} bir {item:22224} (Dire Maul West'teki Eldreth hayaletleri, en iyisi Eldreth Seether'lar, bir de {npc:11496} hapishanesinin çevresindeki görünmez hayaletler), 4 Dark Rune ({area:2057} içindeki necromancer ve summoner'lar. Kapısını bir {item:13704} açar, grupta bir kişide olması yeter. Ya da Auction House) ve 8 Large Brilliant Shard (Enchanting bilenler ya da Auction House) ister.",
+
+	-- Step 29: The Challenge
+	-- {npc:16032} Falrin Treeshaper · {item:21986} Banner of Provocation · {area:1584} Blackrock Depths
+	-- was: ["{npc:16032} finishes the {item:21986}: plant it in the Ring of Law in {area:1584}."] = "{npc:16032} stellt {item:21986} fertig: Platziere es im Ring des Gesetzes in {area:1584}."
+	["{npc:16032} finishes the {item:21986}, for the Ring of Law in {area:1584}."] = "{npc:16032}, {area:1584} içindeki Ring of Law için {item:21986} eşyasını tamamlar.",
+
+	-- Step 30: Blackrock Depths: the Ring of Law
+	-- {area:1584} Blackrock Depths
+	["{area:1584}: the Ring of Law"] = "{area:1584}: Ring of Law",
+	-- {area:1584} Blackrock Depths · {area:254} Blackrock Mountain · {zone:1427} Searing Gorge · {zone:1428} Burning Steppes · {npc:10096} High Justice Grimstone · {item:21986} Banner of Provocation · {npc:16059} Theldren · {item:22047} Top Piece of Lord Valthalak's Amulet
+	["{area:1584} is the dungeon inside {area:254}, between the {zone:1427} and the {zone:1428}; a group of five. Walk into the Ring of Law so {npc:10096} sentences you, and while he reads the sentence plant the {item:21986} in the middle of the ring. After the first wave, {npc:16059} and his gladiators come instead of the usual boss: five elites who fight like players (crowd control, dispels, no taunts). Kill them all; {npc:16059} drops the {item:22047}."] = "{area:1584}, {zone:1427} ile {zone:1428} arasındaki {area:254} dağının içindeki zindan, beş kişilik. {npc:10096} seni yargılasın diye Ring of Law'a gir, o kararı okurken {item:21986} eşyasını halkanın ortasına dik. İlk dalgadan sonra her zamanki boss yerine {npc:16059} ve gladyatörleri gelir: oyuncu gibi dövüşen beş elit (kitle kontrolü, dispel, taunt yok). Hepsini öldür. {item:22047} eşyasını {npc:16059} düşürür.",
+	-- {item:21986} Banner of Provocation
+	["{item:21986}, in the ring"] = "{item:21986}, arenada",
+
+	-- Step 31: Anthion Harmon: Anthion's Parting Words
+	-- {npc:16016} Anthion Harmon · {area:2279} Stratholme · {quest:84183} Anthion's Parting Words · {item:16691} Devout Sandals · {npc:10438} Maleki the Pallid · {item:16694} Devout Skirt · {npc:10440} Baron Rivendare · {item:16695} Devout Mantle · {npc:10264} Solakar Flamewreath
+	["Back to {npc:16016} at {area:2279}'s gate (Ghost Revealer). {quest:84183} takes your {item:16691}: {npc:10438} in {area:2279} (about 18%), your {item:16694}: {npc:10440} in {area:2279} (about 10%), and your {item:16695}: {npc:10264} in Upper Blackrock Spire (about 18%)."] = "Köprüye, {area:2279} kapısındaki {npc:16016} yanına dönüş (Ghost Revealer ile). {quest:84183} görevi {item:16691} ({area:2279} içinde {npc:10438}, yaklaşık %18), {item:16694} ({area:2279} içinde {npc:10440}, yaklaşık %10) ve {item:16695} (Upper Blackrock Spire'da {npc:10264}, yaklaşık %18) eşyalarını ister.",
+
+	-- Step 34: Bodley
+	-- {npc:16033} Bodley · {area:1583} Blackrock Spire · {area:254} Blackrock Mountain · {quest:8961} Three Kings of Flame · {item:21987} Incendicite of Incendius · {npc:9017} Lord Incendius · {area:1584} Blackrock Depths · {item:21988} Ember of Emberseer · {npc:9816} Pyroguard Emberseer · {item:21989} Cinder of Cynders · {npc:15206} Duke of Cynders · {zone:1451} Silithus · {item:22014} Hallowed Brazier · {faction:529} Argent Dawn
+	-- was: ["{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}: use the Ghost Revealer there. {quest:8961} wants the {item:21987} ({npc:9017} in {area:1584}), the {item:21988} ({npc:9816} in Upper Blackrock Spire), the {item:21989} (the {npc:15206} in {zone:1451}) and a {item:22014} from the {faction:529}."] = "Der Geist von {npc:16033} steht auf dem Felsvorsprung vor dem Portal nach {area:1583}, hoch oben in {area:254}: Benutze dort den Geisterenthüller. {quest:8961} verlangt {item:21987} ({npc:9017} in {area:1584}), {item:21988} ({npc:9816} in der Oberen Schwarzfelsspitze), {item:21989} ({npc:15206} in {zone:1451}) und {item:22014} von {faction:529}."
+	["{npc:16033}'s ghost stands on the ledge before the {area:1583} portal, high inside {area:254}, and only the Ghost Revealer shows him. {quest:8961} needs the {item:21987} ({npc:9017}, {area:1584}), the {item:21988} ({npc:9816}, Upper Blackrock Spire), the {item:21989} (the {npc:15206}, {zone:1451}) and a {item:22014} from the {faction:529}."] = "{npc:16033} adlı NPC'nin hayaleti {area:254} dağının yükseklerinde, {area:1583} portalının önündeki çıkıntıda duruyor. Onu yalnız Ghost Revealer gösterir. {quest:8961} görevi {item:21987} ({npc:9017}, {area:1584}), {item:21988} ({npc:9816}, Upper Blackrock Spire), {item:21989} ({npc:15206}, {zone:1451}) ve {faction:529} fraksiyonundan bir {item:22014} ister.",
+
+	-- Step 36: Honored with the Argent Dawn
+	-- {faction:529} Argent Dawn
+	["Honored with the {faction:529}"] = "{faction:529} itibarında Honored",
+	-- {item:22014} Hallowed Brazier · {item:12846} Argent Dawn Commission · {area:2279} Stratholme · {area:2057} Scholomance · {area:2268} Light's Hope Chapel
+	["The {item:22014} is sold only at Honored. The Scourge drop Scourgestones for the Argent officers only while the {item:12846} is worn. Every Scourge kill in the Plaguelands counts, {area:2279} and {area:2057} undead give 5 each up to Honored, and {area:2268}'s dungeon quests give 100-200 each."] = "{item:22014} yalnız Honored itibarında satılır. Scourge yaratıkları Argent subayları için Scourgestone'u yalnız {item:12846} takılıyken düşürür. Plaguelands'teki her Scourge öldürmesi sayılır. {area:2279} ve {area:2057} undead'leri Honored'a kadar 5'er, {area:2268} kesiminin zindan görevleri 100-200'er itibar verir.",
+	-- {item:12846} Argent Dawn Commission
+	["{item:12846}, while you fight the Scourge"] = "{item:12846}, Scourge ile savaşırken",
+
+	-- Step 37: Hallowed Brazier
+	-- {object:2160} The Argent Dawn · {area:2268} Light's Hope Chapel · {area:3197} Chillwind Camp · {area:813} Bulwark
+	["{object:2160} quartermasters ({area:2268}, {area:3197}, the {area:813}) sell it: 133 gold 33 silver, less with your reputation discount."] = "{object:2160} quartermaster'ları ({area:2268}, {area:3197}, {area:813}) satar: 133 altın 33 gümüş, itibar indirimiyle daha ucuz.",
+
+	-- Step 38: Blackrock Depths and Upper Blackrock Spire
+	-- {area:1584} Blackrock Depths
+	["{area:1584} and Upper Blackrock Spire"] = "{area:1584} ve Upper Blackrock Spire",
+	-- {npc:9017} Lord Incendius · {object:174825} Black Anvil (no name in this language: may be words) · {area:1584} Blackrock Depths · {npc:9816} Pyroguard Emberseer
+	["{npc:9017} guards the {object:174825} in {area:1584} (a group of five). {npc:9816} is the first boss of Upper Blackrock Spire, a group of up to ten. Each player with the quest loots their own."] = "{npc:9017}, {area:1584} içindeki {object:174825} örsünü korur (beş kişilik grup). {npc:9816}, Upper Blackrock Spire'ın ilk boss'u, en fazla on kişilik grup. Görevi olan her oyuncu kendi loot'unu alır.",
+	-- {npc:9816} Pyroguard Emberseer
+	["{npc:9816}, Upper Blackrock Spire"] = "{npc:9816}, Upper Blackrock Spire",
+
+	-- Step 39: Duke of Cynders
+	-- {zone:1451} Silithus · {item:20422} Twilight Cultist Medallion of Station · {npc:15282} Aurel Goldleaf · {area:3425} Cenarion Hold · {item:14344} Large Brilliant Shard · {item:20432} Signet of Beckoning: Fire · {npc:15206} Duke of Cynders
+	-- plural, as words: Greater Wind Stones = {object:180466} Greater Wind Stone · Abyssal Crests = {item:20513} Abyssal Crest
+	["The Duke (level 62 elite, bring a group of five) only comes when someone summons him at one of the Twilight's Greater Wind Stones in {zone:1451}: the summoner wears the full Twilight Cultist set (Cowl, Mantle and Robe, from the Twilight cultists of the {zone:1451} camps), carries a {item:20422} ({npc:15282} at {area:3425}: three Abyssal Crests from summoned Templars and a {item:14344}) and a {item:20432}, which calls the {npc:15206} rather than a random Duke. Joining someone else's summon is the quick way: every player with the quest loots their own Cinder."] = "Duke (seviye 62 elit, beş kişilik grup getir) yalnız biri onu {zone:1451} bölgesindeki Twilight's Greater Wind Stone'lardan birinde çağırınca gelir: çağıran tam Twilight Cultist setini giyer (Cowl, Mantle ve Robe, {zone:1451} kamplarındaki Twilight tarikatçılarından), bir {item:20422} ({area:3425} kampında {npc:15282}: çağrılan Templar'lardan üç Abyssal Crest ve bir {item:14344}) ve rastgele bir Duke yerine {npc:15206} yaratığını çağıran bir {item:20432} taşır. Başkasının çağrısına katılmak hızlı yol: görevi olan her oyuncu kendi Cinder'ını loot'lar.",
+
+	-- Step 40: Bodley: Components of Importance
+	-- {npc:16033} Bodley
+	["{npc:16033}'s next task depends on your class: the piece the summoning brazier needs."] = "{npc:16033} adlı NPC'nin sonraki işi sınıfına göre değişir: çağırma mangalının istediği parça.",
+
+	-- Step 42: Components of Importance: Soul Ashes of the Banished
+	-- {area:896} Purgation Isle · {zone:1424} Hillsbrad Foothills · {item:22229} Soul Ashes of the Banished
+	["At {area:896}, the island off the south coast of the {zone:1424}, the Condemned and Cursed undead (level 57-60 elites), thickest by the tower on the hill drop the {item:22229} (usually 5 to 15 kills; they stun, so a healer or dispeller helps). They are elites: bring a friend or two unless your gear is good. It drops only while you have the quest; everyone in the group with it can loot one."] = "{zone:1424} bölgesinin güney kıyısı açığındaki {area:896} adasında Condemned ve Cursed undead'ler (seviye 57-60 elit, en yoğunu tepedeki kulenin yanında) {item:22229} düşürür (genelde 5 ile 15 öldürme. Sersemletirler, bir healer ya da dispel yapan yardımcı olur). Elit oldukları için ekipmanın iyi değilse bir iki arkadaş getir. Yalnız görev sendeyken düşer. Gruptaki görevi olan herkes bir tane loot'layabilir.",
+
+	-- Step 44: The Left Piece of Lord Valthalak's Amulet
+	-- {npc:16033} Bodley · {item:22051} Brazier of Beckoning
+	["{npc:16033} gives you a {item:22051}."] = "{npc:16033} sana bir {item:22051} verir.",
+
+	-- Step 45: The Left Piece of Lord Valthalak's Amulet: Kormok
+	-- {npc:16033} Bodley · {item:22052} Brazier of Beckoning · {npc:16118} Kormok · {npc:10508} Ras Frostwhisper · {area:2057} Scholomance · {spell:27688} Bone Shield
+	["A dungeon run for a group of five. {npc:16033}'s {item:22052} calls {npc:16118} to {npc:10508}'s room in {area:2057}: clear the room first. Use the brazier there, kill {npc:16118} and loot the piece. He is an elite ogre spirit who keeps raising skeletons: dispel or purge his {spell:27688} and burn him down. After a wipe he stays up: come back without summoning again. Keep the brazier: {npc:16033} wants it back with the piece."] = "Beş kişilik grupla bir zindan koşusu. {npc:16033} adlı NPC'nin {item:22052} eşyası {npc:16118} yaratığını {area:2057} içindeki {npc:10508} odasına çağırır: önce odayı temizle. Mangalı orada kullan, {npc:16118} yaratığını öldürüp parçayı loot'la. Durmadan iskelet kaldıran elit bir ogre ruhu: {spell:27688} büyüsünü dispel ya da purge et, hızla indir. Grup ölürse ayakta kalır: yeniden çağırmadan geri gel. Mangalı sakla: {npc:16033} onu parçayla birlikte geri ister.",
+	-- {item:22052} Brazier of Beckoning · {npc:16118} Kormok
+	["{item:22052}: summons {npc:16118}"] = "{item:22052}: {npc:16118} yaratığını çağırır",
+
+	-- Step 48: Bloodkelp
+	-- {area:2079} Alcaz Island · {zone:1445} Dustwallow Marsh · {npc:16072} Tidelord Rrurgaz
+	["The Strashaz naga of {area:2079}, off the north-east coast of {zone:1445}, carry it (level 59-61 elites, and {npc:16072} at 62): bring a friend or two. The Baskets of Bloodkelp on the island give 1 to 3 each without a fight. Swim over from the coast north of Theramore; elite hydras roam the water."] = "{zone:1445} bölgesinin kuzeydoğu kıyısı açığındaki {area:2079} adasında Strashaz naga'ları taşır (seviye 59-61 elit, {npc:16072} 62): bir iki arkadaş getir. Adadaki Basket of Bloodkelp'ler dövüşmeden birer, üçer tane verir. Theramore'un kuzeyindeki kıyıdan yüzerek geç. Suda elit hidralar dolaşır.",
+
+	-- Step 51: More Components of Importance: Brilliant Sword of Zealotry
+	-- {area:2266} Tyr's Hand · {zone:1423} Eastern Plaguelands · {item:22228} Brilliant Sword of Zealotry
+	-- plural, as words: Scarlet Praetorians = {npc:9448} Scarlet Praetorian
+	["At {area:2266}, the Scarlet town in the south-east of the {zone:1423}, the Scarlet Praetorians (level 56-57 elites) of its upper courtyard drop the {item:22228} (a rare drop: up to about 50 kills). They are elites: bring a friend or two unless your gear is good. It drops only while you have the quest; everyone in the group with it can loot one."] = "{zone:1423} bölgesinin güneydoğusundaki Scarlet kasabası {area:2266} içinde, üst avludaki Scarlet Praetorian'lar (seviye 56-57 elit) {item:22228} düşürür (nadir: yaklaşık 50 öldürmeye kadar). Elit oldukları için ekipmanın iyi değilse bir iki arkadaş getir. Yalnız görev sendeyken düşer. Gruptaki görevi olan herkes bir tane loot'layabilir.",
+
+	-- Step 54: The Right Piece of Lord Valthalak's Amulet: Jarien and Sothos
+	-- {quest:8991} The Right Piece of Lord Valthalak's Amulet · {npc:16101} Jarien · {npc:16102} Sothos
+	["{quest:8991}: {npc:16101} and {npc:16102}"] = "{quest:8991}: {npc:16101} ve {npc:16102}",
+	-- {npc:16033} Bodley · {item:22051} Brazier of Beckoning · {npc:16101} Jarien · {npc:16102} Sothos · {area:2279} Stratholme · {item:21984} Left Piece of Lord Valthalak's Amulet · {item:22048} Lord Valthalak's Amulet
+	["A dungeon run for a group of five. {npc:16033}'s {item:22051} calls {npc:16101} and {npc:16102} to Balnazzar's chamber at the end of {area:2279}'s Scarlet side, through the main gate: clear to it first. Use the brazier there, kill {npc:16101} and {npc:16102} and loot the piece. Both are elites: {npc:16101} cleaves, so tank him facing away; {npc:16102} fears. When one falls the other's spirit fights on. Keep the brazier: {npc:16033} wants it back with the piece. Then use the {item:21984} ({npc:16033} gave it back to you) to join the pieces into {item:22048}."] = "Beş kişilik grupla bir zindan koşusu. {npc:16033} adlı NPC'nin {item:22051} eşyası {npc:16101} ve {npc:16102} yaratıklarını {area:2279} şehrinin Scarlet tarafının sonundaki Balnazzar'ın odasına çağırır, ana kapıdan girilir: önce oraya kadar temizle. Mangalı orada kullan, {npc:16101} ve {npc:16102} yaratıklarını öldürüp parçayı loot'la. İkisi de elit: {npc:16101} önündekilere savurarak vurur, onu yüzü gruptan uzakta tank'la. {npc:16102} korkutur. Biri düşünce diğerinin ruhu dövüşe devam eder. Mangalı sakla: {npc:16033} onu parçayla birlikte geri ister. Sonra parçaları birleştirip {item:22048} yapmak için {item:21984} eşyasını kullan ({npc:16033} sana geri verdi).",
+	-- {item:22051} Brazier of Beckoning · {npc:16101} Jarien · {npc:16102} Sothos
+	["{item:22051}: summons {npc:16101} and {npc:16102}"] = "{item:22051}: {npc:16101} ve {npc:16102} yaratıklarını çağırır",
+	-- {item:21984} Left Piece of Lord Valthalak's Amulet
+	["{item:21984}: joins the pieces"] = "{item:21984}: parçaları birleştirir",
+
+	-- Step 56: Final Preparations
+	-- {area:1583} Blackrock Spire · {item:13512} Flask of Supreme Power
+	-- plural, as words: Blackrock Bracers = {item:22138} Blackrock Bracer · Scarshield Grunts = {npc:9043} Scarshield Grunt
+	["40 Blackrock Bracers from the Blackrock orcs of {area:1583} (the Scarshield Grunts in the mountain's halls outside the portal, level 53-54 elites, drop them most often; Upper {area:1583}'s orcs better than Lower's), only while you have the quest, and a {item:13512} (alchemists make it at an alchemy lab; or the auction house)."] = "{area:1583} içindeki Blackrock orklarından 40 Blackrock Bracer (en sık portalın dışında, dağın salonlarındaki Scarshield Grunt'lar düşürür, seviye 53-54 elit. Upper {area:1583} orkları Lower'ınkilerden iyi), yalnız görev sendeyken. Bir de {item:13512} (Alchemy bilenler bir simya laboratuvarında yapar ya da Auction House).",
+
+	-- Step 58: Upper Blackrock Spire: Lord Valthalak
+	-- {area:1583} Blackrock Spire · {npc:16042} Lord Valthalak
+	["Upper {area:1583}: {npc:16042}"] = "Upper {area:1583}: {npc:16042}",
+	-- {npc:10430} The Beast · {item:22056} Brazier of Beckoning · {npc:16042} Lord Valthalak · {item:22048} Lord Valthalak's Amulet · {quest:8996} Return to Bodley
+	["A raid of up to ten in Upper Blackrock Spire. Clear to {npc:10430}'s room and kill {npc:10430}, then use the {item:22056} there to call {npc:16042} (level 63 boss). Kill his shades quickly; in his last phase he hits the whole room hard. Use {item:22048} on his corpse: his spirit appears. Give him the amulet, then take {quest:8996} from him."] = "Upper Blackrock Spire'da en fazla on kişilik raid. {npc:10430} odasına kadar temizleyip {npc:10430} yaratığını öldür, sonra {npc:16042} yaratığını (seviye 63 boss) çağırmak için orada {item:22056} kullan. Gölgelerini çabuk öldür. Son evresinde bütün odaya sert vurur. Cesedinin üzerinde {item:22048} kullan: ruhu görünür. Muskayı ona verip {quest:8996} görevini al.",
+	-- {item:22056} Brazier of Beckoning · {npc:10430} The Beast
+	["{item:22056}, in {npc:10430}'s room"] = "{item:22056}, {npc:10430} odasında",
+	-- {item:22048} Lord Valthalak's Amulet
+	["{item:22048}, on his corpse"] = "{item:22048}, cesedin üzerinde",
+
+	-- Step 59: Bodley: Back to the Beginning
+	-- {npc:16033} Bodley · {item:22056} Brazier of Beckoning
+	["Hand {npc:16033} the {item:22056}."] = "{item:22056} eşyasını {npc:16033} yanına teslim et.",
+
+	-- Step 60: Deliana: Saving the Best for Last
+	-- {quest:84199} Saving the Best for Last · {item:16693} Devout Crown · {npc:1853} Darkmaster Gandling · {area:2057} Scholomance · {item:16690} Devout Robe · {npc:10363} General Drakkisath
+	["{quest:84199} takes your {item:16693}: {npc:1853} in {area:2057} (about 12%), and your {item:16690}: {npc:10363} in Upper Blackrock Spire (about 11%)."] = "{quest:84199} görevi {item:16693} ({area:2057} içinde {npc:1853}, yaklaşık %12) ve {item:16690} (Upper Blackrock Spire'da {npc:10363}, yaklaşık %11) eşyalarını ister.",
+
+	-- Step 61: Mokvar: Saving the Best for Last
+	-- {quest:84206} Saving the Best for Last · {item:16693} Devout Crown · {npc:1853} Darkmaster Gandling · {area:2057} Scholomance · {item:16690} Devout Robe · {npc:10363} General Drakkisath
+	["{quest:84206} takes your {item:16693}: {npc:1853} in {area:2057} (about 12%), and your {item:16690}: {npc:10363} in Upper Blackrock Spire (about 11%)."] = "{quest:84206} görevi {item:16693} ({area:2057} içinde {npc:1853}, yaklaşık %12) ve {item:16690} (Upper Blackrock Spire'da {npc:10363}, yaklaşık %11) eşyalarını ister.",
+}

@@ -81,7 +81,6 @@ return {
 	["The shrub field"] = "Çalılık alan",
 	-- {npc:248395} Tainted Shrubbery · {quest:91923} Celastrus the Bitter · {npc:248709} Sunderbark
 	-- plural, as words: Scarlet Dart Tubers = {item:267289} Scarlet Dart Tuber
-	-- was: ["North into the shrub field: the {npc:248395} drop the leaves, and the Scarlet Dart Tubers grow in the open ground, most of them in the field's western half. The ruined ballista stands at the field's north-eastern edge: plant the last seed there. Keep clear of {quest:91923} and {npc:248709}, the field's elites."] = "Nach Norden in das Strauchfeld: Die {npc:248395} lassen die Blätter fallen, und die Scharlachroten Dartknollen wachsen auf der offenen Fläche, die meisten in der westlichen Hälfte des Felds. Die zerstörte Balliste steht am nordöstlichen Rand des Felds: Pflanze den letzten Samen dort. Halte dich von {quest:91923} und {npc:248709} fern, den Eliten des Felds."
 	["North into the shrub field: the {npc:248395} drop the leaves, and the Scarlet Dart Tubers grow in the open ground, most of them in the field's western half. Keep clear of {quest:91923} and {npc:248709}, the field's elites."] = "Kuzeye, çalılık alana gir: yaprakları {npc:248395} yaratıkları düşürür, Scarlet Dart Tuber'lar da açık arazide, çoğu alanın batı yarısında yetişiyor. Alanın elitleri {quest:91923} ve {npc:248709} yaratıklarından uzak dur.",
 
 	-- Step 13: Celastrus the Bitter
@@ -94,10 +93,9 @@ return {
 	-- Step 15: Ketharas's shrine
 	-- {npc:256222} Ketharas
 	["{npc:256222}'s shrine"] = "{npc:256222} adlı NPC'nin tapınağı",
-	["The shrine is a pair of standing stones west of the Hermit's Abode, on the way back to the outpost: bury the remains there."] = "Tapınak, Hermit's Abode'un batısında, karakola dönüş yolunda bir çift dikili taş: kalıntıları oraya göm.",
+	["The shrine is a pair of standing stones west of the Hermit's Abode."] = "Sunak, Hermit's Abode'un batısındaki iki dikili taş.",
 
 	-- Step 17: The ancients' outpost
-	["West to the outpost."] = "Batıya, karakola git.",
 	-- {npc:248366} Fraxinus
 	["put the poultice on {npc:248366}"] = "{npc:248366} üzerine lapayı sür",
 
@@ -151,7 +149,7 @@ return {
 	-- Step 33: The bone pile
 	["The bone pile"] = "Kemik yığını",
 	-- {npc:264306} Awakened Fel Ash Slime
-	["West to the bone pile by the slime pools: throw the warlocks' bones on it, then hand the quest in at the pile itself. Handing it in wakes the {npc:264306}, an elite (level 58) that hits hard: unless you are grouped for it, hand in and ride clear at once."] = "Batıya, slime havuzlarının yanındaki kemik yığınına git: warlock'ların kemiklerini üstüne at, sonra görevi yığının kendisinde teslim et. Teslim, sert vuran elit (seviye 58) {npc:264306} yaratığını uyandırır: bunun için grubun yoksa teslim edip hemen uzaklaş.",
+	["Handing the quest in at the pile wakes the {npc:264306}, a level 58 elite that hits hard."] = "Görevi yığının başında teslim etmek {npc:264306} yaratığını uyandırır: sert vuran, seviye 58 bir elit.",
 
 	-- Step 34: Amalgamated Marrow
 	-- {npc:264306} Awakened Fel Ash Slime
@@ -171,7 +169,6 @@ return {
 
 	-- Step 40: The Ashen workstations
 	["The Ashen workstations"] = "Ashen tezgâhları",
-	["Four workstations stand in the Ashen camp: throw a pinecone at each, from the south up."] = "Ashen kampında dört tezgâh duruyor: güneyden başlayarak her birine bir kozalak at.",
 	["Slime Workstation"] = "Slime Workstation",
 	["Alchemy Workstation"] = "Alchemy Workstation",
 	["Disease Workstation"] = "Disease Workstation",
@@ -270,7 +267,7 @@ return {
 
 	-- Step 59: Fenwick's survival pack
 	["Fenwick's survival pack"] = "Fenwick'in hayatta kalma çantası",
-	["His pack fell just north of the tree. Open it, then wait half a minute while its safety lock discharges before you open it again."] = "Çantası ağacın hemen kuzeyine düştü. Aç, sonra yeniden açmadan önce güvenlik kilidi boşalırken yarım dakika bekle.",
+	["His pack fell just north of the tree. Its safety lock takes half a minute to discharge between the two hand-ins."] = "Çantası ağacın hemen kuzeyine düştü. İki teslim arasında emniyet kilidinin boşalması yarım dakika sürer.",
 
 	-- Step 60: Brerufa
 	-- {npc:256978} Brerufa
@@ -289,7 +286,6 @@ return {
 	-- Step 64: Bear berries
 	["Bear berries"] = "Ayı meyveleri",
 	-- {npc:256978} Brerufa
-	-- was: ["The bear berries grow on the slopes around the burrow: a few on the hill north of {npc:256978}, most of them east of the burrow.\nCareful: Grimmwurzel, an elite treant (level 60), walks the slopes west of the burrow, around 16-20,58-66: give him room."] = "Die Bärenbeeren wachsen auf den Hängen um den Bau: einige am Hügel nördlich von {npc:256978}, die meisten östlich des Baus.\nVorsicht: Grimmwurzel, ein Treant (Elite, Stufe 60), läuft die Hänge westlich des Baus entlang, um 16-20,58-66: Lass ihm Raum."
 	["The bear berries grow on the slopes around the burrow: a few on the hill north of {npc:256978}, most of them east of the burrow.\nCareful: Grimroot, an elite treant (level 60), walks the slopes west of the burrow, around 16-20,58-66: give him room."] = "Ayı meyveleri yuvanın çevresindeki yamaçlarda yetişiyor: birkaçı {npc:256978} yanının kuzeyindeki tepede, çoğu yuvanın doğusunda.\nDikkat: elit treant Grimroot (seviye 60), yuvanın batısındaki yamaçlarda, 16-20,58-66 civarında yürüyor: ondan uzak dur.",
 
 	-- Step 65: Barkskin Burrow
@@ -341,7 +337,6 @@ return {
 	["Owl feathers"] = "Baykuş tüyleri",
 	-- {npc:264089} Eluneth · {area:16848} Elderwild
 	-- plural, as words: Hyjal Owls = {npc:249053} Hyjal Owl · Death Wailers = {npc:249226} Death Wailer
-	-- was: ["The Hyjal Owls roost on the slopes between {npc:264089} and Barkskin Burrow: their feathers are for {area:16848}.\nCareful: Death Wailers (61, rare elites) drift over the western slopes: give them a wide berth.\nCareful: Grimmwurzel, the elite treant (level 60), walks the western slopes here: pull the owls away from his path."] = "Die Hyjal-Eulen rasten auf den Hängen zwischen {npc:264089} und der Barkskin-Höhle: Ihre Schwingen sind für {area:16848}.\nVorsicht: Todesheuler (61, seltene Elite) treiben über die westlichen Hänge: Lass sie weit hinter dir.\nVorsicht: Grimmwurzel, der Treant (Elite, Stufe 60), läuft hier die westlichen Hänge entlang: Zieh die Eulen von seinem Weg weg."
 	["The Hyjal Owls roost on the slopes between {npc:264089} and Barkskin Burrow: their feathers are for {area:16848}.\nCareful: Death Wailers (61, rare elites) drift over the western slopes: give them a wide berth.\nCareful: Grimroot, an elite treant (level 60), walks the slopes beside {npc:264089}. He leaves you alone unless you hit him: don't, and pull the owls away from his path."] = "Hyjal Owl yaratıkları {npc:264089} ile Barkskin Burrow arasındaki yamaçlarda tünüyor: tüyleri {area:16848} için.\nDikkat: Death Wailer yaratıkları (61, rare elit) batı yamaçlarının üstünde süzülüyor: onlardan iyice uzak dur.\nDikkat: elit treant Grimroot (seviye 60) {npc:264089} yanındaki yamaçlarda yürüyor. Ona vurmazsan sana bulaşmaz: vurma, baykuşları onun yolundan uzağa çek.",
 
 	-- Step 77: Unmarked Grave
@@ -352,7 +347,6 @@ return {
 	-- Step 78: Mourning's Rest
 	-- {area:16868} Mourning's Rest · {area:16848} Elderwild
 	-- plural, as words: Fleshflay Raveners = {npc:249228} Fleshflay Ravener · Forgotten Soldiers = {npc:249247} Forgotten Soldier · Death Wailers = {npc:249226} Death Wailer
-	-- was: ["The Scourge hold the ruins of {area:16868}, east of {area:16848}: Fleshflay Raveners and Forgotten Soldiers everywhere, Eternal Sentries among them.\nCareful: Death Wailers (61, rare elites) drift over {area:16868}: keep out of their way.\nCareful: Grimmwurzel, the elite treant (level 60), walks the slopes on the way in: give him room."] = "Die Geißel hält die Ruinen von {area:16868}, östlich von {area:16848}: Fleischschinderräuber und Vergessene Soldaten überall, ewige Wächter unter ihnen.\nVorsicht: Todesheuler (61, seltene Elite) treiben über {area:16868}: Weiche ihnen aus.\nVorsicht: Grimmwurzel, der Treant (Elite, Stufe 60), läuft die Hänge auf dem Weg hinein entlang: Lass ihm Raum."
 	["The Scourge hold the ruins of {area:16868}, east of {area:16848}: Fleshflay Raveners and Forgotten Soldiers everywhere, Eternal Sentries among them.\nCareful: Death Wailers (61, rare elites) drift over {area:16868}: keep out of their way.\nCareful: Grimroot, the elite treant (level 60), walks the slopes on the way in. He leaves you alone unless you hit him: give him room."] = "Scourge, {area:16848} kesiminin doğusundaki {area:16868} harabelerini tutuyor: her yerde Fleshflay Ravener ve Forgotten Soldier yaratıkları, aralarında Eternal Sentry'ler.\nDikkat: Death Wailer yaratıkları (61, rare elit) {area:16868} üstünde süzülüyor: yollarından çekil.\nDikkat: elit treant Grimroot (seviye 60) giriş yolundaki yamaçlarda yürüyor. Ona vurmazsan sana bulaşmaz: ondan uzak dur.",
 
 	-- Step 79: Final Death
@@ -367,7 +361,7 @@ return {
 	-- {npc:264089} Eluneth
 	["{npc:264089} and the veteran"] = "{npc:264089} ve gazi",
 	-- {npc:264089} Eluneth · {npc:255009} Veteran of the Third War · {area:16868} Mourning's Rest
-	["Back to {npc:264089}, then the ghostly {npc:255009} at {area:16868}'s western edge, where the recording met him, on your way west."] = "{npc:264089} yanına dön, sonra batıya giderken {area:16868} kesiminin batı kenarında, kayıtta karşılaşılan yerde hayalet {npc:255009} yanına git.",
+	["Back to {npc:264089}, then the ghostly {npc:255009} on your way west. He doesn't keep to one spot: players have met him anywhere in {area:16868} from its western edge (20,60) north-east to about 25,51, so if he isn't at the arrow, look along that line."] = "{npc:264089} yanına dön, sonra batıya giderken hayalet {npc:255009} ile konuş. Tek bir yerde durmuyor: oyuncular onu {area:16868} içinde, batı kenarından (20,60) kuzeydoğuya, yaklaşık 25,51 noktasına kadar her yerde gördü. Okun gösterdiği yerde değilse o hat boyunca bak.",
 
 	-- Step 82: Hyjal Silphium
 	-- {area:16868} Mourning's Rest · {npc:244512} Ortak Lomgok · {area:16848} Elderwild
@@ -407,7 +401,7 @@ return {
 
 	-- Step 90: The overlook
 	["The overlook"] = "Gözetleme noktası",
-	["West to the overlook above the valley: the veteran's old scabbard lies there. Hand his quest in at the scabbard and take the next from it, then use the scabbard in your bags to call his spirit and listen to his story."] = "Batıya, vadinin yukarısındaki gözetleme noktasına git: gazinin eski kını orada yatıyor. Görevini kında teslim edip sonrakini kından al, sonra ruhunu çağırıp hikâyesini dinlemek için çantandaki kını kullan.",
+	["The veteran's spirit appears only once the scabbard is used."] = "Emektarın ruhu ancak kın kullanılınca görünür.",
 
 	-- Step 91: Shalla'kal and Galvinquam Leafsyre
 	-- {npc:255683} Shalla'kal · {npc:267109} Galvinquam Leafsyre
@@ -427,8 +421,6 @@ return {
 
 	-- Step 94: The falls and the first kitten
 	["The falls and the first kitten"] = "Şelale ve ilk yavru kedi",
-	-- {npc:267109} Galvinquam Leafsyre · {npc:255685} Solstice · {npc:255683} Shalla'kal
-	["Fill {npc:267109}'s gourd at the falls beside the bridge. {npc:255685}, one of {npc:255683}'s kittens, plays just west of the falls: walk up to her."] = "{npc:267109} adlı NPC'nin su kabağını köprünün yanındaki şelalede doldur. {npc:255683} adlı yaratığın yavrularından {npc:255685}, şelalenin hemen batısında oynuyor: yanına yürü.",
 	["fill the gourd"] = "su kabağını doldur",
 
 	-- Step 95: Johun "Punchy" Dillas's camp
@@ -580,9 +572,9 @@ return {
 	["{npc:263394} and {npc:252457} are level 60 elites until {npc:263406}'s eye drains them: drain each one first, then fight it. Drained, they are no longer elite and you can take them alone; players in our recordings killed both once drained."] = "{npc:263394} ve {npc:252457}, {npc:263406} adlı NPC'nin gözü onları emene kadar 60. seviye elit: önce her birini em, sonra dövüş. Emildikten sonra elit değiller, tek başına alabilirsin. Kayıtlarımızdaki oyuncular emildikten sonra ikisini de öldürdü.",
 
 	-- Step 131: Bethra'zel the Feeble
-	-- {npc:263394} Bethra'zel the Feeble · {npc:263406} Elaena Moonwhisper · {npc:252457} Mazzogore · {npc:267439} Doomguard Xarkul · {area:16866} Dae'gun
+	-- {npc:263394} Bethra'zel the Feeble · {npc:252457} Mazzogore · {npc:267439} Doomguard Xarkul · {area:16866} Dae'gun
 	-- plural, as words: Legion Hulks = {npc:249238} Legion Hulk
-	["North-east to {npc:263394}. Drain him first: use {npc:263406}'s eye on him, and only then fight him. Undrained, he and {npc:252457} are level 60 elites. {npc:267439}, an elite (level 61), walks this corner of {area:16866}: keep out of his way.\nCareful: Legion Hulks (60, rare elites) stomp through {area:16866}'s camps: give them room."] = "Kuzeydoğuya, {npc:263394} yanına git. Önce onu em: üzerinde {npc:263406} adlı NPC'nin gözünü kullan, ancak ondan sonra dövüş. Emilmeden o ve {npc:252457} 60. seviye elit. Elit {npc:267439} (seviye 61) {area:16866} kesiminin bu köşesinde yürüyor: yolundan çekil.\nDikkat: Legion Hulk yaratıkları (60, rare elit) {area:16866} kamplarında dolaşıyor: onlardan uzak dur.",
+	["{npc:263394} and {npc:252457} are level 60 elites until {npc:263394} is drained. {npc:267439}, a level 61 elite, patrols this corner of {area:16866}.\nLegion Hulks (level 60 rare elites) roam {area:16866}'s camps."] = "{npc:263394} ve {npc:252457}, {npc:263394} tüketilene dek seviye 60 elit. Seviye 61 elit {npc:267439}, {area:16866} kesiminin bu köşesinde devriye gezer.\nLegion Hulk yaratıkları (seviye 60 rare elit) {area:16866} kesimindeki kamplarda dolaşır.",
 
 	-- Step 132: Maerion Thaelemaches
 	-- {npc:267097} Maerion Thaelemaches · {area:16866} Dae'gun · {npc:263394} Bethra'zel the Feeble · {npc:267439} Doomguard Xarkul
@@ -683,7 +675,8 @@ return {
 	-- Step 158: The Blackthorne camps
 	["The Blackthorne camps"] = "Blackthorne kampları",
 	-- {npc:260674} Ve'han Talongrasp · {npc:40833} Tiala Whitemane
-	["The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\nUse {npc:40833}'s staff on a Pact member to strip its ward, then kill it, ten times: pick Cultists and Adepts, whom Thisalee wants dead too. The Cultists carry the kris and the Adepts the staff; the thorn seeds lie in the woods there, and the hippogryphs and chimaeras roam the slopes all around. Not finished in our recordings yet: if something here is off, tell us."] = "Blackthorne tarikatçıları Summit'in kuzeydoğusundaki yamaçlarda kamp kurmuş (seviye 60, aralarında elit Outrunner, Priest ve bir Courier var: dikkatli çek). Onlara önderlik eden elit {npc:260674} (seviye 60) aralarında duruyor: ona bulaşma. Elit chimaera Ghansurok (seviye 61) da kampların kuzeyindeki sırtta dolaşıyor.\nBir Pact üyesinin korumasını kaldırmak için üzerinde {npc:40833} adlı NPC'nin asasını kullan, sonra öldür, on kez: Thisalee'nin de ölmesini istediği Cultist ve Adept'leri seç. Kris'leri Cultist'ler, asayı Adept'ler taşıyor. Diken tohumları oradaki ormanda yatıyor, hipogrifler ve chimaera'lar da her yandaki yamaçlarda dolaşıyor. Kayıtlarımızda henüz bitmedi: burada bir şey yanlışsa bize bildir.",
+	-- was: ["The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\nUse {npc:40833}'s staff on a Pact member to strip its ward, then kill it, ten times: pick Cultists and Adepts, whom Thisalee wants dead too. The Cultists carry the kris and the Adepts the staff; the thorn seeds lie in the woods there, and the hippogryphs and chimaeras roam the slopes all around. Not finished in our recordings yet: if something here is off, tell us."] = "Die Blackthorne-Kultisten lagern auf den Hängen nordöstlich des Gipfels (Stufe 60, mit Kundschafter der Blackthornen, Priestern und einem Kurier unter ihnen: Zieh vorsichtig). {npc:260674}, ein Elite (Stufe 60), der sie anführt, steht unter ihnen: Lass ihn in Ruhe. Ghansurok, eine Chimäre (Elite, Stufe 61), streift auch über den Grat nördlich der Lager.\nBenutze den Stab von {npc:40833} auf einem Mitglied des Pakts, um seine Schutzkraft zu brechen, dann töte es, zehnmal: Such dir Kultisten und Adepten, die Thisalee ebenfalls tot will. Die Kultisten tragen den Kris, die Adepten den Stab; die Dornensamen liegen in den Wäldern dort, und die Hippogryphen und Chimären streifen über die Hänge ringsum. In unseren Aufzeichnungen noch nicht abgeschlossen: Wenn hier etwas nicht stimmt, sag es uns."
+	["The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\n{npc:40833}'s staff strips a Pact member's ward, and Cultists and Adepts count for Thisalee too. The Cultists carry the kris and the Adepts the staff; the thorn seeds lie in the woods there, and the hippogryphs and chimaeras roam the slopes all around. Not finished in our recordings yet: if something here is off, tell us."] = "Blackthorne tarikatçıları Summit'in kuzeydoğusundaki yamaçlarda kamp kurmuş (seviye 60, aralarında elit Outrunner, Priest ve bir Courier var: dikkatli çek). Onlara önderlik eden elit {npc:260674} (seviye 60) aralarında duruyor: ona bulaşma. Elit chimaera Ghansurok (seviye 61) da kampların kuzeyindeki sırtta dolaşıyor.\n{npc:40833} adlı NPC'nin asası bir Pact üyesinin korumasını kaldırır. Cultist ve Adept'ler Thisalee için de sayılır. Kris'leri Cultist'ler, asayı Adept'ler taşıyor. Diken tohumları oradaki ormanda yatıyor, hipogrifler ve chimaera'lar da her yandaki yamaçlarda dolaşıyor. Kayıtlarımızda henüz bitmedi: burada bir şey yanlışsa bize bildir.",
 
 	-- Step 159: The Blackthorne camps
 	-- {npc:260674} Ve'han Talongrasp

@@ -80,10 +80,10 @@ return {
 	["{npc:6986}, the Drag"] = "{npc:6986}, Drag",
 
 	-- Step 23: Orgrimmar
-	-- {npc:8659} Jes'rimon · {quest:4300} Bone-Bladed Weapons · {zone:1447} Azshara
-	["{npc:8659}, at the top of a tower in the Drag, has {quest:4300} for later; then your class trainer before you leave for {zone:1447}."] = "Drag'da bir kulenin tepesinde duran {npc:8659} sonrası için {quest:4300} görevini veriyor. Ardından, {zone:1447} bölgesine gitmeden önce sınıf eğitmenine uğra.",
-	-- {npc:8659} Jes'rimon
-	["{npc:8659}, at the top of a tower in the Drag"] = "{npc:8659}, Drag'da bir kulenin tepesinde",
+	-- {npc:8659} Jes'rimon · {object:172959} The Drag · {quest:4300} Bone-Bladed Weapons · {zone:1447} Azshara
+	["{npc:8659}, in {object:172959}, upstairs in one of its tallest buildings, has {quest:4300} for later; then your class trainer before you leave for {zone:1447}."] = "{object:172959} içinde, en yüksek binalarından birinin üst katındaki {npc:8659} sonrası için {quest:4300} görevini veriyor. Sonra {zone:1447} bölgesine gitmeden önce sınıf eğitmenine uğra.",
+	-- {npc:8659} Jes'rimon · {object:172959} The Drag
+	["{npc:8659}, upstairs in {object:172959}"] = "{npc:8659}, {object:172959} içinde, üst katta",
 
 	-- Step 24: Zor Lonetree
 	-- {npc:4047} Zor Lonetree · {object:172957} Valley of Wisdom · {npc:4791} Nazeer Bloodpike · {zone:1445} Dustwallow Marsh
@@ -174,7 +174,6 @@ return {
 	-- plural, as words: Sprite Darters = {npc:5278} Sprite Darter
 	["Sprite Darters"] = "Sprite Darter yaratıkları",
 	-- {item:9589} Encrusted Minerals
-	-- was: ["The faerie dragons flit around the woods just west of the camp. Use the vessel on each one you kill."] = "Die Feendrachen schwirren durch den Wald gleich westlich des Lagers. Benutze das Gefäß an jedem, den du tötest."
 	["The faerie dragons flit around the woods just west of the camp. Use the vessel on each one you kill; they carry the {item:9589} too."] = "Faerie dragon'lar kampın hemen batısındaki ormanda uçuşuyor. Öldürdüğün her birinde kabı kullan. {item:9589} de onlarda.",
 
 	-- Step 45: Wandering Forest Walkers
@@ -206,7 +205,6 @@ return {
 	["{area:1108}: the giants' hills"] = "{area:1108}: devlerin tepeleri",
 	-- {item:18904} Zorbin's Ultra-Shrinker
 	-- plural, as words: Land Walkers = {npc:5357} Land Walker · Cliff Giants = {npc:5358} Cliff Giant · Sea Elementals = {npc:5461} Sea Elemental · Sea Sprays = {npc:5462} Sea Spray
-	-- was: ["The Sea Elementals and Sea Sprays wash along the shore around the dock.\nThe Land Walkers and Cliff Giants roam the hills north of the dock. Zap each one with {item:18904} first: shrunken, they are no longer elite. Every zapped giant drops residue; use the Muisek Vessel on its body too."] = "Die Sea Elementals und Sea Sprays werden rund um das Dock an den Strand gespült.\nDie Land Walkers und Cliff Giants streifen durch die Hügel nördlich des Docks. Zappe jeden zuerst mit {item:18904}: Geschrumpft sind sie keine Elite mehr. Jeder gezappte Riese lässt Rückstände fallen; benutze das Muisek Vessel auch an seinem Körper."
 	["The Land Walkers and Cliff Giants roam the hills north of the dock. Zap each one with {item:18904} first: shrunken, they are no longer elite. Every zapped giant drops residue; use the Muisek Vessel on its body too.\nThe Sea Elementals and Sea Sprays along the shore have the last cores."] = "Land Walker ve Cliff Giant yaratıkları iskelenin kuzeyindeki tepelerde dolaşıyor. Her birini önce {item:18904} ile vur: küçülünce artık elit değiller. Vurulan her dev kalıntı düşürür. Cesedinde Muisek Vessel da kullan.\nSon çekirdekler kıyı boyundaki Sea Elemental ve Sea Spray yaratıklarında.",
 
 	-- Step 52: Northspring harpies
@@ -215,7 +213,8 @@ return {
 
 	-- Step 53: Edana Hatetalon
 	-- {npc:8075} Edana Hatetalon
-	["{npc:8075} (level 50, elite) roosts on the cliff just north of the harpies' nests. Clear the harpies around her first."] = "{npc:8075} (seviye 50, elit) harpy yuvalarının hemen kuzeyindeki uçurumda tünüyor. Önce çevresindeki harpy'leri temizle.",
+	-- was: ["{npc:8075} (level 50, elite) roosts on the cliff just north of the harpies' nests. Clear the harpies around her first."] = "{npc:8075} (Stufe 50, Elite) sitzt auf der Klippe direkt nördlich der Harpyiennester. Räume zuerst die Harpyien um sie herum auf."
+	["{npc:8075} (level 50, elite) roosts on the cliff just north of the harpies' nests, with harpies around her."] = "{npc:8075} (seviye 50, elit) harpy yuvalarının hemen kuzeyindeki uçurumda, çevresindeki harpy'lerle birlikte tünüyor.",
 
 	-- Step 54: Rage Scar yetis
 	["Rage Scar yetis"] = "Rage Scar yetileri",
@@ -269,6 +268,5 @@ return {
 	-- Step 66: Thistleshrub Valley
 	-- {quest:3362} Thistleshrub Valley · {npc:7876} Tran'rek · {zone:1446} Tanaris · {area:976} Gadgetzan
 	-- plural, as words: Gnarled Thistleshrubs = {npc:5490} Gnarled Thistleshrub
-	-- was: ["West from the compound, on the way to Un'Goro's ramp: {quest:3362}'s Gnarled Thistleshrubs and Rootshapers (48-50) are {npc:7876}'s, carried from your first {zone:1446} visit. They wander a lot: pull them one at a time. {npc:7876} takes them on the next guide's {area:976} stop, with {npc:11758}'s."] = "Westlich des Lagers, auf dem Weg zur Rampe nach Un'Goro: Die Knorrigen Distelwandler und Wurzelformer (48-50) für {quest:3362} gehören zu {npc:7876}, mitgebracht von deinem ersten Besuch in {zone:1446}. Sie wandern viel umher: Zieh sie einzeln. {npc:7876} nimmt sie beim Halt in {area:976} im nächsten Guide entgegen, zusammen mit der von {npc:11758}."
 	["West from the compound, on the way to Un'Goro's ramp: {quest:3362}'s Gnarled Thistleshrubs and Rootshapers (49-50) are {npc:7876}'s, carried from your second {zone:1446} visit. They wander a lot: pull them one at a time. {npc:7876} takes them on the next guide's {area:976} stop."] = "Yerleşkeden batıya, Un'Goro rampasına giderken: {quest:3362} görevinin Gnarled Thistleshrub ve Rootshaper yaratıkları (49-50), ikinci {zone:1446} ziyaretinden taşıdığın {npc:7876} görevi için. Çok dolaşıyorlar: tek tek çek. Onları sonraki rehberin {area:976} durağında {npc:7876} alır.",
 }

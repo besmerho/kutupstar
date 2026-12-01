@@ -1,0 +1,2246 @@
+# Sync: Polestar v0.4.3.1 → v0.4.4.1
+
+2026-12-01. Written by `node tools/kutup.js pin v0.4.4.1`.
+
+## Interface
+
+- 4573/5157 translated; 443 new text(s), 82 gone.
+- 1 text(s) Polestar's deDE file does not list yet (in the file's last group).
+- **305 translation(s) lost** (their English changed or went away; kept at the end of src/Locales/trTR.lua):
+
+  - `Make bag room: delete the cheapest junk (press twice)`
+  - `Train`
+  - `Train at`
+  - `Hide the guide window`
+  - `Clears your manual check-offs and skipped steps for this guide.`
+  - `Click the minimap button or press %s to show it.`
+  - `Click the minimap button to show it.`
+  - `After the run: open this dungeon's page (/polestar dungeons %s) and choose Hand in the quests.`
+  - `Learn new spells`
+  - `Learns every spell a class trainer offers that you can afford, and prints the total. Profession trainers are left alone. Hold Shift to skip.`
+  - `Manual check-offs and skips, current guide.`
+  - `Your manual check-offs and skipped steps in %s are cleared. Quests you have done stay done.`
+  - `Your manual check-offs and skipped steps in the current guide are cleared. Quests you have done stay done.`
+  - `How near its spawn area must be for a suggestion to show. It goes again a little further out.`
+  - `What the window, its buttons and alerts do in dungeons, raids, battlegrounds and arenas. The minimap button, the key binding or /polestar opens it there until you leave.`
+  - `A small Polestar button you can put anywhere on the screen. Click to show or hide the guide, right-click for a menu, drag to move it. It hides with the window in combat and in dungeons when those are set to Hide.`
+  - `When %s comes into sight, a card says so and the rare button targets him and waves. At most once every half hour, never in combat or instances.`
+  - `A Polestar button on the edge of the minimap. Click to show or hide the guide, right-click for settings, drag to move it.`
+  - `%s has Polestar %s; you have %s. A newer version is out.`
+  - `Party sync is on: your party sees your quest progress (Options > Questing > Quests > Group to turn it off).`
+  - `Click: show or hide the guide`
+  - `Show window`
+  - `Show the welcome again`
+  - `%.1f km`
+  - `%.1fk yd`
+  - `You have %d g.`
+  - `Behind: %s (%d) at step %d, you're %s; grind ~%s first`
+  - `Behind by %s: step %d grinds to level %s (~%s)`
+  - `Behind by %s for level %s by step %d: grind ~%s before then`
+  - `On pace, but %s (%d) at step %d is hard: you're %s; grind ~%s first`
+  - `How deep the night runs. Dusk is the default, Night the darkest, Graphite a neutral grey; EllesmereUI takes its panel colour and accent.`
+  - `None for %s; switch the filter to All.`
+  - `All factions`
+  - `~%d min away`
+  - `Make it yours` → maybe `Make it`
+  - `Every style keeps you out of the other faction's towns and away from zones far above your level.`
+  - `The background of every Polestar window. It changes as you pick.`
+  - `Skip keeps these as they are.`
+  - `How the arrow walks you. Change it any time in Options.`
+  - `A few choices to start with. Everything else is in %s.`
+  - `How the way to your goal shows on the world map and the minimap. The line is the easiest to follow; sparkles show as dots while Reduce motion is on.`
+  - `Adds a Train All button to the trainer window to learn all available skills.`
+  - `Auto-learn new spells`
+  - `Automatically learns every spell a class trainer offers that you can afford, and prints the total. Profession trainers are left alone. Hold Shift to skip.`
+  - `Learned %d spell for %s.`
+  - `Learned %d spells for %s.`
+  - `Not enough money for %d more (%s).`
+  - `Train %d skill for %s`
+  - `Train %d skills for %s`
+  - `Train All`
+  - `Train all button`
+  - `Appearance`
+  - `Points to the current goal. Its look and colours are under Appearance, Arrow.`
+  - `Colour & type`
+  - `Colours, type, window frames and the arrow. Everything repaints as you change it; right-click a setting to reset it.`
+  - `Accent colour`
+  - `Background opacity`
+  - `Type & motion`
+  - `Frame`
+  - `Border thickness`
+  - `Window scale`
+  - `Window opacity`
+  - `The whole guide window, text included. The background's own opacity is under Colour & type.`
+  - `Menus`
+  - `Arrow style`
+  - `Arrow scale`
+  - `Arrow opacity`
+  - `Colours`
+  - `Arrival colour`
+  - `The arrow as it closes on the target, and the ring when you arrive. Right-click to go back to jade.`
+  - `Rares & travel`
+  - `Tooltips and quest log`
+  - `Comparison`
+  - `History`
+  - `Instance limits`
+  - `Routes may start with a Teleport spell you know (a mage's city teleports, a druid's Moonglade) when it is faster. A city teleport needs a Rune of Teleportation in your bags.`
+  - `Polestar's own look (the default), Halo (no frame, a soft dark veil, Fira Sans), Hearth (warm game colours), or the game's own art: WoW Forever, Blizzard and Classic. Style, compact mode and the colours you pick work in each.`
+  - `Every Polestar setting goes back to its default. Your guides and progress are kept.`
+  - `Collect Doom Weed`
+  - `Map icons`
+  - `A short chime the first time a class quest chain's card shows. Off while the game's sound effects are off.`
+  - `Minimap icon size`
+  - `Polestar's marks on the minimap; the world map keeps its own. A mark over your arrow fades so the arrow shows through it. Right-click to reset.`
+  - `Dungeons and battlegrounds`
+  - `Button in the game menu`
+  - `Keep the bar shown`
+  - `The Dungeons section is turned off. Turn it on under Options > Discovery > Dungeons.`
+  - `Hearthstone button`
+  - `Shows your Hearthstone while the guide says to hearth. Bindable.`
+  - `Button size`
+  - `Target name position`
+  - `Scale of the quest item, Hearthstone, target and rare buttons. Drag one to move them all.`
+  - `Loot and merchants`
+  - `The target button and the step key ping the mob they target, so your group sees it behind rocks and buildings. Never in a raid unless you lead or assist. The rare buttons always ping.`
+  - `Dungeons are turned off (Options > Discovery > Dungeons).`
+  - `Run back to your corpse: %s (~%s). The Spirit Healer costs %s of resurrection sickness.`
+  - `Run back to your corpse: %s (~%s).`
+  - `The XP tracker is off (Options > Quality of Life > Trackers).`
+  - `Session: %s XP in %s (%s XP/h), %d kills, %d quests`
+  - `Taking %s closes %s for good.`
+  - `When the route says to hearth or teleport, a button under the arrow casts it. Right-click the arrow to skip a leg.`
+  - `Off: the guide skips this group quest and keeps to the solo route. Until you choose, it asks when it gets there.`
+  - `When a level-up opens a dungeon's quests to this character, a card on the guide window says so, once per dungeon, with a button that picks up its quests in a new tab.`
+  - `Leveling guides take you through this dungeon where they have steps for it. Off: they keep to the solo route. More dungeons join this list as they are added to the guides' route.`
+  - `Sparkle`
+  - `How bright each sparkle and its glow are.`
+  - `How close together the sparkles sit, the same at any zoom.`
+  - `Flow toward goal`
+  - `Most sparkles shown`
+  - `Route line style`
+  - `Route colours tint each leg by how you travel it. Cyan, magenta and white stand apart from the minimap's yellow herb and ore dots and its gold quest marks. Right-click to reset.`
+  - `Line thickness`
+  - `How thick the solid line is on the world map; the minimap's follows its size. Right-click to reset.`
+  - `How strongly the route shows on the minimap, line, dots or sparkles; the world map keeps its own. Right-click to reset.`
+  - `The route's line, dots or sparkles on the minimap, each style its own size; the world map keeps its own. Right-click to reset.`
+  - `Characters is turned off. Turn it on under Options > Discovery > Characters.`
+  - `Run back to %s, your corpse is inside: %s (~%s).`
+  - `Dungeon heads-ups are off. Turn them back on under Options > Discovery > Dungeons.`
+  - `%s, %s or %s on map and minimap: set on the Welcome page or in Options.`
+  - `A level-up card lists what to train; %s learns it (thanks RikyZ90); %s updates your bars.`
+  - `%s ~%s · this guide doesn't go there`
+  - `Leaves out grey quests and their turn-ins, unless a later quest needs them first.`
+  - `The size of Polestar's text, apart from the window scale. Changes at once. Right-click to reset.`
+  - `No route: walk straight to the target.`
+  - `No junk to make room with. Ctrl+Alt-click an item to mark it as junk.`
+  - `Behind: %s (%d) at step %d, you're %s; grind %s first`
+  - `Behind: %s (%d) at step %d, you're %s; reach %d first`
+  - `On pace, but %s (%d) at step %d is hard: you're %s; grind %s first`
+  - `On pace, but %s (%d) at step %d is hard: you're %s; reach %d first`
+  - `Open Polestar options`
+  - `Group quest: Options, Automation, Group quests skips them all`
+  - `Shortest Path Forever is guiding. Turn off "Hand guiding to Shortest Path Forever" (Options, Integrations) to use Polestar's arrow.`
+  - `The XP tracker is off (Options > Quality of Life > Trackers & map).`
+  - `Show all (%d)`
+  - `The community addons are switched off. Turn one on under Options, Community guides (/polestar packs).`
+  - `Options`
+  - `The guide window hides in dungeons and battlegrounds. %s Change it in Options > Guide > Window.`
+  - `Brings back the quests it leaves out. Options, Automation turns it on again.`
+  - `Pick up where you left off, or start something new.`
+  - `No guides shown: the community addons are switched off. Turn one on under Options, Community guides (/polestar packs).`
+  - `Nothing open yet. Pick a category on the left to find a guide.`
+  - `No guides shown: Polestar's own guides are switched off. Turn them on under Options, Community guides (/polestar packs).`
+  - `Concept looks`
+  - `Boss whisper`
+  - `What it shows`
+  - `Upcoming steps`
+  - `Menu scale`
+  - `The guide menu and this window; applies when you let go. Right-click to reset.`
+  - `Bar at the bottom`
+  - `Maximum height`
+  - `How tall the window may grow, as a share of the screen. A longer step scrolls.`
+  - `Small conveniences: questing, travel, invitations, merchants, bags, trackers and the map.`
+  - `The way to the goal on the world map and the minimap: a line or dots where you walk, lines where you fly, sail or ride, the legs after this one fainter. Drawn as Shortest Path Forever by Cillian Berragan draws them.`
+  - `Points to the current goal. Its look and colours are on the Arrow page.`
+  - `New`
+  - `Hover a setting for what it does. Right-click resets it.`
+  - `Set Polestar up again, a page at a time. Each choice works at once.`
+  - `Routes may start with a Teleport spell you know when it is faster: a mage's city teleports, a druid's Moonglade, or a shaman's Astral Recall (like a second Hearthstone). A city teleport needs a Rune of Teleportation in your bags.`
+  - `The Dungeons section is turned off. Turn it on under Options > Discovery > Lookup.`
+  - `Lookup is turned off in Options > Discovery > Lookup. Items, mounts, NPCs and quests are not searched.`
+  - `Lookup is turned off in Options > Discovery > Lookup, so items, mounts, NPCs and quests are not searched.`
+  - `Boosted Rest status`
+  - `Quest log and tooltips`
+  - `Rares is turned off. Turn it on under Options > Discovery > Rares.`
+  - `Compact display`
+  - `Lookup is turned off (Options > Discovery > Lookup).`
+  - `Route style`
+  - `Show a banner`
+  - `Play the transport's sound`
+  - `Flash the taskbar icon`
+  - `%s: on this step`
+  - `Party sync is on: you and your party see each other's quest progress. Turn it off in Options.`
+  - `Ask other players' Polestar which version it is`
+  - `Talent plans are turned off. Turn them on under Options > Questing > Talents.`
+  - `Dungeons are turned off (Options > Discovery > Lookup).`
+  - `Opens the gate of the Horde's way into the City of Dalaran; one key opens it for the group. The Alliance walks in through the sewer pipe in Cantrips & Crows.`
+  - `Its guides appear in the guide menu under Community guides, with the author's name. Options, Community guides turns it on or off.`
+  - `Characters is turned off. Turn it on under Options > Discovery > Lookup.`
+  - `Don't sell: the guide needs it at step %d`
+  - `Kept for the guide: step %d needs it`
+  - `Nothing to restock. Set amounts on the options page, or: /polestar restock <item> <amount>.`
+  - `Pick a guide`
+  - `Party sync is off: turn it on in Options > Questing > Quests > Group.`
+  - `The party panel is hidden inside instances: Options > Trackers > Party panel.`
+  - `Dungeon heads-ups are off. Turn them back on under Options > Discovery > Lookup.`
+  - `Polestar told your party about your quest progress in chat (Options > Questing > Quests > Group to change this).`
+  - `Prerequisite quests: %d of %d steps, about %s.`
+  - `Level-up spell cards are off. Turn them back on under Options > Quality of Life > Vendors > Trainers.`
+  - `Old rank cards are off. Turn them back on under Options > Quality of Life > Vendors > Trainers.`
+  - `No goal`
+  - `A small pin with its step number where each of the next steps takes you, fainter the further ahead.`
+  - `The way to the goal on the world map and the minimap: a line or dots where you walk, lines where you fly, sail or ride, the legs after this one fainter.`
+  - `The route line (or the trail) on the minimap. Off keeps the guide pin there.`
+  - `The target button's icon shows what you do next: talk, accept, turn in, kill or loot, a skull for an elite, rare or boss, or their face once you have seen them. Their name sits beside it, green for a friendly NPC, red for a mob, gold for an elite or rare, with small icons for the names after it. The cog sets those icons' size.`
+  - `Band`
+  - `Target bar colour`
+  - `Progress colour`
+  - `Max height`
+  - `When away`
+  - `In dungeons`
+  - `Step card`
+  - `Below the goals`
+  - `What it leaves out`
+  - `A card on the guide window when a dungeon's quests open to you.`
+  - `How long the alert stays. Hovering it holds it.`
+  - `Also for treasures the client marks on the minimap.`
+  - `The sound with each alert, through the Master channel; the switch turns it off.`
+  - `Alert during combat. Off: an alert waits for the fight to end, if the rare was seen in the last minute.`
+  - `Goes after`
+  - `Place`
+  - `A small panel with your party members who run Polestar: their level, step and what they still need. Opens by itself in a party.`
+  - `Display`
+  - `The arrow and the guide window step aside. Polestar resumes by itself when you leave a dungeon alive.`
+  - `Trackers & map`
+  - `Minimap and coordinates`
+  - `Offer Freedoom Arcade on flights`
+  - `On a flight with a minute or more to go, Polestar asks if you want to play Freedoom Arcade by petllama while you wait: three levels of Freedoom, or the whole game when the Freedoom Arcade addon is installed. 10 seconds before you land, the game is saved, paused and closed. /polestar arcade opens it any time.`
+  - `Dungeons and characters`
+  - `Auction house buys are off. Turn them back on under Options > Questing > Quests.`
+  - `Fresh start: about %d%% of this guide's quest XP follows on from %s.`
+  - `Expect about %d minutes of extra grinding, or start there.`
+  - `a game: Play`
+  - `Do you want to play Doom while waiting?`
+  - `Bought at the Auction House: needs %s %d` → maybe `Bought at the Auction House: needs %s skill %d`
+  - `A quest you carry that the route does not work here: its work is nearby.`
+  - `The last steps here aren't mapped`
+  - `Ping it for my group`
+  - `Your group sees what the target button and the step key found, even behind rocks and buildings.`
+  - `After the run: a guide to where this dungeon's quests are turned in, and the follow-ups there.`
+  - `After the run: choose Hand in the quests at the end of this guide or on the dungeon's page.`
+  - `Materials in profession guides`
+  - `How a profession guide gets a material it can gather or buy, until you answer for that guide. Ask me: a card asks when the guide opens and Mix applies meanwhile. Mix gathers what your level and professions allow and buys the rest at the Auction House. Vendor goods stay vendor steps.`
+  - `Materials window`
+  - `Clicking an objective row or NPC heading also targets its NPC outside combat, using the same marking settings as the Target button. This replaces your current target; a failed search clears it.` → maybe `Clicking an objective row, an NPC heading or a While you're here line also targets its mob or NPC outside combat, using the Target button's marking settings. This replaces your current target. A failed search clears it.`
+  - `Ping what they target`
+  - `Your Hearthstone in the action button set, beside the quest item and target buttons, while the guide says to hearth. Bindable. The travel button under the arrow is a switch of its own: turning this one off leaves that one on.` → maybe `Your Hearthstone in the action button set, beside the quest item and target buttons, while the guide says to hearth; and while the route's next leg is a class teleport or the Hearthstone, that cast (the travel button under the arrow then stands aside). Bindable. The travel button under the arrow is a switch of its own: turning this one off leaves that one on.`
+  - `The target button and the step key ping the mob or NPC they target, so your group sees it behind rocks and buildings. Never in a raid unless you lead or assist. The rare buttons always ping.`
+  - `Rares on the world map`
+  - `Treasures on the world map`
+  - `Open the Import page; import clear / import delete <id>: remove imports`
+  - `Two ways to bring someone else's guides into Polestar. Pick the one that fits.`
+  - `Community addon` → maybe `Community addon: %s (%s)`
+  - `A whole route or a set of guides: a leveling route, every profession.`
+  - `Install it like any addon, then restart the game.`
+  - `Updates: your addon app updates it.`
+  - `No size limit.`
+  - `Paste a string`
+  - `Want more than one guide?`
+  - `A set of guides, or one too big for a string, comes as a community addon:`
+  - `Get it from wherever its author publishes it.`
+  - `Its guides appear in the guide menu under Community guides, with the author's name. Settings, Community guides turns it on or off.`
+  - `Guides someone shared with you, as an import string or a community addon.`
+  - `%d of this guide's %d steps are prerequisite quests (about %s).`
+  - `This is a guide import string: paste it on the Import page.` → maybe `This is a guide import string: paste it under Settings, Community guides, Import a guide.`
+  - `Small marks on the world map where the target also spawns, each numbered in its tooltip. Click one to search there next.` → maybe `Small marks on zone maps where the target also spawns, each numbered in its tooltip. Click one to search there next.`
+  - `A skull on the world map and the minimap at every spawn of the mobs your quests need, one colour per quest and a ring per mob; the things you pick up or use get the pickup bag. Their size and opacity are on the Icons tab.` → maybe `A skull on zone maps and the minimap at every spawn of the mobs your quests need, one colour per quest and a ring per mob; the things you pick up or use get the pickup bag. Their size and opacity are on the Icons tab.`
+  - `Off: the spawn markers show on the world map only.` → maybe `Off: the spawn markers show on zone maps only.`
+  - `A button in the step bar that opens every step of the guide in one list. The step number and the guide menu open it too.` → maybe `A button in the step bar that opens every step of the guide in one list. Off, the guide menu has it; the step number opens it too.`
+  - `On a flight with a minute or more to go, Polestar offers a game to play while you wait: Freedoom Arcade by petllama (three levels of Freedoom, or the whole game when the Freedoom Arcade addon is installed), Sky Jewels by RikyZ90, a match-three game, or Tetris by beemerwt. The card under the flight timer plays the one you pick. 10 seconds before you land, the game is saved, paused and closed. /polestar arcade, /polestar jewels and /polestar tetris open them any time.` → maybe `On a flight with a minute or more to go, Polestar offers a game to play while you wait: Freedoom Arcade by petllama (three levels of Freedoom, or the whole game when the Freedoom Arcade addon is installed), Sky Jewels by RikyZ90, a match-three game, or Tetris by beemerwt. The card under the flight timer plays the one you pick. 10 seconds before you land, the game is saved, paused and closed. /polestar arcade, /polestar jewels and /polestar tetris open them any time. With the game's gamepad interface on, only Tetris is offered, because it plays with the gamepad: Freedoom Arcade and Sky Jewels need the keyboard and mouse. There, slash commands are off: open Tetris from the guide window's menu or the Run a command box.`
+  - `Your choice`
+  - `Only from the Auction House`
+  - `Not sold at the Auction House`
+  - `Needs %s %d` → maybe `%s %d, %d`
+  - `Drops from level %d` → maybe `from level %d`
+  - `You're past its levels`
+  - `Buy all`
+  - `Gather all`
+  - `Mobs of level %d-%d`
+  - `You gather it` → maybe `Gather it`
+  - `Mix gathers them all: your level and professions can.`
+  - `Mix buys them all: your level and professions gather none of them yet.`
+  - `Mix gathers %s and buys %s.`
+  - `Buying it all: about %s.`
+  - `MATERIALS`
+  - `How do you want to get them?`
+  - `The rest of the guide takes %s.`
+  - `Mix`
+  - `Gather`
+  - `Gather materials`
+  - `Buy materials`
+  - `Mix: choose per material`
+  - `Vendor goods (thread, dyes, vials) stay vendor steps in every mode.`
+  - `%s still to get`
+  - `You have them all`
+  - `Auctionator has the shopping list "%s".`
+  - `You gather every material you can. One that takes a profession you don't have is bought.`
+  - `You buy every material the Auction House sells. The shopping list opens beside the Auction House.`
+  - `Mix gathers what your level and professions allow and buys the rest. Pick a way for any material; right-click it to go back to Mix's.`
+  - `Materials: %s`
+  - `Materials`
+  - `This range`
+  - `Rest of the guide`
+  - `Open a profession guide to choose how it gets its materials: gather them, buy them or mix.`
+  - `No Auction House for self-found characters: you gather every material.`
+  - `your skill %d`
+  - `Nothing left to get from your skill on.`
+  - `Nothing to buy.`
+  - `No prices yet: a search at the Auction House prices what it finds.`
+  - `Buying: about %s` → maybe `About %s`
+  - `(%d without a price yet)`
+  - `You have %s`
+  - `Send to Auctionator`
+  - `Copy list`
+  - `Show how the profession guide gets its materials`
+  - `Profiles, other addons, community guides and gamepad.` → maybe `Other addons, community guides and the recorder.`
+
+<details><summary>New interface texts</summary>
+
+- `Target and ping`
+- `Step button and ping`
+- `Near %s, %s`
+- `North %s`
+- `Northeast %s`
+- `East %s`
+- `Southeast %s`
+- `South %s`
+- `Southwest %s`
+- `West %s`
+- `Northwest %s`
+- `Bought at the Auction House: needs %s skill %d`
+- `Smelt`
+- `Put %s on the pole`
+- `Gather and mine`
+- `Skin %s`
+- `Mine %s`
+- `Gather %s`
+- `Fish for %s`
+- `%s near %s, %s`
+- `%s in %s`
+- `%s, then fly to %s`
+- `%s, then take the boat to %s`
+- `%s, then take the zeppelin to %s`
+- `%s, then take the airship to %s`
+- `%s, then take the tram to %s`
+- `%s, then take the portal to %s`
+- `%s, then walk to %s`
+- `%s, then ride to %s`
+- `needs %s handed in`
+- `needs %s ready to hand in`
+- `needs %s in your quest log`
+- `only before %s is handed in`
+- `only without %s in your quest log`
+- `%s (%s guide)`
+- `Not for you: %s`
+- `Passed by the guide: its condition did not hold when you got there`
+- `A quest in your log with an objective nearby that the route doesn't do here.`
+- `For %s (levels %s), to carry until then`
+- `A quest for %s: take it as you pass, and it is in your log when you get there.`
+- `It opens a quest for %s: take it as you pass, and the dungeon's quest is ready when you get there.`
+- `Buy a rune at %s`
+- `Buy a rune and cast %s to save about %s`
+- `You are out of Runes of Teleportation and this vendor sells them: buying one and teleporting beats the flight on your route.`
+- `Open Settings, Community guides, Import a guide; import clear / import delete <id>: remove imports`
+- `until`
+- `%s, %s and %s`
+- `%s, %s and %d more`
+- `+%s, about %s XP`
+- `+%s`
+- `Run %d of %d: %s is done inside %s.`
+- `%s is done inside %s.`
+- `Next run: %s in %s.`
+- `Hand it in to %s.`
+- `Unlocks a teleport to %s from %s`
+- `Unlocks a teleport to %s from %s. Saves about %d min.`
+- `Get the %s for the pad to %s`
+- `After the run: Hand in the quests`
+- `Prerequisite quests first, about %s.`
+- `Free mode can't start: its folder Polestar_FreeMode or the Codex is missing or turned off.`
+- `Free mode starts after combat.`
+- `Turn on Free mode`
+- `Your own quests, planned for you: pick up what you like, Polestar orders them and the arrow leads.`
+- `Nearest first`
+- `Most XP a minute first`
+- `The quest you reach soonest first, its neighbours after it.`
+- `The most XP for each minute of walking and work first.`
+- `The best trip first: XP for the walk, quests started and stops shared.`
+- `Free mode: follow your own quests (on, off, balanced, nearest, xp)`
+- `No quests in your log are ready to hand in.`
+- `Wait until combat ends to load the quest data.`
+- `The hand-in guide could not load. Check that the Polestar_FreeMode addon is installed and enabled.`
+- `%s needs the keyboard and mouse. With the game's gamepad interface on, Tetris is the game that plays.`
+- `Run a command`
+- `Fish here`
+- `Fish here until %d`
+- `Roam %s for %s`
+- `Roam near %s, %s, for %s`
+- `Loot, then skin them`
+- `Roam %s for beasts (level %d-%d)`
+- `Roam near %s, %s, for beasts (level %d-%d)`
+- `Roam %s for beasts (level %d)`
+- `Roam near %s, %s, for beasts (level %d)`
+- `Roam %s for beasts`
+- `Roam near %s, %s, for beasts`
+- `Roam %s for herbs`
+- `Roam near %s, %s, for herbs`
+- `Roam %s for ore`
+- `Roam near %s, %s, for ore`
+- `Herbs and veins show on your minimap`
+- `Veins show on your minimap`
+- `Herbs show on your minimap`
+- `Ore`
+- `Herb`
+- `Beast`
+- `Fishing pool`
+- `Herb and ore`
+- `%s spawns on your map and minimap`
+- `%s spawns on your map`
+- `%s spawns hidden`
+- `Spawn point`
+- `Wait %s for your Hearthstone, then hearth to %s`
+- `Wait %s, then cast %s`
+- `%s ready in %s`
+- `Click to disenchant it.`
+- `Right-click: target and ping for your group.`
+- `%s (or %s)`
+- `Disenchants into: %s`
+- `%s / %s for %s`
+- `picks up`
+- `works`
+- `hands in`
+- `Polestar guides`
+- `Click to make it Free mode's first quest`
+- `Click to unpin it from Free mode`
+- `Auction House busy, try again`
+- `Wait…`
+- `Auctionator estimate: %s`
+- `%s (%d still unpriced)`
+- `The auction house is unavailable to Self-Found characters.`
+- `No cached price`
+- `No cached prices for the remaining quest items.`
+- `Partial estimate for remaining quest items: %s`
+- `Estimated total for remaining quest items: %s`
+- `Type help to see every command.`
+- `Commands: %s`
+- `Type a command, such as next, options or way 52 40, and press Enter. Escape or B closes.`
+- `Loot %s`
+- `from %s: it starts a quest`
+- `Quests here`
+- `All %d quests ready to turn in: hand them in after the run`
+- `Its quest is ready to turn in: hand it in after the run`
+- `Loot now`
+- `%s · quests`
+- `A guide to the key or attunement you still need, ending at the entrance.`
+- `Free mode`
+- `Your own quests, planned for you.`
+- `Open list`
+- `Left out: %s`
+- `+%d more steps left out`
+- `+1 more step left out`
+- `Or follow your own quests: Free mode`
+- `No quests to lead to`
+- `Leaves you with no guide open: pick one under Guides.`
+- `Takes you back to %s`
+- `Pick up quests and Free mode leads you to them.`
+- `Turn off Free mode`
+- `Quests picked up`
+- `After the run: hand them in and take the follow-ups.`
+- `%s · %d of %d`
+- `%s · %d/%d`
+- `the same, until %d`
+- `needs level %d`
+- `Hand in finished quests`
+- `Points the arrow at every quest ready to hand in.`
+- `Step %s`
+- `You're in Free mode: your own quests, planned for you.`
+- `Not learned yet`
+- `%s reached`
+- `%s to %s  ·  about %d turn-ins`
+- `%s to %s`
+- `Green: few crafts give a point`
+- `Yellow: most crafts give a point`
+- `Orange: every craft gives a point`
+- `Craft %s`
+- `Learn %s first`
+- `about %d to go`
+- `%d made`
+- `Buy it at the Auction House`
+- `Buy it from a vendor`
+- `Buy it from %s`
+- `Mine it`
+- `Gather it`
+- `Kill and skin it`
+- `Fish it`
+- `Disenchant green armour`
+- `Make it`
+- `Farm it`
+- `%s, level %d-%d`
+- `%s, level %d`
+- `%d beasts, level %d-%d`
+- `1 beast, level %d-%d`
+- `%d beasts, level %d`
+- `1 beast, level %d`
+- `%d beasts`
+- `1 beast`
+- `%d herbs`
+- `1 herb`
+- `%d herbs and veins`
+- `%d pools`
+- `1 pool`
+- `%d veins`
+- `1 vein`
+- `you're here`
+- `About %s`
+- `safe from %d`
+- `level %d-%d`
+- `A water opens at Fishing %d`
+- `No safe veins yet`
+- `No safe beasts yet`
+- `No safe herbs yet`
+- `No safe water yet`
+- `No safe herbs or veins yet`
+- `from level %d`
+- `%s from level %d`
+- `Near %s, %s, is picked clean for now`
+- `Near %s, %s, is hunted out for now`
+- `Near %s, %s, is mined out for now`
+- `%s is picked clean for now`
+- `%s is hunted out for now`
+- `%s is mined out for now`
+- `about %s at your last search`
+- `%s more`
+- `%s more, about %s at your last search`
+- `Requires Level %d-%d`
+- `about %d an hour`
+- `about %d min for the rest`
+- `Best`
+- `Try %s next`
+- `Try near %s, %s, next`
+- `Off in Settings`
+- `Show node spawns for my gathering guides`
+- `Show this guide's node spawns`
+- `Get %s`
+- `Buy list`
+- `Pick one way`
+- `Click to pick it`
+- `Disenchant greens you have`
+- `Buy cheap greens at the Auction House`
+- `None in your bags`
+- `%d in your bags`
+- `Your item button and step key disenchant the first one.`
+- `Guide me leads the arrow to the nearest auctioneer.`
+- `Click to skip the step.`
+- `Next · click its icon on your screen`
+- `Shopping list`
+- `Buy the whole list`
+- `All bought`
+- `%d to buy`
+- `Repeatable`
+- `%s a turn-in`
+- `+%d reputation`
+- `Turn in %d now`
+- `Next turn-in: %d more %s`
+- `%d ready`
+- `%d more`
+- `More reputation`
+- `repeats`
+- `once`
+- `+%d each`
+- `+%d once`
+- `%d / %d`
+- `Level %d: come back at %d`
+- `Left out: you skipped them`
+- `Review`
+- `This chain continues in another run`
+- `Pick it up for my next run`
+- `Take it from %s now.`
+- `Take it here now.`
+- `I'm done with this dungeon`
+- `I'm done with this chain`
+- `You can bring it back in the pick-up guide.`
+- `Nearest %s trainer`
+- `next stretch to %d`
+- `step %d needs level %d`
+- `step %d needs level %d (%s)`
+- `Move up`
+- `Move down`
+- `Import a guide`
+- `Not seen on Forever yet`
+- `%s: optional class quests`
+- `Choose one per row`
+- `Tools`
+- `Start quest guide`
+- `Click to show quest guide actions.`
+- `Guide me opens a travel order for all finished quests in your log, including those kept for a later guide.`
+- `Click to open its dungeon page.`
+- `Every finished quest in your log, including those on your route. Guide me estimates a travel order; quests with unknown locations stay listed for manual hand-in. A grey one gives almost no XP any more.`
+- `%s, outside the instance`
+- `No farm at your level: %d levels above you`
+- `1 level above you: careful`
+- `A long farm: most of it drops as you level`
+- `Most of it drops as you level %s`
+- `or the Auction House`
+- `about %d kills, %d min`
+- `about %d kills`
+- `or %s`
+- `or %s (%s)`
+- `Optional: buy at the auction house (/polestar ah)`
+- `Profession guides rebuilt`
+- `21 guides, 7 of them pairs: simple steps, pick how to get each material, a shopping list, specialisations.`
+- `Where to gather`
+- `Spawn points on your map and minimap; the arrow leads into areas safe at your level, or to the water's edge.`
+- `Take any quests and Polestar orders them and leads you. Type %s; turn it off to go back to your guide.`
+- `Dungeons, inside and out`
+- `Inside, a tracker shows what your quests need and which boss drops it; pick-up guides lead the work outside.`
+- `Dungeon Set 2`
+- `A Tier 0.5 guide for every class on both sides, in your class quests: what to buy, where each part drops.`
+- `Quicker ways there`
+- `The route takes your Hearthstone or class teleport, one click to cast; flight paths kept per character.`
+- `Smoother play`
+- `Switching guide tabs takes about half the time; the minimap route line rests while you stand still.`
+- `Hide quest log notices`
+- `Turn off the "quests aren't part of your route" line and the guide window's other quest log notices.`
+- `Steps, floors, cave mouths and flights fixed. Found something off? Type %s.`
+- `Profession routes: based on the guides by Peter at WoW-Professions.com.`
+- `For a Mage with no Rune of Teleportation, also a vendor nearby who sells one, when buying it and teleporting beats the route.`
+- `Dungeon quests you pass`
+- `Also a dungeon's quest, or the first quest of its chain, when you walk by its giver: for a dungeon up to 10 levels ahead, while your quest log has 5 free slots. Taken now, it is in your log when you get there.`
+- `Hide the pins with the guide`
+- `When the guide window is hidden, hide the guide's pins and route lines on the world map and the minimap too.`
+- `Clicking an objective row, an NPC heading or a While you're here line also targets its mob or NPC outside combat, using the Target button's marking settings. This replaces your current target. A failed search clears it.`
+- `Your Hearthstone in the action button set, beside the quest item and target buttons, while the guide says to hearth; and while the route's next leg is a class teleport or the Hearthstone, that cast (the travel button under the arrow then stands aside). Bindable. The travel button under the arrow is a switch of its own: turning this one off leaves that one on.`
+- `Rares on zone maps`
+- `Treasures on zone maps`
+- `Which quest first`
+- `Zone hints`
+- `With no quest near, the zone with the most quests for your level comes first, the arrow to its givers.`
+- `XP and drop rates`
+- `The XP each hand-in pays, and a collect whose items rarely drop says so.`
+- `Your own quests as a guide, in a tab of its own: the arrow takes them in the order that gets the most done for the walk, or nearest first, or the most XP a minute. Turn it on and off on its Main page, from the guide window's menu or with /polestar free.`
+- `Balanced: the XP a quest pays for the walk and the work left, more for a quest already started, quests sharing a place or mobs, and hand-ins on the way. Nearest first: the quest you reach soonest, its neighbours after it. Most XP a minute first: the XP a quest pays over the walk and the work it takes.`
+- `Guides for each quest`
+- `Name the Polestar guides that pick up, work or hand in a quest: on its tooltips, under its details, and as a mark after its title in the quest log, the tracker and quest givers' lists.`
+- `With the game's gamepad interface on, slash commands are off: the game blocks gamepad actions after any addon command typed in chat. This box runs the same commands, such as next, options or way 52 40, without the chat. It also opens from the minimap button's menu.`
+- `While a gathering guide is open, its step's ore veins, herbs, fishing pools or beasts show where they spawn: their icons on zone maps, thin rings on the minimap (the game's tracking shows through them where one is up).`
+- `Small marks on zone maps where the target also spawns, each numbered in its tooltip. Click one to search there next.`
+- `A skull on zone maps and the minimap at every spawn of the mobs your quests need, one colour per quest and a ring per mob; the things you pick up or use get the pickup bag. Their size and opacity are on the Icons tab.`
+- `Off: the spawn markers show on zone maps only.`
+- `Quest log notices`
+- `The lines about your quest log: quests that aren't part of your route, on the step and when a guide is complete, and finished quests no guide ahead takes in. Off, the guide window's menu still has Clean up quest log and Hand in finished quests.`
+- `The game's looks keep their own bar.`
+- `A button in the step bar that opens every step of the guide in one list. Off, the guide menu has it; the step number opens it too.`
+- `The search button in the step bar. Off, the guide menu has it.`
+- `The Nearby services button in the step bar. Off, the guide menu has it.`
+- `A Settings button in the step bar. Off, the guide menu has it.`
+- `A Quick settings button in the step bar. Off, the guide menu has it.`
+- `A Hand in button in the step bar. Off, the guide menu has it.`
+- `A Choose guide button in the step bar. Off, the guide menu has it.`
+- `Fold finished goals`
+- `Polestar's layout always folds finished goals into one line. Pick a layout that keeps them, such as Atlas, in Presets.`
+- `Finished goals fold into one "✓ N done" line, as in compact mode, instead of staying in place.`
+- `Count dungeon quests`
+- `Dungeon quests, and the quests that lead to them, count among the quests that aren't part of your route. Off, they are left out of that line and its list: kept for a later run.`
+- `Dungeon tracker`
+- `Only what's left`
+- `The size of the dungeon's name and the headings against Polestar's text size.`
+- `dungeon tracker`
+- `Inside a dungeon or raid where you hold its quests: what is left for them and what to loot. It docks into the guide window when that is shown.`
+- `Only the objectives still open.`
+- `On a flight with a minute or more to go, Polestar offers a game to play while you wait: Freedoom Arcade by petllama (three levels of Freedoom, or the whole game when the Freedoom Arcade addon is installed), Sky Jewels by RikyZ90, a match-three game, or Tetris by beemerwt. The card under the flight timer plays the one you pick. 10 seconds before you land, the game is saved, paused and closed. /polestar arcade, /polestar jewels and /polestar tetris open them any time. With the game's gamepad interface on, only Tetris is offered, because it plays with the gamepad: Freedoom Arcade and Sky Jewels need the keyboard and mouse. There, slash commands are off: open Tetris from the guide window's menu or the Run a command box.`
+- `This is a guide import string: paste it under Settings, Community guides, Import a guide.`
+- `Add-ons`
+- `Language, profiles and gamepad.`
+- `Other addons, community guides and the recorder.`
+- `RB close`
+- `Travel time to this hand-in is unknown. Its location is still shown.`
+- `Hand-ins without a known location`
+- `Refining the travel order. Travel times are estimates.`
+- `Travel estimates are incomplete. The order uses the estimates available and approximate distances.`
+- `Waiting for your quest log.`
+- `The hand-in guide could not load. Check that the Polestar_Codex addon is installed and enabled.`
+- `Low drop rate: %s`
+- `1 quest for your level: %s gives it.`
+- `%d quests for your level, all here.`
+- `%d quests for your level, %d of them here.`
+- `Quests for your level`
+- `About %s XP a minute`
+- `Order: nearest first`
+- `Order: most XP a minute first`
+- `Bring back left-out quests (%d)`
+- `Unpin`
+- `Pin to the top`
+- `Free mode takes this quest first, whatever the order.`
+- `Leave out of Free mode`
+- `Free mode stops listing this quest. The menu's Bring back left-out quests lists it again.`
+- `pinned`
+- `%d hand-ins at one stop`
+- `%d of your quests here`
+- `hand-in on the way`
+- `started`
+- `nearest`
+- `most XP for the trip`
+- `kept while you walk`
+- `Why %s first: %s`
+- `Order: balanced`
+- `ready to hand in`
+- `Why first: %s`
+- `Free mode page`
+- `Your quests in Free mode's order, which quest first and the quests left out.`
+- `The shortest trip through the hand-ins of every finished quest in your log, in a guide of its own.`
+- `Leave out a zone`
+- `Leave out group quests`
+- `Quests that take a group: an elite, a boss or an instance.`
+- `In Free mode. Click to leave it out.`
+- `Bring back`
+- `Leave out`
+- `Your quests`
+- `Quest your own way`
+- `Pick up whatever quests you like. Free mode puts them in a smart order and the arrow takes you through them, one after another.`
+- `Any quest, anywhere: Free mode follows your quest log, not a guide.`
+- `The best trip for the walk, planned again whenever your log changes.`
+- `The arrow leads`
+- `To each objective and hand-in in turn, as in any guide.`
+- `Main page`
+- `Free mode is off · the order it would take`
+- `Left out`
+- `Every quest of a zone at once. Bring one back from Left out.`
+- `Ready`
+- `About %s, 1 stop`
+- `About %s, %d stops`
+- `Hand in to %s`
+- `About Free mode`
+- `Free mode is on`
+- `Get ahead, if possible`
+- `Still open from steps you have passed`
+- `1 quest off-guide`
+- `%d quests off-guide`
+- `View`
+- `Training due`
+- `New spells at your class trainer`
+- `Optional objectives during this step`
+- `Class quest`
+- `Activate Free mode`
+- `Free mode would start with %s`
+- `Then %s and %d more`
+- `Then %s`
+- `Free mode is leading you to %s`
+- `Turn it off any time, here or from the guide window's menu.`
+- `How Free mode works`
+- `Pick up anything`
+- `Polestar orders it`
+- `Hand in on the way`
+- `Finished quests become stops on the trip: you hand them in as you pass.`
+- `Off your guide's route`
+- `Quests your guide doesn't have, or a zone it skips: Free mode takes them all.`
+- `Questing with friends`
+- `Take what the group takes, and the arrow leads you through all of it.`
+- `Doing your own thing`
+- `No route to keep to: pick up what looks fun and Polestar finds the way.`
+- `When to use it`
+- `Back to your guide`
+- `Turn Free mode off on its Main page or from the guide window's menu: the arrow goes back to the guide you had open, where you left it.`
+
+</details>
+
+## Guides
+
+- 11310/15443 guide texts translated in 284 guide files.
+- 21 text(s) took the translation another guide file had for the same English (reused).
+- New guides: `forever/class/druid/dungeon-set-2`, `forever/class/hunter/dungeon-set-2`, `forever/class/mage/dungeon-set-2`, `forever/class/paladin/dungeon-set-2`, `forever/class/priest/dungeon-set-2`, `forever/class/rogue/dungeon-set-2`, `forever/class/shaman/dungeon-set-2`, `forever/class/warlock/dungeon-set-2`, `forever/class/warrior/dungeon-set-2`, `forever/professions/camping`, `forever/professions/fishing-cooking`, `forever/professions/herbalism-alchemy`, `forever/professions/herbalism-mining`, `forever/professions/lockpicking`, `forever/professions/mining-blacksmithing`, `forever/professions/mining-engineering`, `forever/professions/skinning-leatherworking`, `forever/professions/tailoring-enchanting`.
+
+| Guide | New texts | Lost translations |
+|---|---|---|
+| `forever/40-50/shendralas` | 5 | 5 |
+| `forever/50-60/mount-hyjal` | 7 | 10 |
+| `forever/class/druid/aquatic-form` | 2 | 2 |
+| `forever/class/druid/bear-form` | 2 | 2 |
+| `forever/class/druid/cure-poison` | 2 | 2 |
+| `forever/class/hunter/rhokdelar` | 1 | 1 |
+| `forever/class/priest/benediction` | 2 | 2 |
+| `forever/class/rogue/the-azure-key` | 1 | 0 |
+| `forever/class/rogue/the-eye-of-bhossca` | 2 | 2 |
+| `forever/class/rogue/the-horn-of-xelthos` | 2 | 2 |
+| `forever/class/warlock/orb-of-orahil` | 1 | 1 |
+| `forever/class/warrior/whirlwind-weapon` | 2 | 1 |
+| `forever/collectibles/mounts/neutral/deathcharger` | 1 | 1 |
+| `forever/collectibles/mounts/neutral/warlock-dreadsteed` | 2 | 2 |
+| `forever/collectibles/pets/musical-gustjumper` | 2 | 1 |
+| `forever/collectibles/pets/weevil-k-neevil` | 1 | 1 |
+| `forever/collectibles/pets/worg-carrier` | 1 | 1 |
+| `forever/legacy/legacy-challenges` | 6 | 6 |
+| `forever/miscellaneous/cozy-sleeping-bag` | 3 | 1 |
+| `forever/miscellaneous/library-books` | 1 | 1 |
+| `forever/professions/alchemy` | 93 | 114 |
+| `forever/professions/blacksmithing` | 323 | 116 |
+| `forever/professions/cooking` | 65 | 110 |
+| `forever/professions/enchanting` | 142 | 75 |
+| `forever/professions/engineering` | 238 | 123 |
+| `forever/professions/first-aid` | 61 | 61 |
+| `forever/professions/fishing` | 43 | 33 |
+| `forever/professions/herbalism` | 31 | 27 |
+| `forever/professions/leatherworking` | 226 | 90 |
+| `forever/professions/mining` | 47 | 65 |
+| `forever/professions/skinning` | 24 | 90 |
+| `forever/professions/tailoring` | 163 | 73 |
+| `forever/reputation/argent-dawn` | 2 | 2 |
+| `forever/reputation/brood-of-nozdormu` | 1 | 1 |
+| `forever/reputation/cenarion-circle` | 2 | 2 |
+| `forever/reputation/centaur-clans` | 4 | 4 |
+| `forever/reputation/merchants-favor` | 85 | 63 |
+| `forever/reputation/ravenholdt` | 1 | 0 |
+| `forever/reputation/thorium-brotherhood` | 1 | 1 |
+| `forever/reputation/timbermaw-hold` | 28 | 2 |
+| `forever/alliance/02-westfall` | 1 | 2 |
+| `forever/alliance/03-darkshore` | 3 | 3 |
+| `forever/alliance/03-darkshore-return` | 3 | 3 |
+| `forever/alliance/03-loch-modan` | 1 | 1 |
+| `forever/alliance/06-ashenvale` | 2 | 2 |
+| `forever/alliance/06-wetlands` | 4 | 4 |
+| `forever/alliance/30-40/04-stranglethorn-vale` | 2 | 2 |
+| `forever/alliance/30-40/04b-stranglethorn-vale` | 1 | 1 |
+| `forever/alliance/30-40/05-arathi-highlands` | 1 | 1 |
+| `forever/alliance/40-50/01b-riverglades` | 4 | 4 |
+| `forever/alliance/40-50/04-tanaris` | 2 | 2 |
+| `forever/alliance/40-50/06-searing-gorge` | 2 | 2 |
+| `forever/alliance/40-50/07-un-goro-crater` | 1 | 1 |
+| `forever/alliance/50-60/01-burning-steppes` | 1 | 1 |
+| `forever/alliance/50-60/02-felwood` | 2 | 2 |
+| `forever/alliance/50-60/03-winterspring` | 6 | 6 |
+| `forever/alliance/50-60/04-western-plaguelands` | 2 | 2 |
+| `forever/alliance/dwarf/01-dun-morogh` | 2 | 2 |
+| `forever/alliance/gnome/01-dun-morogh` | 3 | 3 |
+| `forever/alliance/human/01-elwynn-forest` | 6 | 6 |
+| `forever/alliance/nightelf/01-teldrassil` | 7 | 7 |
+| `forever/alliance/nightelf/02-darkshore` | 3 | 3 |
+| `forever/alliance/skyborne/01-zephras-isle` | 2 | 2 |
+| `forever/class/hunter/taming-the-beast-alliance` | 20 | 19 |
+| `forever/class/mage/teleports-alliance` | 1 | 1 |
+| `forever/class/paladin/cloak-of-the-divine-storm` | 1 | 1 |
+| `forever/class/paladin/holy-mightstone` | 2 | 2 |
+| `forever/class/paladin/verigans-fist` | 1 | 1 |
+| `forever/class/rogue/poisons-alliance` | 2 | 2 |
+| `forever/class/shaman/call-of-air-alliance` | 1 | 1 |
+| `forever/class/shaman/call-of-fire-alliance` | 1 | 1 |
+| `forever/class/shaman/call-of-water-alliance` | 3 | 3 |
+| `forever/class/warlock/incubus-alliance` | 2 | 2 |
+| `forever/collectibles/pets/chicken-egg` | 3 | 1 |
+| `forever/reputation/darnassus` | 5 | 4 |
+| `forever/reputation/gnomeregan-exiles` | 2 | 2 |
+| `forever/reputation/ironforge` | 0 | 1 |
+| `forever/reputation/stormwind` | 1 | 1 |
+| `forever/class/hunter/taming-the-beast-horde` | 16 | 16 |
+| `forever/class/mage/teleports-horde` | 1 | 1 |
+| `forever/class/paladin/lumina-windsinger` | 2 | 2 |
+| `forever/class/paladin/tyrs-watch` | 2 | 2 |
+| `forever/class/rogue/blade-of-cunning-horde` | 1 | 1 |
+| `forever/class/rogue/plundering-the-plunderers` | 1 | 1 |
+| `forever/class/rogue/poisons-horde` | 4 | 3 |
+| `forever/class/shaman/call-of-air-horde` | 1 | 1 |
+| `forever/class/shaman/call-of-fire-horde` | 2 | 2 |
+| `forever/class/shaman/call-of-water-horde` | 1 | 1 |
+| `forever/class/shaman/darkreaver` | 1 | 1 |
+| `forever/class/warlock/incubus-horde` | 2 | 2 |
+| `forever/class/warrior/brutal-armor` | 2 | 2 |
+| `forever/collectibles/pets/excitable-slime` | 3 | 1 |
+| `forever/horde/02-the-barrens` | 5 | 5 |
+| `forever/horde/04-the-barrens` | 4 | 4 |
+| `forever/horde/05-stonetalon-mountains` | 2 | 1 |
+| `forever/horde/06-hillsbrad-foothills` | 2 | 2 |
+| `forever/horde/07-ashenvale` | 4 | 4 |
+| `forever/horde/30-40/02-thousand-needles` | 2 | 2 |
+| `forever/horde/30-40/04-dustwallow-marsh` | 1 | 1 |
+| `forever/horde/40-50/01-stranglethorn-vale` | 6 | 5 |
+| `forever/horde/40-50/01b-riverglades` | 2 | 2 |
+| `forever/horde/40-50/02-feralas` | 2 | 1 |
+| `forever/horde/40-50/04-tanaris` | 6 | 3 |
+| `forever/horde/40-50/05-the-hinterlands` | 2 | 2 |
+| `forever/horde/40-50/06-azshara` | 3 | 3 |
+| `forever/horde/50-60/01-un-goro-crater` | 3 | 4 |
+| `forever/horde/50-60/02-felwood` | 10 | 9 |
+| `forever/horde/50-60/03-winterspring` | 3 | 3 |
+| `forever/horde/50-60/04-azshara` | 7 | 5 |
+| `forever/horde/50-60/05-eastern-plaguelands` | 12 | 11 |
+| `forever/horde/50-60/06-silithus` | 9 | 8 |
+| `forever/horde/50-60/07-felwood` | 3 | 4 |
+| `forever/horde/orc/01-durotar` | 1 | 1 |
+| `forever/horde/skyborne/01-zephras-isle` | 10 | 13 |
+| `forever/horde/tauren/01-mulgore` | 4 | 4 |
+| `forever/horde/troll/01-durotar` | 1 | 1 |
+| `forever/horde/undead/01-tirisfal-glades` | 1 | 1 |
+| `forever/reputation/darkspear-trolls` | 1 | 1 |
+| `forever/reputation/orgrimmar` | 5 | 5 |
+| `forever/reputation/thunder-bluff` | 2 | 2 |
+| `forever/reputation/undercity` | 7 | 7 |
+
+**Lost guide translations** (kept at the end of each file):
+
+- `forever/40-50/shendralas`: `Use the {item:255662} on the Unstable Mana Rifts, the floating sparks along the road north: each pylon takes four Coalesced Mana Crystals, and the repair uses them up.` → maybe `The Unstable Mana Rifts are the floating sparks along the road north, and with the {item:255662} in the bags they give Coalesced Mana Crystals. Each pylon takes four, and the repair uses them up.`
+- `forever/40-50/shendralas`: `North up the road to the first pylon, gathering mana from the Unstable Mana Rifts on the way. Stop where the arrow points, on the road just south of the pylon, keeping to its west edge: the quiet side, with no Protectors behind you. Pull one {npc:252711} at a time down to that spot, the one nearest the pylon's south side first, and kill it there; then step up to the pylon's west side and use the Pile of Pylon Parts Mordent gave you: its {spell:1289727} takes your four Coalesced Mana Crystals.\nCareful: stay off the pylon's east and north-east side. The Protectors stand there two and three together, a Corpsefeeder (level 45, elite) walks among them and the Magram Necrokhans (elites, 45) stand just beyond: nearly every recorded death at this pylon happened east of it. If the Magram attack you (they do once you have killed Magram), wait at the arrow until any Necrokhan by the pylon walks off before you pull. Nascent Pylon Protectors (elites, 43) wander the road south of it: let them pass.\nIf you die here, walk your ghost back to the arrow before you come back to life: players who rose beside the pylon died again within seconds.` → maybe `The road just south of the pylon, on its west edge, is the quiet side, with no Protectors behind, and from there one {npc:252711} at a time comes away, the one nearest the pylon's south side first. The {item:271882}' Repair and Recharge Pylon takes the four Coalesced Mana Crystals.\nCareful: stay off the pylon's east and north-east side. The Protectors stand there two and three together, a Corpsefeeder (level 45, elite) walks among them and the Magram Necrokhans (elites, 45) stand just beyond: nearly every recorded death at this pylon happened east of it. If the Magram attack you (they do once you have killed Magram), wait at the arrow until any Necrokhan by the pylon walks off before you pull. Nascent Pylon Protectors (elites, 43) wander the road south of it: let them pass.\nIf you die here, walk your ghost back to the arrow before you come back to life: players who rose beside the pylon died again within seconds.`
+- `forever/40-50/shendralas`: `The western repair used up your crystals: on the way east, use the {item:255662} on the Unstable Mana Rifts again for four more Coalesced Mana Crystals. The {item:271882} needs all four for the next repair.` → maybe `The western repair used up the crystals, and the {item:271882} needs four more Coalesced Mana Crystals for the next repair.`
+- `forever/40-50/shendralas`: `Use the west face of the western pylon, where you repaired it. Approach on the road from the south and pull one {npc:252711} back to you. Wait for the elite patrols to pass; do not follow a Protector around the east side.`
+- `forever/40-50/shendralas`: `Take the {item:286647} to an {npc:264149} on the road north of the temple and throw it into the rift. The {npc:276401} that comes out is an elite (level 43) but it comes alone: most players in our recordings killed it without a group, from level 41 up.` → maybe `The {item:286648} goes into an {npc:264149} on the road north of the temple. The {npc:276401} that comes out is an elite (level 43) but comes alone: most players in our recordings killed it without a group, from level 41 up.`
+- `forever/50-60/mount-hyjal`: `The shrine is a pair of standing stones west of the Hermit's Abode, on the way back to the outpost: bury the remains there.` → maybe `The shrine is a pair of standing stones west of the Hermit's Abode.`
+- `forever/50-60/mount-hyjal`: `West to the outpost.`
+- `forever/50-60/mount-hyjal`: `West to the bone pile by the slime pools: throw the warlocks' bones on it, then hand the quest in at the pile itself. Handing it in wakes the {npc:264306}, an elite (level 58) that hits hard: unless you are grouped for it, hand in and ride clear at once.`
+- `forever/50-60/mount-hyjal`: `Four workstations stand in the Ashen camp: throw a pinecone at each, from the south up.`
+- `forever/50-60/mount-hyjal`: `His pack fell just north of the tree. Open it, then wait half a minute while its safety lock discharges before you open it again.`
+- `forever/50-60/mount-hyjal`: `Back to {npc:264089}, then the ghostly {npc:255009} at {area:16868}'s western edge, where the recording met him, on your way west.`
+- `forever/50-60/mount-hyjal`: `West to the overlook above the valley: the veteran's old scabbard lies there. Hand his quest in at the scabbard and take the next from it, then use the scabbard in your bags to call his spirit and listen to his story.`
+- `forever/50-60/mount-hyjal`: `Fill {npc:267109}'s gourd at the falls beside the bridge. {npc:255685}, one of {npc:255683}'s kittens, plays just west of the falls: walk up to her.`
+- `forever/50-60/mount-hyjal`: `North-east to {npc:263394}. Drain him first: use {npc:263406}'s eye on him, and only then fight him. Undrained, he and {npc:252457} are level 60 elites. {npc:267439}, an elite (level 61), walks this corner of {area:16866}: keep out of his way.\nCareful: Legion Hulks (60, rare elites) stomp through {area:16866}'s camps: give them room.`
+- `forever/50-60/mount-hyjal`: `The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\nUse {npc:40833}'s staff on a Pact member to strip its ward, then kill it, ten times: pick Cultists and Adepts, whom Thisalee wants dead too. The Cultists carry the kris and the Adepts the staff; the thorn seeds lie in the woods there, and the hippogryphs and chimaeras roam the slopes all around. Not finished in our recordings yet: if something here is off, tell us.` → maybe `The Blackthorne cultists camp on the slopes north-east of the Summit (level 60, with elite Outrunners, Priests and a Courier among them: pull carefully). {npc:260674}, an elite (level 60) who leads them, stands among them: leave him be. Ghansurok, an elite chimaera (level 61), also roams the ridge north of the camps.\n{npc:40833}'s staff strips a Pact member's ward, and Cultists and Adepts count for Thisalee too. The Cultists carry the kris and the Adepts the staff; the thorn seeds lie in the woods there, and the hippogryphs and chimaeras roam the slopes all around. Not finished in our recordings yet: if something here is off, tell us.`
+- `forever/class/druid/aquatic-form`: `Cast {spell:18960}. With both halves in your bags, stand by the {area:2362} on the north-west shore and use the {item:15883} to join them, then cast {spell:18960} again (it works inside {zone:1450}) to land by {npc:11802}. He stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. Afterwards {npc:11800}, in the middle of {area:2361}, flies druids straight to {area:702}.`
+- `forever/class/druid/aquatic-form`: `Cast {spell:18960}. With both halves in your bags, stand by the {area:2362} on the north-west shore and use the {item:15883} to join them, then cast {spell:18960} again (it works inside {zone:1450}) to land by {npc:11802}. He stands upstairs in his building: go up inside, the arrow cannot tell the floors apart. {npc:11798} flies druids to {area:1638}.`
+- `forever/class/druid/bear-form`: `Fly from {area:702} to {area:442}. The {object:177525} stands inside the nearest moonkin cave east of the village: the northern of two small rock-pile caves where the {area:442} road meets the main north-south road. Moonkin (level 11-13) stand outside, the cave is empty: slip past them. Use the {item:15208} by the stone: Lunaclaw (level 12-13) walks in towards you and stays three minutes. Kill her, then speak to the {npc:12144} that appears and ask for the strength of her body and heart: the talk is the credit. Another druid's Lunaclaw gives you the spirit too.` → maybe `The {object:177525} stands inside the nearest moonkin cave east of {area:442}: the northern of two small rock-pile caves where the {area:442} road meets the main north-south road. Moonkin (level 11-13) stand outside, and the cave is empty. The {item:15208} calls Lunaclaw (level 12-13), who stays three minutes, and the talk with her spirit afterwards, asking for the strength of her body and heart, is the credit. Another druid's Lunaclaw gives you the spirit too.`
+- `forever/class/druid/bear-form`: `The {object:177525} stands in the {zone:1413} just south-west of {area:378}, by the road out of {zone:1412}. Level 20 Thunderheads roam close by: clear the way first. Use the {item:15710} by the stone: Lunaclaw (level 12-13) appears for three minutes. Kill her, then speak to the {npc:12144} that appears and ask for the strength of her body and heart: the talk is the credit. Die in the fight? Lunaclaw stays by the stone: run back and finish her.` → maybe `The {object:177525} stands in the {zone:1413} just south-west of {area:378}, by the road out of {zone:1412}. Level 20 Thunderheads roam close by. The {item:15710} calls Lunaclaw (level 12-13) for three minutes, and the talk with her spirit afterwards, asking for the strength of her body and heart, is the credit. After a death in the fight, Lunaclaw stays by the stone.`
+- `forever/class/druid/cure-poison`: `Use the {item:15826} on living {npc:12298} (level 5, a green cloud over them): they roam {zone:1439} from the {area:456} to the {zone:1440} border, many around the Blackwood furbolg camp north-east of {area:442}. Druid trick: root a deer with {spell:339}, apply the salve before the roots tick, and the root kill counts a second time. Lost a dose on a deer that did not count? Abandon the quest and take it again from {npc:3702} for a fresh salve.`
+- `forever/class/druid/cure-poison`: `Use the {item:15826} on living Sickly Gazelles (level 3): they graze on both sides of the road north of the Crossroads up to the {zone:1440} border, north-west of the Crossroads and west of {area:392}. Druid trick: root a gazelle with {spell:339}, apply the salve before the roots tick, and the root kill counts a second time, so five gazelles can do. Lost a dose? Abandon and retake the quest from {npc:3448} for a fresh salve.`
+- `forever/class/hunter/rhokdelar`: `{npc:14527}, a troll with a wolf, walks a long path that starts at the lake in western Un'Goro and can reach the south of the crater; use {spell:19878}. Talk to her and she becomes {npc:14533}, and her wolf Precious a Felstalker. The hardest of the four: Freezing Trap Precious and pull Simone well away from it, or kite Precious away and kill it first, let Simone reset and come back for her alone. Her {spell:421} hits hard, so drain her mana with {spell:3034} (a 15-second cooldown on Forever) and keep her busy; her {spell:23205} cuts your ranged attack power, so finish her in melee. Loot her head before Precious breaks free.` → maybe `{npc:14527}, a troll with a wolf, walks a long path that starts at the lake in western Un'Goro and can reach the south of the crater, and {spell:19878} shows her. Talk to her and she becomes {npc:14533}, and her wolf Precious a Felstalker. The hardest of the four: Freezing Trap Precious and pull Simone well away from it, or kite Precious away and kill it first, let Simone reset and come back for her alone. Her {spell:421} hits hard, so drain her mana with {spell:3034} (a 15-second cooldown on Forever) and keep her busy; her {spell:23205} cuts your ranged attack power, so finish her in melee. Loot her head before Precious breaks free.`
+- `forever/class/priest/benediction`: `Equip {item:18646}, then find {npc:14494}, a ghost on the hillside in the north-west of the {zone:1423}, west of {area:2279}'s gate (if she does not show, take the Eye off and put it back on). {quest:7621} is only talk; {quest:7622} starts the moment you accept it, so prepare first: full mana, Major Mana Potions, Demonic or Dark Runes, mana food or {item:13931}, and a stack of {item:8956} or {item:13180} for the skeletons.` → maybe `{npc:14494} is a ghost on the hillside in the north-west of the {zone:1423}, west of {area:2279}'s gate, seen only with {item:18646} worn; if she does not show, wearing it again helps. {quest:7621} is only talk; {quest:7622} starts the moment it is accepted, so the preparation comes first: full mana, Major Mana Potions, Demonic or Dark Runes, mana food or {item:13931}, and a stack of {item:8956} or {item:13180} for the skeletons.`
+- `forever/class/priest/benediction`: `Save 50 peasants before 15 die (the {object:179694} by the path counts the dead). They walk from the cave towards {npc:14494} in waves, catch diseases and draw skeletons and skeleton archers. Cure the purple-glowing diseases first ({spell:552}), keep {spell:139} on the hurt ones, {spell:2061} the nearly dead, and kill skeletons as they spawn: one {spell:15237} of rank 3 or more kills them, oil takes two ticks while they hit you. Shield yourself at the start of each wave; friendly nameplates make the hurt peasants easy to pick out. Friends may buff you before you accept and may heal or cure peasants, but they must not heal or buff you, attack a skeleton or bring a pet once it starts, or a demon appears and kills everyone. Fail, and {npc:14494} is gone for a while (players report anything from 15 minutes to two hours); talk to her again when she is back.` → maybe `Save 50 peasants before 15 die (the {object:179694} by the path counts the dead). They walk from the cave towards {npc:14494} in waves, catch diseases and draw skeletons and skeleton archers. Cure the purple-glowing diseases first ({spell:552}), keep {spell:139} on the hurt ones, {spell:2061} the nearly dead, and kill skeletons as they spawn: one {spell:15237} of rank 3 or more kills them, oil takes two ticks while they hit you. Shield yourself at the start of each wave; friendly nameplates make the hurt peasants easy to pick out. Friends may buff you before you accept and may heal or cure peasants, but they must not heal or buff you, attack a skeleton or bring a pet once it starts, or a demon appears and kills everyone. After a failure {npc:14494} is gone for a while (players report anything from 15 minutes to two hours), and the quest is hers again when she is back.`
+- `forever/class/rogue/the-eye-of-bhossca`: `The monastery stands in the far north-east of {zone:1420}. Go in alone, out of any group. Before entering, take the {item:210955} from the {object:412147} in the stables behind the monastery and wear it; stealth and suspicious actions remove it, so put it back on after each wing change. In the Graveyard, in the Chamber of Atonement (the first big room), {spell:921} a {npc:4293} or Scarlet Crier for the {item:210963}. In the Library, open the {object:412759} in the Athenaeum with it and read the {item:210967}. It sends you back to sit on both benches between the two statues in the Graveyard. Watch for the mechanism's messages, then take the {item:210968} from the stone coffer: an elite stands by the coffer with a patrol behind it, but from beside the northern mausoleum you can turn the camera until the box shows and click it through the wall (an interact key works too). An elite ghost walks near the mausoleum; the broken piece at its edge keeps you out of its path. Then return to the Library for the locked reliquary and the eye. Avoid fighting through the instance.` → maybe `The monastery stands in the far north-east of {zone:1420}. It is done alone, out of any group. The {item:210955} comes from the {object:412147} in the stables behind the monastery; stealth and suspicious actions remove it, so each wing change needs it again. In the Graveyard, in the Chamber of Atonement (the first big room), {spell:921} a {npc:4293} or Scarlet Crier for the {item:210963}. In the Library, the key opens the {object:412759} in the Athenaeum, which holds the {item:210967}. It sends you back to sit on both benches between the two statues in the Graveyard. Watch for the mechanism's messages, then take the {item:210968} from the stone coffer: an elite stands by the coffer with a patrol behind it, but from beside the northern mausoleum you can turn the camera until the box shows and click it through the wall (an interact key works too). An elite ghost walks near the mausoleum; the broken piece at its edge keeps you out of its path. Then return to the Library for the locked reliquary and the eye. Avoid fighting through the instance.`
+- `forever/class/rogue/the-eye-of-bhossca`: `Place the eye in the {object:410369} near Pyrewood. Check a capital mailbox for C's payment letter on your next planned city visit, then return here for the reward quest. The payment may not be available immediately; do not repeat the infiltration just because the reward has not appeared.` → maybe `The {object:410369} near Pyrewood takes the eye. C's payment letter comes by mail, to a capital mailbox on the next planned city visit, before the reward quest here. The payment may not be available immediately; do not repeat the infiltration just because the reward has not appeared.`
+- `forever/class/rogue/the-horn-of-xelthos`: `The {object:410369} is a chest in a house just outside {area:204} in southern Silverpine, south of {area:236}. Open it and read C's note: the job has to be done alone, out of any group.` → maybe `The {object:410369} is a chest in a house just outside {area:204} in southern Silverpine, south of {area:236}. C's note in it says the job has to be done alone, out of any group.`
+- `forever/class/rogue/the-horn-of-xelthos`: `Go in alone and use the {item:210186} at the courtyard gate. Players also report a freed prisoner opening the courtyard door for you: if you die while he is opening it, stay dead until it is open; it stays open once you release. If you know Vanish, bring {item:5140} and check its cooldown before entering; keep it ready for a failed approach. Pickpocket the sister in the dining hall for the {item:210213}, then the brother in the room reached by turning right at the top of the stairs for the {item:210212} (a level 20 rogue without Vanish may need ranks in Master of Deception to reach the second one unseen). Combine them somewhere safe: this breaks stealth. Free a bag slot first: opening the chest with full bags can use up the key without giving the horn. Return to the courtyard stables and use the combined key on the chest for the horn. Stay clear of the nearby elites; the minimum quest level does not guarantee a safe approach.` → maybe `It is done alone, and the {item:210186} opens the courtyard gate. Players also report a freed prisoner opening the courtyard door for you: if you die while he is opening it, stay dead until it is open; it stays open once you release. If you know Vanish, bring {item:5140} and check its cooldown before entering; keep it ready for a failed approach. Pickpocket the sister in the dining hall for the {item:210213}, then the brother in the room reached by turning right at the top of the stairs for the {item:210212} (a level 20 rogue without Vanish may need ranks in Master of Deception to reach the second one unseen). Combining them breaks stealth, so a safe spot matters. Free a bag slot first: opening the chest with full bags can use up the key without giving the horn. The combined key opens the chest in the courtyard stables, which holds the horn. Stay clear of the nearby elites; the minimum quest level does not guarantee a safe approach.`
+- `forever/class/warlock/orb-of-orahil`: `{area:602} fills south-central {zone:1443}, east of {area:2408}. The Burning Blade Summoners (level 38-39, warlocks with imps) carry the {item:7291} every time. For the spirit, bring your demon to low health with your damage over time, then channel the ruby or the emerald on it and keep channelling while it dies, as with {spell:1120}: the gem does no damage of its own. The ruby works on the coven's felhounds: the two Mana Eaters (37-38) in the north, and the Mage Hunters (38) and Ley Hunters (39) further south. The emerald works on the Lesser Infernals (36-37, sixteen of them, fire-resistant).`
+- `forever/class/warrior/whirlwind-weapon`: `You have 10 minutes. Eat and drink to full, then step onto the grate in the middle of the crowd: {npc:6248} announces the challengers (level 26-27), who come one at a time, 15-20 seconds apart, and only while you stand near the grate. After each kill, step off the grate to eat or bandage; step back on when ready for the next. Six of them, then {npc:6238} (level 33, not elite) walks out; he stays neutral until you attack him, so bandage or eat first. Do not use {spell:1160}: it sends the challengers running and more of them pile in at once. If nothing starts, step off and on the grate again, or abandon the quest and take it again.` → maybe `There are 10 minutes, and the grate in the middle of the crowd starts it: {npc:6248} announces the challengers (level 26-27), who come one at a time, 15-20 seconds apart, and only while you stand near the grate. Off the grate between kills there is time to eat or bandage. Six of them, then {npc:6238} (level 33, not elite) walks out; he stays neutral until attacked. {spell:1160} sends the challengers running and more of them pile in at once. If nothing starts, stepping off and on the grate again, or taking the quest again, restarts it.`
+- `forever/collectibles/mounts/neutral/deathcharger`: `{area:2279} is a group of five, level 58-60. The {object:175461} at {object:175440}, in north-western {zone:1423}, leads to the undead side; {npc:10440} waits in the Slaughter House at its end. Our data gives the reins a 0.02% drop chance (pfQuest, Era): one in about five thousand kills. Nothing shows Forever changing it.` → maybe `{area:2279} is a group of five, level 58-60. The {object:175461} at {object:175440}, in north-western {zone:1423}, leads to the undead side; {npc:10440} waits in the Slaughter House at its end. Our data gives the reins a 0.02% drop chance (Era): one in about five thousand kills. Nothing shows Forever changing it.`
+- `forever/collectibles/mounts/neutral/warlock-dreadsteed`: `{area:1763} lies just south of {area:1997} in western {zone:1448}, west of the road; of its two caves, {area:1770} is the northern one, further up the hill. Drink a {item:18802} at its mouth: for 20 minutes the Shadow Council there treat you as one of their own ({spell:23179}). The oozes in the red pool and the succubus Rakaiah beyond them still attack: hug the wall past them. Go down past the second, red pool, up the ramp and across two bridges to {quest:7623}, a great winged dreadlord at the back. He talks to you only while the potion lasts.` → maybe `{area:1763} lies just south of {area:1997} in western {zone:1448}, west of the road; of its two caves, {area:1770} is the northern one, further up the hill. A {item:18802} makes the Shadow Council there treat you as one of their own for 20 minutes ({spell:23179}), and {quest:7623} talks only while it lasts. The oozes in the red pool and the succubus Rakaiah beyond them still attack. Banehollow, a great winged dreadlord, is at the back: past the second, red pool, up the ramp and across two bridges.`
+- `forever/collectibles/mounts/neutral/warlock-dreadsteed`: `The {area:2057} (level 58-60, a group of five) lies under {area:2298}, the island town in the south-east of the {zone:1422}: someone needs the {item:13704} or a rogue to open the door. Fight down to {npc:10508}'s room and use the {item:18688} at the alchemy lab tables to the right: {npc:14500} makes the parchment. You need not kill Ras, but it only counts at this lab and only in a party.` → maybe `The {area:2057} (level 58-60, a group of five) lies under {area:2298}, the island town in the south-east of the {zone:1422}, and its door needs the {item:13704} or a rogue. The alchemy lab tables are to the right in {npc:10508}'s room, where the {item:18688} lets {npc:14500} make the parchment; Ras need not die, but it only counts at this lab and only in a party.`
+- `forever/collectibles/pets/musical-gustjumper`: `From {area:16635} follow the road south, then cut across the field to the top of the waterfall: five frogs sit together on a rock there, by a log. Mobs patrol nearby, so a level 1 character should watch its back. Stand by the rock, target a frog and type /sing. The frogs sing back, the group disappears and one frog hops onto the log beside you: click it to take the {item:268109}, then use it to learn the pet. The item is not bound until you use it, so a friend on the island can sing again and trade you one.` → maybe `From {area:16635} follow the road south, then cut across the field to the top of the waterfall: five frogs sit together on a rock there, by a log. Mobs patrol nearby, so a level 1 character should watch its back. A /sing at a frog by the rock makes them sing back, then the group disappears and one frog hops onto the log beside you: the {item:268109}, which teaches the pet. The item is not bound until used, so a friend on the island can sing again and trade you one.`
+- `forever/collectibles/pets/weevil-k-neevil`: `{npc:217412}, a Forsaken bug collector, keeps her menagerie in western {zone:1435}. She hands you an {item:213565}: open it for the tools that catch the three bugs. The bugs are far apart (northern Stranglethorn, {zone:1417} and {zone:1443}), so do them while you pass. If you lose the kit, she sells another for 50s.` → maybe `{npc:217412}, a Forsaken bug collector, keeps her menagerie in western {zone:1435}. Her {item:213565} holds the tools that catch the three bugs, which are far apart (northern Stranglethorn, {zone:1417} and {zone:1443}), so they fit best on the way. She sells another kit for 50s.`
+- `forever/collectibles/pets/worg-carrier`: `The pups are in Lower Blackrock Spire (a group of five, level 55-60), not Upper: they run with Halycon, the great worg, deep in the dungeon beyond {npc:10584}'s ogres. Use the cage on a living {npc:10221} before the pack is dead. Taking damage interrupts the cast, so let the tank hold the pups and cage one from the side. A rogue or druid can sneak in, cage a pup from a corner, then vanish.`
+- `forever/legacy/legacy-challenges`: `Exalted with each of the four battleground factions is worth a point. Follow the Polestar Reputation guides Warsong Gulch Reputation, Arathi Basin Reputation, Alterac Valley Reputation and Darkspear Islands Reputation (Forever's new battleground, open from level 30). The Diplomat Legacy perk increases reputation gains.` → maybe `Exalted with each of the four battleground factions is worth a point. Polestar's Reputation guides Warsong Gulch Reputation, Arathi Basin Reputation, Alterac Valley Reputation and Darkspear Islands Reputation (Forever's new battleground, from level 30) cover them, and the Diplomat Legacy perk increases reputation gains.`
+- `forever/legacy/legacy-challenges`: `The {npc:16042} questline is a point. It is the level 60 dungeon-set chain, from An Earnest Proposition to your class's {quest:9001}: {npc:16013} ({zone:1455}) or {npc:16012} ({zone:1454}) send you through In Search of Anthion and Anthion's Parting Words to {npc:16033} at {area:254}, whose Three Kings of Flame, the Left and Right Pieces of Lord Valthalak's Amulet, Final Preparations and {quest:8995} end with {quest:8996}. {quest:8997} then leads to {quest:9001}.` → maybe `The {npc:16042} questline is a point. It is the level 60 dungeon-set chain, from An Earnest Proposition to your class's {quest:84195}: {npc:16013} ({zone:1455}) or {npc:16012} ({zone:1454}) send you through In Search of Anthion and Anthion's Parting Words to {npc:16033} at {area:254}, whose Three Kings of Flame, the Left and Right Pieces of Lord Valthalak's Amulet, Final Preparations and {quest:8995} end with {quest:8996}. {quest:8997} then leads to {quest:84195}.`
+- `forever/legacy/legacy-challenges`: `Adventure: {quest:9001} (Alliance)`
+- `forever/legacy/legacy-challenges`: `{npc:16013} then offers your class's {quest:9001}, the last quest of the challenge: it takes your class's dungeon-set helm and chest and upgrades them.` → maybe `{npc:16013} then offers your class's {quest:84195}, the last quest of the challenge: it takes your class's dungeon-set helm and chest and upgrades them.`
+- `forever/legacy/legacy-challenges`: `Adventure: {quest:9008} (Horde)`
+- `forever/legacy/legacy-challenges`: `{npc:16012} then offers your class's {quest:9008}, the last quest of the challenge: it takes your class's dungeon-set helm and chest and upgrades them.` → maybe `{npc:16012} then offers your class's {quest:84203}, the last quest of the challenge: it takes your class's dungeon-set helm and chest and upgrades them.`
+- `forever/miscellaneous/cozy-sleeping-bag`: `Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Then head north-west to the road and follow it north over {area:880} into Arathi, or hearth if your Hearthstone is set at {area:272}.` → maybe `Careful: off the dam's ledge you land in the river below it, in the {zone:1437}. Climb out on its west bank well before the waterfall at about 65,77: the fall kills. Your Hearthstone isn't ready yet: head north-west to the road and follow it north over {area:880} into Arathi, or hearth to {area:272} once it is.`
+- `forever/miscellaneous/library-books`: `The {object:405149} is the stone tablet leaning against the wall in the {object:172961}, on the way to the mage trainers. Use it to take the book.` → maybe `The {object:405149}, the stone tablet leaning against the wall in the {object:172961} on the way to the mage trainers, holds the book.`
+- `forever/professions/alchemy`: `Apprentice {skill:171} lets you craft up to 75 for 10c, at any character level. Any {skill:171} trainer of your faction teaches it; the arrow picks the nearest. Pair it with {skill:182}: {item:2447} and {item:765} grow in every starting zone, and Empty Vials cost 4c at any alchemy or trade supplies vendor. 1-75 takes about 3s 28c of vendor goods, plus 82 {item:765} and 110 {item:2447} to gather or buy.`
+- `forever/professions/alchemy`: `{skill:171} 1-75: vendor goods`
+- `forever/professions/alchemy`: `Buy the whole bracket's share in one go: 82 {item:3371} (3s 28c); about 3s 28c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, {npc:5503} and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334}).`
+- `forever/professions/alchemy`: `{skill:171} 1-75: Auction House`
+- `forever/professions/alchemy`: `What 1-75 takes that the Auction House sells: 82 {item:765} and 110 {item:2447}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1429} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1426} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1438} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:2521} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1411} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1412} is marked.`
+- `forever/professions/alchemy`: `82 {item:765} for {item:5997}: {skill:182}: {item:765} (skill 1). The densest patch of {item:765} in {zone:1420} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1429} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1426} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1438} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:2521} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1411} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1412} is marked.`
+- `forever/professions/alchemy`: `110 {item:2447} for {item:5997} and {spell:2331} (28 of them for 75-150: pick them all now): {skill:182}: {item:2447} (skill 1). The densest patch of {item:2447} in {zone:1420} is marked.`
+- `forever/professions/alchemy`: `{item:5997} to 75`
+- `forever/professions/alchemy`: `{item:5997} is orange at 1 (yellow 55, green 75, grey 95): about 82 crafts to 75. Each takes 1 {item:765}, 1 {item:2447} and 1 {item:3371}. Known from the start and the cheapest way through the Apprentice range. Keep the elixirs (armour while you level) or sell them.`
+- `forever/professions/alchemy`: `Journeyman {skill:171}` → maybe `Train Journeyman {skill:171}`
+- `forever/professions/alchemy`: `Journeyman raises the cap from 75 to 150 for 4s 50c (Classic's price; Forever's is not in the data); it needs {skill:171} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:171} trainer teaches it: Alliance {npc:4900} ({zone:1445}), {npc:2837} ({zone:1434}), {npc:3964} ({zone:1440}), {npc:5499} ({zone:1453}), {npc:11042} ({zone:1457}) and {npc:5177} ({zone:1455}); Horde {npc:3009} ({zone:1456}), {npc:4609} ({zone:1458}), {npc:2837} ({zone:1434}), {npc:2391} ({zone:1424}) and {npc:3347} ({zone:1454}). The arrow picks the nearest of your faction. Learn now: {spell:2331} (from 25, 1s). Also learn {spell:1230564} (1s): Forever's {skill:171} camp item, 1 {item:2447} and 1 {item:3371}, placed at a campsite beside a campfire for its buff. The Camping 101: {skill:171} quest from your starting area's camping guide (after The Great Outdoors) sends you to an alchemy trainer who teaches it free. 75-150 takes about 1s of recipes and 9s 8c of vendor goods, plus 77 {item:785}, 152 {item:2450} and 54 {item:2453} to gather or buy.`
+- `forever/professions/alchemy`: `{skill:171} 75-150: vendor goods`
+- `forever/professions/alchemy`: `Buy the whole bracket's share in one go: 77 {item:3371} (3s 8c) and 15 {item:3372} (6s); about 9s 8c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, {npc:5503} and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334}).`
+- `forever/professions/alchemy`: `{skill:171} 75-150: Auction House`
+- `forever/professions/alchemy`: `What 75-150 takes that the Auction House sells: 77 {item:785}, 152 {item:2450} and 54 {item:2453}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:1436} is marked.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:1432} is marked.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:1438} is marked.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:2521} is marked.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:1413} is marked.`
+- `forever/professions/alchemy`: `77 {item:785} for {spell:2331} and {spell:3171}: {skill:182}: {item:785} (skill 50). The densest patch of {item:785} in {zone:1421} is marked.`
+- `forever/professions/alchemy`: `152 {item:2450} for {spell:3171} and {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2450} (skill 70). The densest patch of {item:2450} in {zone:1436} is marked.`
+- `forever/professions/alchemy`: `152 {item:2450} for {spell:3171} and {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2450} (skill 70). The densest patch of {item:2450} in {zone:1432} is marked.`
+- `forever/professions/alchemy`: `152 {item:2450} for {spell:3171} and {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2450} (skill 70). The densest patch of {item:2450} in {zone:1439} is marked.`
+- `forever/professions/alchemy`: `152 {item:2450} for {spell:3171} and {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2450} (skill 70). The densest patch of {item:2450} in {zone:1413} is marked.`
+- `forever/professions/alchemy`: `152 {item:2450} for {spell:3171} and {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2450} (skill 70). The densest patch of {item:2450} in {zone:1421} is marked.`
+- `forever/professions/alchemy`: `54 {item:2453} for {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2453} (skill 100). The densest patch of {item:2453} in {zone:1436} is marked.`
+- `forever/professions/alchemy`: `54 {item:2453} for {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2453} (skill 100). The densest patch of {item:2453} in {zone:1432} is marked.`
+- `forever/professions/alchemy`: `54 {item:2453} for {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2453} (skill 100). The densest patch of {item:2453} in {zone:1439} is marked.`
+- `forever/professions/alchemy`: `54 {item:2453} for {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2453} (skill 100). The densest patch of {item:2453} in {zone:1413} is marked.`
+- `forever/professions/alchemy`: `54 {item:2453} for {spell:3176} (24 of them for 150-225: pick them all now): {skill:182}: {item:2453} (skill 100). The densest patch of {item:2453} in {zone:1421} is marked.`
+- `forever/professions/alchemy`: `{spell:2331} to 90`
+- `forever/professions/alchemy`: `{spell:2331} is yellow at 75 (yellow 65, green 85, grey 105): about 28 crafts to 90. Each takes 1 {item:785}, 1 {item:2447} and 1 {item:3371}. The trainer teaches it from 25. It is yellow already, so count on about two crafts a point until {spell:3171} takes over at 90. {item:785} grows in the 10-25 zones.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 90`
+- `forever/professions/alchemy`: `Back to an {skill:171} trainer: {spell:3171} (from 90).`
+- `forever/professions/alchemy`: `{spell:3171} to 135`
+- `forever/professions/alchemy`: `{spell:3171} is orange at 90 (yellow 120, green 140, grey 160): about 49 crafts to 135. Each takes 1 {item:785}, 2 {item:2450} and 1 {item:3371}. Two {item:2450} and a {item:785} a craft, both from the 10-25 zones; orange to 120.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 135`
+- `forever/professions/alchemy`: `Back to an {skill:171} trainer: {spell:3176} (from 125).`
+- `forever/professions/alchemy`: `{spell:3176} to 150`
+- `forever/professions/alchemy`: `{spell:3176} is orange at 135 (yellow 150, green 170, grey 190): about 15 crafts to 150, a point every craft. Each takes 2 {item:2453}, 2 {item:2450} and 1 {item:3372}. Two {item:2453} and two {item:2450} a craft; {item:2453} grows in the 15-30 zones. {skill:171} 150 is a Legacy System milestone.`
+- `forever/professions/alchemy`: `{skill:171} 150-225: vendor goods`
+- `forever/professions/alchemy`: `Buy the whole bracket's share in one go: 83 {item:3372} (33s 20c); about 33s 20c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, {npc:5503} and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334}).`
+- `forever/professions/alchemy`: `{skill:171} 150-225: Auction House`
+- `forever/professions/alchemy`: `What 150-225 takes that the Auction House sells: 40 {item:3355}, 39 {item:3356}, 39 {item:3820} and 40 {item:3821}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/alchemy`: `{object:1623} (Alliance)`
+- `forever/professions/alchemy`: `40 {object:1623} for {item:8951} (8 of them for 225-300: pick them all now): {skill:182}: {object:1623} (skill 115) in {zone:1442} (15-27), {zone:1417} (30-40) and {zone:1434} (30-45). The densest patch of {object:1623} in {zone:1434} is marked.`
+- `forever/professions/alchemy`: `{object:1623} (Horde)`
+- `forever/professions/alchemy`: `40 {object:1623} for {item:8951} (8 of them for 225-300: pick them all now): {skill:182}: {object:1623} (skill 115) in {zone:1442} (15-27), {zone:1417} (30-40) and {zone:1434} (30-45). The densest patch of {object:1623} in {zone:1442} is marked.`
+- `forever/professions/alchemy`: `{item:3356} (Alliance)`
+- `forever/professions/alchemy`: `39 {item:3356} for {spell:3452}: {skill:182}: {item:3356} (skill 125) in {zone:1440} (18-30), {zone:1437} (20-30) and {zone:1434} (30-45). The densest patch of {item:3356} in {zone:1434} is marked.`
+- `forever/professions/alchemy`: `{item:3356} (Horde)`
+- `forever/professions/alchemy`: `39 {item:3356} for {spell:3452}: {skill:182}: {item:3356} (skill 125) in {zone:1413} (10-25), {zone:1440} (18-30) and {zone:1434} (30-45). The densest patch of {item:3356} in {zone:1413} is marked.`
+- `forever/professions/alchemy`: `{object:2045} (Alliance)`
+- `forever/professions/alchemy`: `39 {object:2045} for {spell:3452}: {skill:182}: {object:2045} (skill 85) in {zone:1437} (20-30), {zone:1434} (30-45) and {zone:1425} (40-50). The densest patch of {object:2045} in {zone:1434} is marked.`
+- `forever/professions/alchemy`: `{object:2045} (Horde)`
+- `forever/professions/alchemy`: `39 {object:2045} for {spell:3452}: {skill:182}: {object:2045} (skill 85) in {zone:1413} (10-25), {zone:1434} (30-45) and {zone:1425} (40-50). The densest patch of {object:2045} in {zone:1413} is marked.`
+- `forever/professions/alchemy`: `{object:2046} (Alliance)`
+- `forever/professions/alchemy`: `40 {object:2046} for {item:8951} (8 of them for 225-300: pick them all now): {skill:182}: {object:2046} (skill 170) in {zone:1417} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest patch of {object:2046} in {zone:1417} is marked.`
+- `forever/professions/alchemy`: `{object:2046} (Horde)`
+- `forever/professions/alchemy`: `40 {object:2046} for {item:8951} (8 of them for 225-300: pick them all now): {skill:182}: {object:2046} (skill 170) in {zone:1417} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest patch of {object:2046} in {zone:1444} is marked.`
+- `forever/professions/alchemy`: `Expert {skill:171}` → maybe `Train Expert {skill:171}`
+- `forever/professions/alchemy`: `Expert raises the cap from 150 to 225 for 50s (Classic's price; Forever's is not in the data); it needs {skill:171} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:4160} ({zone:1457}); Horde {npc:4611} ({zone:1458}). The arrow picks the nearest of your faction. 150-225 takes about 33s 20c of vendor goods, plus 40 {object:1623}, 39 {item:3356}, 39 {object:2045} and 40 {object:2046} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {spell:3452} (from 160) and {item:8951} (from 195), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 3.`
+- `forever/professions/alchemy`: `{spell:3176} to 160`
+- `forever/professions/alchemy`: `{spell:3176} is yellow at 150 (yellow 150, green 170, grey 190): about 12 crafts to 160. Each takes 2 {item:2453}, 2 {item:2450} and 1 {item:3372}. Two {item:2453} and two {item:2450} a craft; {item:2453} grows in the 15-30 zones. If you got here without learning {spell:3176}, learn it now: an earlier step teaches it.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 160`
+- `forever/professions/alchemy`: `Still at the Expert trainer: {spell:3452} (from 160).`
+- `forever/professions/alchemy`: `{spell:3452} to 195`
+- `forever/professions/alchemy`: `{spell:3452} is orange at 160 (yellow 180, green 200, grey 220): about 39 crafts to 195. Each takes 1 {item:3820}, 1 {item:3356} and 1 {item:3372}. {item:3820} grows under water along the coasts: bring a water breathing elixir or come up for air. {item:3356} grows in the 20-40 zones.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 195`
+- `forever/professions/alchemy`: `Still at the Expert trainer: {spell:11450} (from 195).`
+- `forever/professions/alchemy`: `{item:8951} to 225`
+- `forever/professions/alchemy`: `{item:8951} is orange at 195 (yellow 215, green 235, grey 255): about 32 crafts to 225. Each takes 1 {item:3355}, 1 {item:3821} and 1 {item:3372}. {item:3355} and {item:3821} are the herbs of the 30-45 zones (Stranglethorn, Arathi, the {zone:1418}). {skill:171} 225 is a Legacy System milestone.`
+- `forever/professions/alchemy`: `{skill:171} 225-300: vendor goods`
+- `forever/professions/alchemy`: `Buy the whole bracket's share in one go: 51 {item:3372} (20s 40c) and 86 {item:8925} (4g 30s); about 4g 50s 40c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, {npc:5503} and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334}).`
+- `forever/professions/alchemy`: `{item:13478} teaches {item:13445} ({skill:171} 265) for 1g 30s. Sold by Alliance: {npc:5178} ({zone:1455}), limited stock; Horde: {npc:3348} ({zone:1454}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; the Auction House often has it too.`
+- `forever/professions/alchemy`: `{skill:171} 225-300: Auction House`
+- `forever/professions/alchemy`: `What 225-300 takes that the Auction House sells: 43 {item:8836}, 43 {item:8838} and 43 {item:13422}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/alchemy`: `{item:8836} (Alliance)`
+- `forever/professions/alchemy`: `43 {item:8836} for {item:9154}: {skill:182}: {item:8836} (skill 220) in {zone:1448} (48-55), {zone:1422} (51-58) and {zone:1423} (53-60). The densest patch of {item:8836} in {zone:1422} is marked.`
+- `forever/professions/alchemy`: `{item:8836} (Horde)`
+- `forever/professions/alchemy`: `43 {item:8836} for {item:9154}: {skill:182}: {item:8836} (skill 220) in {zone:1448} (48-55), {zone:1422} (51-58) and {zone:1423} (53-60). The densest patch of {item:8836} in {zone:1448} is marked.`
+- `forever/professions/alchemy`: `{item:8838} (Alliance)`
+- `forever/professions/alchemy`: `43 {item:8838} for {item:13445}: {skill:182}: {item:8838} (skill 230) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8838} in {zone:1425} is marked.`
+- `forever/professions/alchemy`: `{item:8838} (Horde)`
+- `forever/professions/alchemy`: `43 {item:8838} for {item:13445}: {skill:182}: {item:8838} (skill 230) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8838} in {zone:1444} is marked.`
+- `forever/professions/alchemy`: `{item:13422} (Alliance)`
+- `forever/professions/alchemy`: `43 {item:13422} for {item:13445}: {skill:356}. Fish {object:180712} here.`
+- `forever/professions/alchemy`: `{item:13422} (Horde)`
+- `forever/professions/alchemy`: `Artisan {skill:171}` → maybe `Train Artisan {skill:171}`
+- `forever/professions/alchemy`: `Artisan raises the cap from 225 to 300 for 4g 50s (Classic's price; Forever's is not in the data); it needs {skill:171} 200 and character level 35, so you can take it on any visit from 200. Only a few trainers teach it: Alliance {npc:7948} ({zone:1444}); Horde {npc:1386} ({zone:1435}). The arrow picks the nearest of your faction. 225-300 takes about 1g 30s of recipes and 4g 50s 40c of vendor goods, plus 43 {item:8836}, 43 {item:8838} and 43 {item:13422} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {item:9154} (from 230) and {item:13423} (from 250), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 3.`
+- `forever/professions/alchemy`: `{item:8951} to 230`
+- `forever/professions/alchemy`: `{item:8951} is yellow at 225 (yellow 215, green 235, grey 255): about 8 crafts to 230. Each takes 1 {item:3355}, 1 {item:3821} and 1 {item:3372}. {item:3355} and {item:3821} are the herbs of the 30-45 zones (Stranglethorn, Arathi, the {zone:1418}). If you got here without learning {item:8951}, learn it now: an earlier step teaches it.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 230`
+- `forever/professions/alchemy`: `Still at the Artisan trainer: {spell:11460} (from 230).`
+- `forever/professions/alchemy`: `{item:9154} to 265`
+- `forever/professions/alchemy`: `{item:9154} is orange at 230 (yellow 245, green 265, grey 285): about 43 crafts to 265. Each takes 1 {item:8836} and 1 {item:8925}. {item:8836} grow in the Plaguelands and {zone:1448} ({skill:182} 220); Crystal Vials come from alchemy vendors.`
+- `forever/professions/alchemy`: `{skill:171} recipes at 265`
+- `forever/professions/alchemy`: `Still at the Artisan trainer: {spell:17551} (from 250).`
+- `forever/professions/alchemy`: `{item:13445} to 300`
+- `forever/professions/alchemy`: `{item:13445} is orange at 265 (yellow 280, green 300, grey 320): about 43 crafts to 300. Each takes 2 {item:13423}, 1 {item:8838} and 1 {item:8925}. Make the 86 {item:13423} (43 crafts) first. {item:13422} comes from the {item:13422} schools on the coasts of the 40-55 zones, or the Auction House (fishers sell them in stacks). {item:8838} grows in the 40-55 zones. {skill:171} 300 is a Legacy System milestone.`
+- `forever/professions/alchemy`: `from the recipe in your bags`
+- `forever/professions/blacksmithing`: `Apprentice {skill:164} lets you craft up to 75 for 10c, at any character level. Any {skill:164} trainer of your faction teaches it; the arrow picks the nearest. Buy a {item:5956} (any blacksmithing supplier) and pair it with {skill:186}: {item:2835} and {item:2770} come from the Copper Veins of every starting zone. 1-75 takes about 1s of recipes, plus 286 {item:2835} to gather or buy.`
+- `forever/professions/blacksmithing`: `{skill:164} 1-75: Auction House`
+- `forever/professions/blacksmithing`: `What 1-75 takes that the Auction House sells: 286 {item:2835}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1429} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1426} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1439} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:2521} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1411} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1412} is marked.`
+- `forever/professions/blacksmithing`: `286 {item:2835} for {spell:2660} and {spell:3320} (116 of them for 75-150: pick them all now): {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1420} is marked.`
+- `forever/professions/blacksmithing`: `{spell:2660} to 35`
+- `forever/professions/blacksmithing`: `{spell:2660} is orange at 1 (yellow 15, green 35, grey 55): about 42 crafts to 35. Each takes 1 {item:2835}. One {item:2835} a craft, a point every craft to 15.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 35`
+- `forever/professions/blacksmithing`: `Back to a {skill:164} trainer: {spell:3320} (from 25, 1s). Also learn {spell:1230171} (1s): Forever's {skill:164} camp item, 1 {item:2835} and 1 {item:2840}, placed at a campsite beside a campfire for its buff. The Camping 101: {skill:164} quest from your starting area's camping guide (after The Great Outdoors) sends you to a blacksmithing trainer who teaches it free.`
+- `forever/professions/blacksmithing`: `{spell:3320} to 75`
+- `forever/professions/blacksmithing`: `{spell:3320} is orange at 35 (yellow 45, green 65, grey 85): about 64 crafts to 75. Each takes 2 {item:2835}. Two {item:2835} a craft. Grinding stones are parts for later plans; the extras sell to vendors.`
+- `forever/professions/blacksmithing`: `Journeyman {skill:164}` → maybe `Train Journeyman {skill:164}`
+- `forever/professions/blacksmithing`: `Journeyman raises the cap from 75 to 150 for 5s; it needs {skill:164} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:164} trainer teaches it: Alliance {npc:3136} ({zone:1431}), {npc:252479} ({zone:2521}), {npc:10276} ({zone:1455}) and {npc:5511} ({zone:1453}); Horde {npc:276067} ({zone:1420}), {npc:252479} ({zone:2521}), {npc:4596} ({zone:1458}), {npc:2998} ({zone:1456}), {npc:1383} ({zone:1454}) and {npc:3478} ({zone:1413}). The arrow picks the nearest of your faction. Learn now: {spell:2666} (from 45, 2s) and {spell:3326} (from 50, 2s 50c). 75-150 takes about 19s 50c of recipes and 18c of vendor goods, plus 256 {item:2836}, 28 {item:2838}, 210 {item:2840} and 320 {item:2841} to gather or buy.`
+- `forever/professions/blacksmithing`: `{skill:164} 75-150: vendor goods`
+- `forever/professions/blacksmithing`: `Buy the whole bracket's share in one go: {item:5956} (a tool: one, kept in your bags, 18c); about 18c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:5519}, {npc:1286} and {npc:5512}; {zone:1454}: {npc:3367}, {npc:5817} and {npc:3413}).`
+- `forever/professions/blacksmithing`: `a tool, keep it in your bags` → maybe `A tool: it stays in your bags; most recipes need it.`
+- `forever/professions/blacksmithing`: `{skill:164} 75-150: Auction House`
+- `forever/professions/blacksmithing`: `What 75-150 takes that the Auction House sells: 256 {item:2836}, 28 {item:2838}, 210 {item:2840} and 320 {item:2841}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/blacksmithing`: `256 {item:2836} for {spell:2672}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1436} is marked.`
+- `forever/professions/blacksmithing`: `256 {item:2836} for {spell:2672}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1432} is marked.`
+- `forever/professions/blacksmithing`: `256 {item:2836} for {spell:2672}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1439} is marked.`
+- `forever/professions/blacksmithing`: `256 {item:2836} for {spell:2672}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1413} is marked.`
+- `forever/professions/blacksmithing`: `256 {item:2836} for {spell:2672}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1421} is marked.`
+- `forever/professions/blacksmithing`: `28 {item:2838} for {spell:2674}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1417} is marked.`
+- `forever/professions/blacksmithing`: `28 {item:2838} for {spell:2674}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1440} is marked.`
+- `forever/professions/blacksmithing`: `28 {item:2838} for {spell:2674}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1413} is marked.`
+- `forever/professions/blacksmithing`: `210 {item:2840} for {spell:2666}: {skill:186}: smelt {item:2770}.`
+- `forever/professions/blacksmithing`: `320 {item:2841} for {spell:2672}: {skill:186}: smelt {item:2840} and {item:3576}.`
+- `forever/professions/blacksmithing`: `{spell:3320} to 83`
+- `forever/professions/blacksmithing`: `{spell:3320} is green at 75 (yellow 45, green 65, grey 85): about 58 crafts to 83. Each takes 2 {item:2835}. Two {item:2835} a craft. Grinding stones are parts for later plans; the extras sell to vendors. If you got here without learning {spell:3320}, learn it now: an earlier step teaches it.`
+- `forever/professions/blacksmithing`: `{spell:2666} to 100`
+- `forever/professions/blacksmithing`: `{spell:2666} is orange at 83 (yellow 85, green 105, grey 125): about 21 crafts to 100. Each takes 10 {item:2840}. Forever teaches {spell:2666} from 45; it stays orange to 85. Ten Copper Bars a craft: smelt your {item:2770}. Needs an anvil nearby. {item:5956} is a tool: keep it in your bags.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 100`
+- `forever/professions/blacksmithing`: `Back to a {skill:164} trainer: {spell:2674} (from 100, 10s).`
+- `forever/professions/blacksmithing`: `{spell:2674} to 113`
+- `forever/professions/blacksmithing`: `{spell:2674} is yellow at 100 (yellow 100, green 107, grey 115): about 28 crafts to 113. Each takes 1 {item:2838}. {item:2838} comes from Iron Deposits; one a craft.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 113`
+- `forever/professions/blacksmithing`: `Back to a {skill:164} trainer: {spell:2672} (from 95, 5s).`
+- `forever/professions/blacksmithing`: `{spell:2672} to 150`
+- `forever/professions/blacksmithing`: `{spell:2672} is orange at 113 (yellow 125, green 140, grey 155): about 64 crafts to 150. Each takes 5 {item:2841} and 2 {spell:3326}. Make the 128 {spell:3326} first. Each bracer takes two Coarse Grinding Stones ({item:2836} from Tin Veins): make them first; they give points too. Needs an anvil nearby. {skill:164} 150 is a Legacy System milestone.`
+- `forever/professions/blacksmithing`: `Expert {skill:164}` → maybe `Train Expert {skill:164}`
+- `forever/professions/blacksmithing`: `Expert raises the cap from 150 to 225 for 50s (Classic's price; Forever's is not in the data); it needs {skill:164} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:4258} ({zone:1455}); Horde {npc:3355} ({zone:1454}). The arrow picks the nearest of your faction. Learn now: {spell:3501} (from 140) and {spell:3337} (from 100, 10s). 150-225 takes about 10s of recipes and 28s of vendor goods, plus 234 {item:2838}, 168 {item:3575}, 195 {item:3859}, 320 {item:3860} and 30 {item:7912} to gather or buy.`
+- `forever/professions/blacksmithing`: `{skill:164} 150-225: vendor goods`
+- `forever/professions/blacksmithing`: `Buy the whole bracket's share in one go: 28 {item:2605} (28s); about 28s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, {npc:3367} and {npc:5817}). If you smelt the 195 {item:3859} yourself ({skill:186} 165: an {item:3575} and a Coal each), buy 195 Coal too (9g 75s, trade and blacksmithing suppliers); skip them if you buy the bars.`
+- `forever/professions/blacksmithing`: `{skill:164} 150-225: Auction House`
+- `forever/professions/blacksmithing`: `What 150-225 takes that the Auction House sells: 234 {item:2838}, 168 {item:3575}, 195 {item:3859}, 320 {item:3860} and 30 {item:7912}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/blacksmithing`: `{item:2838} (Alliance)`
+- `forever/professions/blacksmithing`: `234 {item:2838} for {item:6040}: {skill:186}: {object:1735} (skill 125) in {zone:1417} (30-40), {zone:1434} (30-45) and {zone:1443} (30-40). The densest cluster of {object:1735} in {zone:1417} is marked.`
+- `forever/professions/blacksmithing`: `{item:2838} (Horde)`
+- `forever/professions/blacksmithing`: `234 {item:2838} for {item:6040}: {skill:186}: {object:1735} (skill 125) in {zone:1441} (25-35), {zone:1417} (30-40) and {zone:1434} (30-45). The densest cluster of {object:1735} in {zone:1441} is marked.`
+- `forever/professions/blacksmithing`: `168 {item:3575} for {spell:3501}: {skill:186}: smelt {item:2772}.`
+- `forever/professions/blacksmithing`: `195 {item:3859} for {item:6040}: {skill:186}: smelt {item:3575} and Coal.`
+- `forever/professions/blacksmithing`: `320 {item:3860} for {item:7930}: {skill:186}: smelt {item:3858}.`
+- `forever/professions/blacksmithing`: `{item:7912} (Alliance)`
+- `forever/professions/blacksmithing`: `30 {item:7912} for {item:7964}: {skill:186}: {object:2040} (skill 175) in {zone:1434} (30-45), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1434} is marked.`
+- `forever/professions/blacksmithing`: `{item:7912} (Horde)`
+- `forever/professions/blacksmithing`: `30 {item:7912} for {item:7964}: {skill:186}: {object:2040} (skill 175) in {zone:1443} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1443} is marked.`
+- `forever/professions/blacksmithing`: `{spell:3501} to 175`
+- `forever/professions/blacksmithing`: `{spell:3501} is orange at 150 (yellow 165, green 177, grey 190): about 28 crafts to 175. Each takes 6 {item:3575} and 1 {item:2605}. Six Iron Bars and a {item:2605} a craft; {item:2605} comes from tailoring, leatherworking and trade supplies vendors. Orange to 165 on Forever, so a point every craft for the first fifteen. Needs an anvil nearby.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 175`
+- `forever/professions/blacksmithing`: `Back to a {skill:164} trainer: {spell:9918} (from 175).`
+- `forever/professions/blacksmithing`: `{item:7964} to 185`
+- `forever/professions/blacksmithing`: `{item:7964} is yellow at 175 (yellow 175, green 180, grey 185): about 30 crafts to 185. Each takes 1 {item:7912}. One {item:7912} a craft (Mithril Deposits): cheap points between the iron and the steel bracers. Use the stones on your weapons or sell them.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 185`
+- `forever/professions/blacksmithing`: `Back to a {skill:164} trainer: {spell:7223} (from 160).`
+- `forever/professions/blacksmithing`: `{item:6040} to 205`
+- `forever/professions/blacksmithing`: `{item:6040} is yellow at 185 (yellow 185, green 197, grey 210): about 39 crafts to 205. Each takes 5 {item:3859} and 2 {spell:3337}. Make the 78 {spell:3337} first. Steel Bars are smelted from an {item:3575} and a Coal ({skill:186} 165; Coal from trade and blacksmithing suppliers), so each bracer is five of each. Each bracer takes two Heavy Grinding Stones: make them first. Specialisation (optional): at 200 and character level 40, {npc:5164} ({zone:1455}) or {npc:11177} ({zone:1454}) starts The Art of the {spell:9788}: 4 Ornate Mithril Helms, 2 {item:7936} and an {item:7935}, whose plans come from a Mithril Order quest chain. {npc:11146} ({zone:1455}) or {npc:11178} ({zone:1454}) starts The Way of the Weaponsmith: 4 Moonsteel Broadswords, 4 Massive Iron Axes, 2 Heavy Mithril Axes and 2 Big Black Maces; on Forever the {item:3853} plans ({npc:2482}, {area:35}) and {item:3855} plans bind when picked up, so buy and use them yourself. You can take only one; neither is needed for 300, and the beta never tested them (it stopped at level 30). Needs an anvil nearby.`
+- `forever/professions/blacksmithing`: `{skill:164} recipes at 205`
+- `forever/professions/blacksmithing`: `{spell:9959} (from 205) is taught only by the Artisan trainers: Alliance {npc:2836} ({zone:1434}); Horde {npc:2836} ({zone:1434}). You can train Artisan there now if you are level 35 (it needs {skill:164} 200), which saves the trip at 225.`
+- `forever/professions/blacksmithing`: `{item:7930} to 225`
+- `forever/professions/blacksmithing`: `{item:7930} is orange at 205 (yellow 225, green 235, grey 245): about 20 crafts to 225, a point every craft. Each takes 16 {item:3860}. Sixteen Mithril Bars a craft and nothing else; orange to 225 on Forever, so a point every craft to the Artisan cap. Needs an anvil nearby. {skill:164} 225 is a Legacy System milestone.`
+- `forever/professions/blacksmithing`: `Artisan {skill:164}` → maybe `Train Artisan {skill:164}`
+- `forever/professions/blacksmithing`: `Artisan raises the cap from 225 to 300 for 5g (Classic's price; Forever's is not in the data); it needs {skill:164} 200 and character level 35, so you can take it on any visit from 200. Only a few trainers teach it: Alliance {npc:2836} ({zone:1434}); Horde {npc:2836} ({zone:1434}). The arrow picks the nearest of your faction. Learn now: {spell:16640} (from 225), {spell:9968} (from 210), {spell:9920} (from 175), {spell:10001} (from 205) and {spell:16639} (from 225). 225-300 takes about 3g 60s of recipes, plus 44 {item:1210}, 596 {item:3860}, 142 {item:4304}, 19 {item:7909}, 19 {item:7910}, 44 {item:7912}, 11 {item:7971}, 206 {item:8170}, 2026 {item:12359}, 801 {item:12365} and 10 {item:12799} to gather or buy.`
+- `forever/professions/blacksmithing`: `{item:12819} teaches {item:12773} ({skill:164} 250) for 1g 60s. Sold by {npc:11278} ({zone:1422}). {npc:11278} is a ghost: you see him only with the {item:13544} on (from {npc:11216}'s {area:2057} chain, level 55, a group), so skip this without it.`
+- `forever/professions/blacksmithing`: `{item:12823} teaches {item:12775} ({skill:164} 255) for 2g. Sold by {npc:11278} ({zone:1422}). {npc:11278} is a ghost: you see him only with the {item:13544} on (from {npc:11216}'s {area:2057} chain, level 55, a group), so skip this without it.`
+- `forever/professions/blacksmithing`: `{skill:164} 225-300: Auction House`
+- `forever/professions/blacksmithing`: `What 225-300 takes that the Auction House sells: 44 {item:1210}, 596 {item:3860}, 142 {item:4304}, 19 {item:7909}, 19 {item:7910}, 44 {item:7912}, 11 {item:7971}, 206 {item:8170}, 2026 {item:12359}, 801 {item:12365} and 10 {item:12799}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/blacksmithing`: `44 {item:1210} for {item:7945}: {item:1210} turns up in about one {object:1731}, {object:1732} or {object:1733} in 100: keep the ones you find while mining.`
+- `forever/professions/blacksmithing`: `596 {item:3860} for {item:7933} and {item:7945}: {skill:186}: smelt {item:3858}.`
+- `forever/professions/blacksmithing`: `{item:4304} (Alliance)`
+- `forever/professions/blacksmithing`: `142 {item:4304} for {item:7933} and {item:7945}: {skill:393}: beasts of level 38-50. Skin {npc:2729}, {npc:2730}, {npc:2732} and {npc:2734} here (level 38-50); the {skill:393} guide routes this.`
+- `forever/professions/blacksmithing`: `{item:4304} (Horde)`
+- `forever/professions/blacksmithing`: `142 {item:4304} for {item:7933} and {item:7945}: {skill:393}: beasts of level 38-50. Skin {npc:5292}, {npc:5300}, {npc:5304}, {npc:5272}, {npc:5260}, {npc:5262}, {npc:5268}, {npc:5274}, {npc:5287}, {npc:5286} and {npc:5296} here (level 38-50); the {skill:393} guide routes this.`
+- `forever/professions/blacksmithing`: `19 {item:7909} for {quest:7654}: {item:7909} turns up in about one {object:2047} or {object:123309} in 500: keep the ones you find while mining.`
+- `forever/professions/blacksmithing`: `19 {item:7910} for {quest:7654}: {item:7910} turns up in about one {object:2047} or {object:123309} in 143: keep the ones you find while mining.`
+- `forever/professions/blacksmithing`: `44 {item:7912} for {item:7945}: {skill:186}: {object:2040} (skill 175) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest cluster of {object:2040} in {zone:1425} is marked.`
+- `forever/professions/blacksmithing`: `44 {item:7912} for {item:7945}: {skill:186}: {object:2040} (skill 175) in {zone:1443} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1443} is marked.`
+- `forever/professions/blacksmithing`: `{item:8170} (Alliance)`
+- `forever/professions/blacksmithing`: `206 {item:8170} for {item:12773} and {item:12775}: {skill:393}: beasts of level 48-60. Skin {npc:8598}, Plaguehound and {npc:8596} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/blacksmithing`: `{item:8170} (Horde)`
+- `forever/professions/blacksmithing`: `206 {item:8170} for {item:12773} and {item:12775}: {skill:393}: beasts of level 48-60. Skin {npc:6369}, {npc:8760}, {npc:6380}, {npc:6379}, {npc:6378} and {npc:6377} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/blacksmithing`: `2026 {item:12359} for {item:12773}, {item:12775} and {quest:7654}: {skill:186}: smelt {item:10620}.`
+- `forever/professions/blacksmithing`: `{item:12365} (Alliance)`
+- `forever/professions/blacksmithing`: `801 {item:12365} for {item:12643}, {item:12773} and {item:12775}: {skill:186}: {object:324} (skill 245) in {zone:1419} (45-55), {zone:1448} (48-55) and {zone:1452} (55-60). The densest cluster of {object:324} in {zone:1419} is marked.`
+- `forever/professions/blacksmithing`: `{item:12365} (Horde)`
+- `forever/professions/blacksmithing`: `801 {item:12365} for {item:12643}, {item:12773} and {item:12775}: {skill:186}: {object:324} (skill 245) in {zone:1448} (48-55), {zone:1451} (55-60) and {zone:1452} (55-60). The densest cluster of {object:324} in {zone:1448} is marked.`
+- `forever/professions/blacksmithing`: `10 {item:12799} for {item:12773}: {item:12799} turns up in about one {object:175404}, {object:177388} or {object:180215} in 143: keep the ones you find while mining.`
+- `forever/professions/blacksmithing`: `{item:12643} to 235`
+- `forever/professions/blacksmithing`: `{item:12643} is orange at 225 (yellow 230, green 232, grey 235): about 17 crafts to 235. Each takes 1 {item:12365}. One {item:12365} a craft (Thorium veins): cheap points at the start of Artisan.`
+- `forever/professions/blacksmithing`: `{item:7933} to 247`
+- `forever/professions/blacksmithing`: `{item:7933} is yellow at 235 (yellow 230, green 240, grey 250): about 30 crafts to 247. Each takes 14 {item:3860} and 4 {item:4304}. Mithril Bars from Mithril Deposits; {item:4304} from skinners or the Auction House. Needs an anvil nearby.`
+- `forever/professions/blacksmithing`: `{item:7945} to 250`
+- `forever/professions/blacksmithing`: `{item:7945} is green at 247 (yellow 230, green 242, grey 255): about 11 crafts to 250. Each takes 16 {item:3860}, 1 {item:7971}, 4 {item:1210}, 1 {item:7966} and 2 {item:4304}. Make the 11 {item:7966} first. Only about 11 crafts to bridge 247-250, but each wants four Shadowgems (about one {object:1732} in a hundred) and a {item:7971}: buy those at the Auction House unless your bags already hold them. Needs an anvil nearby. {item:7971} (11 for 225-300): {item:7971} is a rare drop (no mob gives it one time in 50): buy it at the Auction House, or keep the ones you find.`
+- `forever/professions/blacksmithing`: `{item:12773} to 255`
+- `forever/professions/blacksmithing`: `{item:12773} is orange at 250 (yellow 275, green 287, grey 300): about 5 crafts to 255, a point every craft. Each takes 20 {item:12359}, 2 {item:12799}, 2 {item:12644} and 4 {item:8170}. Make the 10 {item:12644} first. {item:12799} turns up in about one Thorium vein in 130: buy the ten at the Auction House. Five crafts only, until the battleaxe plans can be used at 255. Needs an anvil nearby.`
+- `forever/professions/blacksmithing`: `from the recipe in your bags`
+- `forever/professions/blacksmithing`: `{item:12775} to 285`
+- `forever/professions/blacksmithing`: `{item:12775} is orange at 255 (yellow 280, green 292, grey 305): about 31 crafts to 285. Each takes 40 {item:12359}, 6 {item:12644} and 6 {item:8170}. Make the 186 {item:12644} first. Plans from {npc:11278} in {area:2298} ({zone:1422}): he is a ghost you see only with the {item:13544} trinket on (put it on inside {area:2298}), the reward of {npc:11216}'s {area:2057} chain that ends with {npc:10506} (level 55, a dungeon group). Unlimited stock, but the plans bind when picked up. Forty Thorium Bars and six Dense Grinding Stones a craft: the dearest stretch, so stop where the {quest:7654} take over. Without the trinket, the other ways through: world-drop plans from the Auction House (the Radiant pieces: about 820 Thorium Bars and 190 Hearts of Fire for the Radiant route) or the Merchant's Favor sets. Needs an anvil nearby.`
+- `forever/professions/blacksmithing`: `{npc:14567} ({zone:1446}) trades {item:12700} ({skill:164} 270) for 40 {item:12359} in {quest:7654}, which needs {skill:164} 265 and character level 50; take {quest:7652} first (it asks for nothing). The plans bind when picked up.`
+- `forever/professions/blacksmithing`: `{item:12426} to 300`
+- `forever/professions/blacksmithing`: `{item:12426} is orange at 285 (yellow 290, green 300, grey 310): about 19 crafts to 300. Each takes 34 {item:12359}, 1 {item:7910} and 1 {item:7909}. About 34 Thorium Bars a craft against the battleaxe's 40 and its grinding stones, orange to 290. Below character level 50 {npc:14567} has no quest for you: keep making Huge Thorium Battleaxes to 300 instead (yellow to 292, grey at 305: about twice the Thorium Bars). Needs an anvil nearby. {skill:164} 300 is a Legacy System milestone.`
+- `forever/professions/cooking`: `Any {skill:185} trainer of your faction teaches Apprentice {skill:185} (any character level, 1s); the arrow picks the nearest. Forever: every cook knows {object:29784}. Craft a {item:279981} from one {item:4470} (38c) with {item:4471} (1s 35c, kept in your bags), then place the kit to light a cooking fire anywhere; make a few in advance (one use every 5 minutes). The first kits also raise {skill:185} to about 5. The Camping 101: {skill:185} quest at your starting area's camp sends you to this trainer.`
+- `forever/professions/cooking`: `{spell:2538}: Auction House`
+- `forever/professions/cooking`: `What {spell:2538} takes that the Auction House sells: 50 {item:2672}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:2538}: ingredients`
+- `forever/professions/cooking`: `Prowler (86%) in {zone:1429}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2538} is orange from 1 (yellow at 45, green at 65, grey at 85): about 50 crafts to 50. Cook at any fire: a town hearth or your own {object:29784}.`
+- `forever/professions/cooking`: `{spell:2540}: Auction House`
+- `forever/professions/cooking`: `What {spell:2540} takes that the Auction House sells: 50 {item:769}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:2540}: ingredients`
+- `forever/professions/cooking`: `{npc:1126} (36%), {npc:1125} (34%) in {zone:1426}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2540} is orange from 1 (yellow at 45, green at 65, grey at 85): about 50 crafts to 50. Cook at any fire: a town hearth or your own {object:29784}.`
+- `forever/professions/cooking`: `{item:6888}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 50 {item:2678} (1s).`
+- `forever/professions/cooking`: `{item:6888}: Auction House`
+- `forever/professions/cooking`: `What {item:6888} takes that the Auction House sells: 50 {item:6889}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:6888}: ingredients`
+- `forever/professions/cooking`: `{npc:1995} (58%) in {zone:1438}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:6888} is orange from 1 (yellow at 45, green at 65, grey at 85): about 50 crafts to 50. Cook at any fire: a town hearth or your own {object:29784}. {item:6888} comes with {skill:185} (the client teaches it with the skill); {item:2678} are a cooking vendor's. The Strigid owls of {zone:1438} drop a {item:6889} more often than not, and {zone:1439}'s moonkin drop them too. Fishers can cook {item:6290} (recipe 40c) from Rut'theran's waters instead, and {npc:6286} in {area:186} gives Recipe of the Kaldorei (seven Small Spider Legs from the Webwood spiders) for {item:5472}, orange from 10 to 50.`
+- `forever/professions/cooking`: `{npc:250873} in Zephras Isle, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2538} is orange from 1 (yellow at 45, green at 65, grey at 85): about 50 crafts to 50. Cook at any fire: a town hearth or your own {object:29784}. The Vuldren of Zephras Isle drop {item:2672}.`
+- `forever/professions/cooking`: `{npc:3099} (99%) in {zone:1411}, or wherever the arrow points`
+- `forever/professions/cooking`: `{npc:2960} (82%), {npc:2959} (77%) in {zone:1412}, or wherever the arrow points`
+- `forever/professions/cooking`: `{npc:1547} (72%), {npc:1548} (33%) in {zone:1420}, or wherever the arrow points`
+- `forever/professions/cooking`: `Journeyman {skill:185}` → maybe `Train Journeyman {skill:185}`
+- `forever/professions/cooking`: `Journeyman {skill:185} raises the cap to 150; it needs skill 50 and no character level: the arrow picks the nearest {skill:185} trainer of your faction; training costs 5s.`
+- `forever/professions/cooking`: `{spell:2541}: Auction House`
+- `forever/professions/cooking`: `What {spell:2541} takes that the Auction House sells: 40 {item:2673}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:2541}: ingredients`
+- `forever/professions/cooking`: `Coyote (54%), {npc:833} (51%) in {zone:1436}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2541} is orange from 50 (yellow at 90, green at 110, grey at 130): about 40 crafts to 90. Cook at any fire: a town hearth or your own {object:29784}. Any {skill:185} trainer teaches it from skill 50 for 1s. Coyotes roam the middle of {zone:1436}; {npc:235} on the farm north of {area:108} also gives {item:733} and {item:724} quests that use what you loot here.`
+- `forever/professions/cooking`: `{spell:2544}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 44 {item:2678} (90c).`
+- `forever/professions/cooking`: `{spell:2544}: Auction House`
+- `forever/professions/cooking`: `What {spell:2544} takes that the Auction House sells: 44 {item:2674}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:2544}: ingredients`
+- `forever/professions/cooking`: `{npc:830} (43%) in {zone:1436}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2544} is orange from 90 (yellow at 115, green at 135, grey at 155): about 44 crafts to 130. Cook at any fire: a town hearth or your own {object:29784}. Any {skill:185} trainer teaches it from skill 75 for 2s. Crawlers line the whole {zone:1436} coast. Cook it to 130, where {spell:3376} takes over.`
+- `forever/professions/cooking`: `{item:6890}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item.`
+- `forever/professions/cooking`: `{item:6890}: Auction House`
+- `forever/professions/cooking`: `What {item:6890} takes that the Auction House sells: 30 {item:3173}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:6890}: ingredients`
+- `forever/professions/cooking`: `{npc:1189} (39%) in {zone:1432}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:6890} is orange from 50 (yellow at 80, green at 100, grey at 120): about 30 crafts to 80. Cook at any fire: a town hearth or your own {object:29784}. {item:6892} costs 2s 50c at its vendor; the arrow picks the nearest one of your faction. Black bears roam the hills of {zone:1432}.`
+- `forever/professions/cooking`: `{spell:2546}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 52 {item:2678} (1s 10c).`
+- `forever/professions/cooking`: `{spell:2546}: Auction House`
+- `forever/professions/cooking`: `What {spell:2546} takes that the Auction House sells: 52 {item:2677}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:2546}: ingredients`
+- `forever/professions/cooking`: `{npc:1191} (31%) in {zone:1432}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2546} is orange from 80 (yellow at 120, green at 140, grey at 160): about 52 crafts to 130. Cook at any fire: a town hearth or your own {object:29784}. Any {skill:185} trainer teaches it from skill 80 for 1s 50c. Mountain boars roam all of {zone:1432}. Cook it to 130, where {spell:3376} takes over.`
+- `forever/professions/cooking`: `{item:5525}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 40 {item:159} (2s).`
+- `forever/professions/cooking`: `{item:5525}: ingredients`
+- `forever/professions/cooking`: `{npc:3812} (42%), {npc:3814} (42%), {npc:3944} (42%) in {zone:1439}, or wherever the arrow points; open each {item:5523} for its {item:5503}`
+- `forever/professions/cooking`: `{item:5525} is orange from 50 (yellow at 90, green at 110, grey at 130): about 40 crafts to 90. Cook at any fire: a town hearth or your own {object:29784}. Any {skill:185} trainer teaches it from skill 50 for 1s. The same coastal crawlers drop {item:2674} for {spell:2544} next: keep it.`
+- `forever/professions/cooking`: `{npc:3814} (42%), {npc:3812} (40%) in {zone:1439}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:2544} is orange from 90 (yellow at 115, green at 135, grey at 155): about 44 crafts to 130. Cook at any fire: a town hearth or your own {object:29784}. Any {skill:185} trainer teaches it from skill 75 for 2s. Crawlers line the whole {zone:1439} coast. Cook it to 130, where {spell:3376} takes over.`
+- `forever/professions/cooking`: `{item:5477}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 52 {item:4536} (2s 75c).`
+- `forever/professions/cooking`: `{item:5477}: Auction House`
+- `forever/professions/cooking`: `What {item:5477} takes that the Auction House sells: 52 {item:5469}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:5477}: ingredients`
+- `forever/professions/cooking`: `{npc:3246} (32%) in {zone:1413}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:5477} is orange from 50 (yellow at 90, green at 110, grey at 130): about 52 crafts to 100. Cook at any fire: a town hearth or your own {object:29784}. {item:5486} costs 4s 40c at its vendor; the arrow picks the nearest one of your faction.`
+- `forever/professions/cooking`: `{item:5479}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 30 {item:2692} (12s).`
+- `forever/professions/cooking`: `{item:5479}: Auction House`
+- `forever/professions/cooking`: `What {item:5479} takes that the Auction House sells: 30 {item:5470}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:5479}: ingredients`
+- `forever/professions/cooking`: `{npc:3239} (59%), Owatanka (35%) in {zone:1413}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:5479} is orange from 100 (yellow at 140, green at 160, grey at 180): about 30 crafts to 130. Cook at any fire: a town hearth or your own {object:29784}. {item:5488} costs 4s at its vendor; the arrow picks the nearest one of your faction. {npc:3489}, the butcher beside this vendor at the Crossroads, sells {item:3735} (18s), the recipe after Expert: buy it now.`
+- `forever/professions/cooking`: `Expert {skill:185}`
+- `forever/professions/cooking`: `Expert {skill:185} raises the cap to 225; it needs skill 125 and character level 20: it is a book, {item:16072} (1g); the arrow picks its nearest seller for your faction. Buy it and read it.`
+- `forever/professions/cooking`: `Buy and read {item:16072} (Expert {skill:185})`
+- `forever/professions/cooking`: `{spell:3376}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 46 {item:2692} (18s 40c).`
+- `forever/professions/cooking`: `{spell:3376}: Auction House`
+- `forever/professions/cooking`: `What {spell:3376} takes that the Auction House sells: 46 {item:3685}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:3376}: ingredients`
+- `forever/professions/cooking`: `{npc:1018} (72%), {npc:1019} (67%) in {zone:1437}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:3376} is orange from 130 (yellow at 170, green at 190, grey at 210): about 46 crafts to 175. Cook at any fire: a town hearth or your own {object:29784}. {item:3682} costs 16s at its vendor; the arrow picks the nearest one of your faction. The raptors of the {zone:1437} drop a {item:3685} about two kills in three. {npc:340} in {zone:1453} sells the recipe.`
+- `forever/professions/cooking`: `{spell:3398}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 45 {item:2692} (18s).`
+- `forever/professions/cooking`: `{spell:3398}: Auction House`
+- `forever/professions/cooking`: `What {spell:3398} takes that the Auction House sells: 45 {item:3731}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{spell:3398}: ingredients`
+- `forever/professions/cooking`: `{npc:2384} (42%) in {zone:1424}, or wherever the arrow points`
+- `forever/professions/cooking`: `{spell:3398} is orange from 130 (yellow at 175, green at 195, grey at 215): about 45 crafts to 175. Cook at any fire: a town hearth or your own {object:29784}. {item:3735} costs 18s at its vendor; the arrow picks the nearest one of your faction. The Feral and Hulking Mountain Lions of Hillsbrad Foothills drop {item:3731} more often than the Starving ones.`
+- `forever/professions/cooking`: `{item:12210}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 52 {item:2692} (20s 80c).`
+- `forever/professions/cooking`: `{item:12210}: Auction House`
+- `forever/professions/cooking`: `What {item:12210} takes that the Auction House sells: 52 {item:12184}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:12210}: ingredients`
+- `forever/professions/cooking`: `{npc:2560} (38%) in {zone:1417}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:12210} is orange from 175 (yellow at 215, green at 235, grey at 255): about 52 crafts to 225. Cook at any fire: a town hearth or your own {object:29784}. {item:12228} costs 50s at its vendor; the arrow picks the nearest one of your faction. {zone:1417}: {npc:2810} at {area:320} (Alliance) and {npc:2821} at {area:321} (Horde) sell the recipe and {item:2692} beside the raptors. {item:17222} (any trainer from 200, 40s) is the alternative, but it takes two {item:12205} a craft and Dustwallow's spiders drop one about two kills in five.`
+- `forever/professions/cooking`: `Artisan {skill:185} comes from {npc:8125} in {area:976} ({zone:1446}). The cooking trainer in {zone:1455} sends you; it needs skill 225 and level 35.`
+- `forever/professions/cooking`: `Artisan {skill:185} comes from {npc:8125} in {area:976} ({zone:1446}). The cooking trainer in {zone:1454} sends you; it needs skill 225 and level 35.`
+- `forever/professions/cooking`: `Giant Eggs`
+- `forever/professions/cooking`: `{quest:6610} asks for 12 Giant Eggs, 10 {item:7974} and 20 {item:8932}: bring all three before you go to {zone:1446}, so you make the trip once. Giant Eggs drop from the owlbeasts of {zone:1425}: {npc:2929} (54%). {item:12218} takes about 120 more after Artisan: farm them now too if you like.`
+- `forever/professions/cooking`: `Innkeepers and food vendors sell {item:8932}; the arrow picks the nearest.`
+- `forever/professions/cooking`: `{item:7974} comes from Big-mouth Clams: open each one, every clam holds one. The Muckshell crabs on the {zone:1445} coast south-west of Theramore drop a clam about seven kills in ten, so ten clams take about fifteen kills, on your way to {zone:1446}. The Steeljaw Snappers on {zone:1446}'s east coast drop them about one kill in three.`
+- `forever/professions/cooking`: `Artisan {skill:185}`
+- `forever/professions/cooking`: `{item:12218}: shopping`
+- `forever/professions/cooking`: `The arrow picks the nearest vendor of your faction for each item. You need 240 {item:3713} (3g 84s).`
+- `forever/professions/cooking`: `{item:12218}: Auction House`
+- `forever/professions/cooking`: `What {item:12218} takes that the Auction House sells: 120 {item:12207}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/cooking`: `{item:12218}: ingredients`
+- `forever/professions/cooking`: `{npc:2929} (54%) in {zone:1425}, or wherever the arrow points`
+- `forever/professions/cooking`: `{item:12218} is orange from 225 (yellow at 265, green at 285, grey at 305): about 120 crafts to 300. Cook at any fire: a town hearth or your own {object:29784}. {item:16110} costs 1g 20s at its vendor; the arrow picks the nearest one of your faction. {item:12218} is orange to 265 and green from 285, yet it still carries you to 300. Fishers can finish on {item:13931} ({npc:8137}, {area:977}; yellow to 310) instead; {item:13932} needs an {item:279982} on Forever.`
+- `forever/professions/enchanting`: `Apprentice {skill:333} lets you craft up to 75 for 10c, at any character level. Not every {skill:333} trainer teaches it: Alliance {npc:3606} ({zone:1438}), {npc:11068} ({zone:1453}), {npc:257004} (Zephras Isle), {npc:11070} ({zone:1457}), {npc:257020} (Zephras Isle) and {npc:11065} ({zone:1455}); Horde {npc:257004} (Zephras Isle), {npc:11066} ({zone:1454}), {npc:11067} ({zone:1458}), {npc:11071} ({zone:1456}), {npc:257020} (Zephras Isle), {npc:266881} ({zone:1411}) and {npc:5695} ({zone:1420}). The arrow picks the nearest of your faction. Buy a {item:6217} and {item:247786} from an enchanting supplies vendor (in the capitals and on Zephras Isle; the starting-area trainers have none beside them, and the next step's arrow picks the nearest). From now on, disenchant every green you do not wear: that is where the dust and essences come from. Two starter quests teach Disenchant on a quest item: An Enchanting Lesson from {npc:11072} ({area:91}, {zone:1429}) and A Pain in the Neck from {npc:266881} ({area:367}, {zone:1411}). 1-75 takes about 50c of recipes and 4s 44c of vendor goods, plus 51 {item:10940} to gather or buy.`
+- `forever/professions/enchanting`: `{skill:333} 1-75: vendor goods`
+- `forever/professions/enchanting`: `Buy the whole bracket's share in one go: 1 {item:6217} (1s 24c) and 32 {item:247786} (3s 20c); about 4s 44c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286} and {npc:1318}; {zone:1454}: {npc:3367}, {npc:3346} and {npc:5817}).`
+- `forever/professions/enchanting`: `{skill:333} 1-75: Auction House`
+- `forever/professions/enchanting`: `What 1-75 takes that the Auction House sells: 51 {item:10940}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/enchanting`: `51 {item:10940} for {spell:7420}: {skill:333}: disenchant green items of item level 5-20.`
+- `forever/professions/enchanting`: `{spell:7418} to 25`
+- `forever/professions/enchanting`: `{spell:7418} is orange at 1 (yellow 20, green 22, grey 25): about 31 crafts to 25. Each takes 1 {item:247786}. One {item:247786} (10c) a craft; grey at 25 on Forever. Make the {item:6218} first: the recipe needs it in your bags, so keep it there. Enchant any item for that slot in your bags, even a grey one.`
+- `forever/professions/enchanting`: `a tool: keep it in your bags` → maybe `A tool: it stays in your bags; every enchant needs it.`
+- `forever/professions/enchanting`: `{skill:333} recipes at 25`
+- `forever/professions/enchanting`: `Back to an {skill:333} trainer: {spell:7420} (from 15, 50c). Also learn {spell:1230643} (1s): Forever's {skill:333} camp item, 1 {item:4470} and 1 {item:10940}, placed at a campsite beside a campfire for its buff. The Camping 101: {skill:333} quest from your starting area's camping guide (after The Great Outdoors) sends you to an enchanting trainer who teaches it free.`
+- `forever/professions/enchanting`: `{spell:7420} to 75`
+- `forever/professions/enchanting`: `{spell:7420} is orange at 25 (yellow 70, green 90, grey 110): about 51 crafts to 75. Each takes 1 {item:10940}. One {item:10940} a craft: the dust most level 5-20 greens break into, armour above all. {item:10938} (from weapons) does the same job through Bracer - Minor Deflect or Chest - {spell:7423} if you have more of it. Enchant any item for that slot in your bags, even a grey one.`
+- `forever/professions/enchanting`: `Journeyman {skill:333}` → maybe `Train Journeyman {skill:333}`
+- `forever/professions/enchanting`: `Journeyman raises the cap from 75 to 150 for 5s (Classic's price; Forever's is not in the data); it needs {skill:333} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:333} trainer teaches it: Alliance {npc:5157} ({zone:1455}), {npc:1317} ({zone:1453}), {npc:4213} ({zone:1457}) and {npc:7949} ({zone:1444}); Horde {npc:3345} ({zone:1454}), {npc:4616} ({zone:1458}) and {npc:3011} ({zone:1456}). The arrow picks the nearest of your faction. Learn now: {spell:7771} (from 70, 2s). 75-150 takes about 2s of recipes, plus 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} and 20 {item:11083} to gather or buy.`
+- `forever/professions/enchanting`: `{skill:333} 75-150: vendor goods`
+- `forever/professions/enchanting`: `Buy the whole bracket's share in one go: 4 {item:10938} (32s). The arrow picks the nearest seller of your faction. {item:10938}: no vendor of the other faction sells it; that side gathers or buys it at the Auction House (next steps).`
+- `forever/professions/enchanting`: `{skill:333} 75-150: Auction House`
+- `forever/professions/enchanting`: `What 75-150 takes that the Auction House sells: 1 {item:1210}, 1 {item:6338}, 4 {item:10938}, 121 {item:10940} and 20 {item:11083}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/enchanting`: `1 {item:1210} for {item:6339}: {item:1210} turns up in about one {object:1731}, {object:1732} or {object:1733} in 100: keep the ones you find while mining.`
+- `forever/professions/enchanting`: `1 {item:6338} for {item:6339}: {skill:164}: {item:6338}.` → maybe `For 1 {item:6339}.`
+- `forever/professions/enchanting`: `121 {item:10940} for {spell:7420}, {spell:7771} and {item:6339}: {skill:333}: disenchant green items of item level 5-20.`
+- `forever/professions/enchanting`: `20 {item:11083} for {spell:13501}: {skill:333}: disenchant green items of item level 21-30.`
+- `forever/professions/enchanting`: `{spell:7420} to 90`
+- `forever/professions/enchanting`: `{spell:7420} is yellow at 75 (yellow 70, green 90, grey 110): about 22 crafts to 90. Each takes 1 {item:10940}. One {item:10940} a craft: the dust most level 5-20 greens break into, armour above all. {item:10938} (from weapons) does the same job through Bracer - Minor Deflect or Chest - {spell:7423} if you have more of it. Enchant any item for that slot in your bags, even a grey one. If you got here without learning {spell:7420}, learn it now: an earlier step teaches it.`
+- `forever/professions/enchanting`: `{spell:7771} to 130`
+- `forever/professions/enchanting`: `{spell:7771} is orange at 90 (yellow 110, green 130, grey 150): about 48 crafts to 130. Each takes 2 {item:10940}. Two {item:10940} a craft (the trainer teaches it from 70 for 2s); keep disenchanting the greens of the 10-20 zones. Enchant any item for that slot in your bags, even a grey one.`
+- `forever/professions/enchanting`: `{skill:333} recipes at 130`
+- `forever/professions/enchanting`: `Back to an {skill:333} trainer: {spell:7795} (from 100) and {spell:13501} (from 130).`
+- `forever/professions/enchanting`: `{spell:13501} to 150`
+- `forever/professions/enchanting`: `{spell:13501} is orange at 130 (yellow 155, green 175, grey 195): about 20 crafts to 150, a point every craft. Each takes 1 {item:11083}. One {item:11083} a craft (level 21-30 greens). Make the {item:6339} first: the recipe needs it in your bags, so keep it there. {item:10938} (4 for 75-150): Alliance: {skill:333}: disenchant green items of item level 5-15; or the Auction House. Enchant any item for that slot in your bags, even a grey one. {skill:333} 150 is a Legacy System milestone.`
+- `forever/professions/enchanting`: `{skill:333} 150-225: Auction House`
+- `forever/professions/enchanting`: `What 150-225 takes that the Auction House sells: 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} and 1 {item:11144}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/enchanting`: `{item:5500} (Alliance)`
+- `forever/professions/enchanting`: `1 {item:5500} for {item:11130}: open the Giant Clams at the marked spot.`
+- `forever/professions/enchanting`: `{item:5500} (Horde)`
+- `forever/professions/enchanting`: `1 {item:11082} for {item:11130}: {skill:333}: disenchant green items of item level 16-25.`
+- `forever/professions/enchanting`: `71 {item:11083} for {item:11130}, {spell:13501} and {spell:13637}: {skill:333}: disenchant green items of item level 21-30.`
+- `forever/professions/enchanting`: `1 {item:11128} for {item:11130}: {skill:164}: {item:11128}.` → maybe `For 1 {item:11130}.`
+- `forever/professions/enchanting`: `1 {item:11135} for {item:11145}: {skill:333}: disenchant green items of item level 26-35.`
+- `forever/professions/enchanting`: `21 {item:11137} for {item:11145} and {spell:13746}: {skill:333}: disenchant green items of item level 31-40.`
+- `forever/professions/enchanting`: `1 {item:11144} for {item:11145}: {skill:164}: {item:11144}.` → maybe `For 1 {item:11145}.`
+- `forever/professions/enchanting`: `Expert {skill:333}` → maybe `Train Expert {skill:333}`
+- `forever/professions/enchanting`: `Expert raises the cap from 150 to 225 for 50s (Classic's price; Forever's is not in the data); it needs {skill:333} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:11072} ({zone:1429}); Horde {npc:11074} ({zone:1442}). The arrow picks the nearest of your faction. Learn now: {spell:13628} (from 150). 150-225 takes 1 {item:5500}, 1 {item:7971}, 1 {item:11082}, 71 {item:11083}, 1 {item:11128}, 1 {item:11135}, 21 {item:11137} and 1 {item:11144} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {spell:13637} (from 160), {item:11145} (from 200) and {spell:13746} (from 205), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 3.`
+- `forever/professions/enchanting`: `{spell:13501} to 160`
+- `forever/professions/enchanting`: `{spell:13501} is orange at 150 (yellow 155, green 175, grey 195): about 11 crafts to 160. Each takes 1 {item:11083}. One {item:11083} a craft (level 21-30 greens). Make the {item:11130} now, while it still gives a point: a later recipe needs it in your bags, so keep it there. Enchant any item for that slot in your bags, even a grey one. If you got here without learning {spell:13501}, learn it now: an earlier step teaches it.`
+- `forever/professions/enchanting`: `{skill:333} recipes at 160`
+- `forever/professions/enchanting`: `Still at the Expert trainer: {spell:13637} (from 160).`
+- `forever/professions/enchanting`: `{spell:13637} to 205`
+- `forever/professions/enchanting`: `{spell:13637} is orange at 160 (yellow 180, green 200, grey 220): about 59 crafts to 205. Each takes 1 {item:11083}. {item:11083} again. Enchant any item for that slot in your bags, even a grey one.`
+- `forever/professions/enchanting`: `{skill:333} recipes at 205`
+- `forever/professions/enchanting`: `Still at the Expert trainer: {spell:13702} (from 200) and {spell:13746} (from 205).`
+- `forever/professions/enchanting`: `{spell:13746} to 225`
+- `forever/professions/enchanting`: `{spell:13746} is orange at 205 (yellow 225, green 245, grey 265): about 20 crafts to 225, a point every craft. Each takes 1 {item:11137}. One {item:11137} a craft (level 31-40 greens). Make the {item:11145} first: the recipe needs it in your bags, so keep it there. {item:7971} (1 for 150-225): {item:7971} is a rare drop (no mob gives it one time in 50): buy it at the Auction House, or keep the ones you find. Enchant any item for that slot in your bags, even a grey one. {skill:333} 225 is a Legacy System milestone.`
+- `forever/professions/enchanting`: `Artisan {skill:333}`
+- `forever/professions/enchanting`: `Artisan raises the cap from 225 to 300 for 5g (Classic's price; Forever's is not in the data); it needs {skill:333} 200 and character level 35, so you can take it on any visit from 200. {npc:11073} teaches Artisan {skill:333} inside the {area:1517} dungeon ({zone:1418}); bring a group. Learn now: {spell:13815} (from 210). 225-300 takes about 2g 20s of recipes and 1g 70s of vendor goods, plus 34 {item:8831}, 39 {item:11137} and 208 {item:11176} to gather or buy.`
+- `forever/professions/enchanting`: `{skill:333} 225-300: vendor goods`
+- `forever/professions/enchanting`: `Buy the whole bracket's share in one go: 34 {item:8925} (1g 70s); about 1g 70s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1286}, Eldraeith and {npc:1325}; {zone:1454}: {npc:3367}, {npc:3348} and {npc:3334}).`
+- `forever/professions/enchanting`: `{item:20754} teaches {item:20747} ({skill:333} 250) for 1g. Sold by {npc:15419} ({zone:1451}).`
+- `forever/professions/enchanting`: `{item:16217} teaches {spell:20017} ({skill:333} 265) for 1g 20s. Sold by Alliance: {npc:4229} ({zone:1457}), limited stock; Horde: {npc:4561} ({zone:1458}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; it binds when picked up, so the Auction House never has it.`
+- `forever/professions/enchanting`: `{skill:333} 225-300: Auction House`
+- `forever/professions/enchanting`: `What 225-300 takes that the Auction House sells: 34 {item:8831}, 39 {item:11137} and 208 {item:11176}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/enchanting`: `{item:8831} (Alliance)`
+- `forever/professions/enchanting`: `34 {item:8831} for {item:20747}: {skill:182}: {item:8831} (skill 210) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8831} in {zone:1425} is marked.`
+- `forever/professions/enchanting`: `{item:8831} (Horde)`
+- `forever/professions/enchanting`: `34 {item:8831} for {item:20747}: {skill:182}: {item:8831} (skill 210) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest patch of {item:8831} in {zone:1444} is marked.`
+- `forever/professions/enchanting`: `39 {item:11137} for {spell:13815}: {skill:333}: disenchant green items of item level 31-40.`
+- `forever/professions/enchanting`: `208 {item:11176} for {item:20747} and {spell:20017}: {skill:333}: disenchant green items of item level 41-50.`
+- `forever/professions/enchanting`: `{spell:13815} to 253`
+- `forever/professions/enchanting`: `{spell:13815} is orange at 225 (yellow 230, green 250, grey 270): about 39 crafts to 253. Each takes 1 {item:11137}. {npc:11073} teaches it with Artisan: learn it on that visit. {item:11137} again; bring about 40. Enchant any item for that slot in your bags, even a grey one.`
+- `forever/professions/enchanting`: `{item:20747} to 275`
+- `forever/professions/enchanting`: `{item:20747} is orange at 253 (yellow 260, green 270, grey 280): about 34 crafts to 275. Each takes 1 {item:11176}, 1 {item:8831} and 1 {item:8925}. One {item:11176} (level 41-50 greens) and one {item:8831} (herbalists) a craft; the oil sells well. {npc:15419} sells the formula at the inn of {area:3425} ({zone:1451}): fly there, the mobs around it are level 55 and up.`
+- `forever/professions/enchanting`: `from the recipe in your bags`
+- `forever/professions/enchanting`: `{spell:20017} to 300`
+- `forever/professions/enchanting`: `{spell:20017} is orange at 275 (yellow 285, green 305, grey 325): about 29 crafts to 300. Each takes 6 {item:11176}. Six {item:11176} a craft: the dearest stretch, so disenchant every level 41-50 green you find. Enchant any item for that slot in your bags, even a grey one. {skill:333} 300 is a Legacy System milestone.`
+- `forever/professions/engineering`: `Apprentice {skill:202} lets you craft up to 75 for 10c, at any character level. Any {skill:202} trainer of your faction teaches it; the arrow picks the nearest. Buy a {item:5956} and pair it with {skill:186}: {item:2835} and {item:2770} are the first parts. 1-75 takes about 4s 15c of recipes and 18s 18c of vendor goods, plus 46 {item:2835} and 75 {item:2840} to gather or buy.`
+- `forever/professions/engineering`: `{skill:202} 1-75: vendor goods`
+- `forever/professions/engineering`: `Buy the whole bracket's share in one go: 18 {item:2880} (18s) and {item:5956} (a tool: one, kept in your bags, 18c); about 18s 18c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:5519}, {npc:5514} and {npc:1286}).`
+- `forever/professions/engineering`: `a tool, keep it in your bags` → maybe `A tool: it stays in your bags; most recipes need it.`
+- `forever/professions/engineering`: `{skill:202} 1-75: Auction House`
+- `forever/professions/engineering`: `What 1-75 takes that the Auction House sells: 46 {item:2835} and 75 {item:2840}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1429} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1426} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1439} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:2521} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1411} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1412} is marked.`
+- `forever/professions/engineering`: `46 {item:2835} for {spell:3918}: {skill:186}: {object:1731} (skill 1). The densest cluster of {object:1731} in {zone:1420} is marked.`
+- `forever/professions/engineering`: `75 {item:2840} for {spell:3922}, {item:6219} and {spell:3924}: {skill:186}: smelt {item:2770}.`
+- `forever/professions/engineering`: `{spell:3918} to 35`
+- `forever/professions/engineering`: `{spell:3918} is orange at 1 (yellow 20, green 30, grey 40): about 46 crafts to 35. Each takes 1 {item:2835}. One {item:2835} a craft; {item:2835} comes with the {item:2770} from Copper Veins.`
+- `forever/professions/engineering`: `{skill:202} recipes at 35`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:3922} (from 30, 1s 15c). Also learn {spell:1230656} (1s): Forever's {skill:202} camp item, placed at a campsite beside a campfire. It takes a {spell:3922} and a {spell:3924}, which you learn at 30 and 50, so it gives no points. The Camping 101: {skill:202} quest from your starting area's camping guide (after The Great Outdoors) sends you to an engineering trainer who teaches it free.`
+- `forever/professions/engineering`: `{spell:3922} to 57`
+- `forever/professions/engineering`: `{spell:3922} is orange at 35 (yellow 45, green 52, grey 60): about 33 crafts to 57. Each takes 1 {item:2840}. One {item:2840} a craft. Keep the bolts: Practice Locks and later gadgets take them. Needs an anvil nearby. {item:5956} is a tool: keep it in your bags.`
+- `forever/professions/engineering`: `{skill:202} recipes at 57`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:7430} (from 50, 1s 50c) and {spell:3924} (from 50, 1s 50c).`
+- `forever/professions/engineering`: `{spell:3924} to 75`
+- `forever/professions/engineering`: `{spell:3924} is orange at 57 (yellow 80, green 95, grey 110): about 18 crafts to 75, a point every craft. Each takes 2 {item:2840} and 1 {item:2880}. Two Copper Bars and a {item:2880} a craft (blacksmithing and engineering suppliers). Needs an anvil nearby. Make the {item:6219} now, while it still gives a point: a later recipe needs it in your bags, so keep it there.`
+- `forever/professions/engineering`: `a tool: keep it in your bags` → maybe `A tool: it stays in your bags; most recipes need it.`
+- `forever/professions/engineering`: `Journeyman {skill:202}` → maybe `Train Journeyman {skill:202}`
+- `forever/professions/engineering`: `Journeyman raises the cap from 75 to 150 for 5s (Classic's price; Forever's is not in the data); it needs {skill:202} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:202} trainer teaches it: Alliance {npc:1676} ({zone:1431}), {npc:5518} ({zone:1453}) and {npc:11029} ({zone:1455}); Horde {npc:11031} ({zone:1458}). The arrow picks the nearest of your faction. Learn now: {spell:3929} (from 75, 2s 50c) and {spell:3930} (from 75, 2s 50c). 75-150 takes about 5s of recipes and 45s of vendor goods, plus 15 {item:2836}, 27 {item:2838}, 72 {item:2840}, 61 {item:2841} and 2 {item:2842} to gather or buy.`
+- `forever/professions/engineering`: `{skill:202} 75-150: vendor goods`
+- `forever/professions/engineering`: `Buy the whole bracket's share in one go: 45 {item:2880} (45s); about 45s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:5519}, {npc:5514} and {npc:1286}).`
+- `forever/professions/engineering`: `{skill:202} 75-150: Auction House`
+- `forever/professions/engineering`: `What 75-150 takes that the Auction House sells: 15 {item:2836}, 27 {item:2838}, 72 {item:2840}, 61 {item:2841} and 2 {item:2842}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/engineering`: `15 {item:2836} for {spell:3930}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1436} is marked.`
+- `forever/professions/engineering`: `15 {item:2836} for {spell:3930}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1432} is marked.`
+- `forever/professions/engineering`: `15 {item:2836} for {spell:3930}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1439} is marked.`
+- `forever/professions/engineering`: `15 {item:2836} for {spell:3930}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1413} is marked.`
+- `forever/professions/engineering`: `15 {item:2836} for {spell:3930}: {skill:186}: {object:1732} (skill 65). The densest cluster of {object:1732} in {zone:1421} is marked.`
+- `forever/professions/engineering`: `27 {item:2838} for {spell:3945}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1417} is marked.`
+- `forever/professions/engineering`: `27 {item:2838} for {spell:3945}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1440} is marked.`
+- `forever/professions/engineering`: `27 {item:2838} for {spell:3945}: {skill:186}: {object:1735} (skill 125). The densest cluster of {object:1735} in {zone:1413} is marked.`
+- `forever/professions/engineering`: `72 {item:2840} for {spell:3930}, {spell:3924} and {item:6712}: {skill:186}: smelt {item:2770}.`
+- `forever/professions/engineering`: `61 {item:2841} for {item:6712} and {spell:3950}: {skill:186}: smelt {item:2840} and {item:3576}.`
+- `forever/professions/engineering`: `2 {item:2842} for {spell:3950}: {skill:186}: smelt {item:2775}.`
+- `forever/professions/engineering`: `{spell:3930} to 94`
+- `forever/professions/engineering`: `{spell:3930} is orange at 75 (yellow 85, green 90, grey 95): about 15 crafts to 94. Each takes 1 {spell:3929} and 1 {item:2840} and makes 200. Make the 15 {spell:3929} first: it gives points too while not grey. The {spell:3929} in each gives its own point while it is not grey: two chances a craft. Sell the shot to hunters or a vendor.`
+- `forever/professions/engineering`: `{spell:3924} to 100`
+- `forever/professions/engineering`: `{spell:3924} is yellow at 94 (yellow 80, green 95, grey 110): about 14 crafts to 100. Each takes 2 {item:2840} and 1 {item:2880}. Two Copper Bars and a {item:2880} a craft (blacksmithing and engineering suppliers). Needs an anvil nearby. If you got here without learning {spell:3924}, learn it now: an earlier step teaches it.`
+- `forever/professions/engineering`: `{skill:202} recipes at 100`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:8334} (from 100).`
+- `forever/professions/engineering`: `{item:6712} to 125`
+- `forever/professions/engineering`: `{item:6712} is orange at 100 (yellow 115, green 122, grey 130): about 31 crafts to 125. Each takes 1 {item:2841}, 2 {spell:3922} and 1 {item:2880}. Make the 29 {spell:3922} first. Use the 33 {spell:3922} you made earlier; the counts above leave them out. Practice Locks sell to rogues, or open them yourself. Needs an anvil nearby. If you got here without learning {spell:3922}, learn it now: an earlier step teaches it.`
+- `forever/professions/engineering`: `{skill:202} recipes at 125`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:3945} (from 125).`
+- `forever/professions/engineering`: `{spell:3945} to 140`
+- `forever/professions/engineering`: `{spell:3945} is yellow at 125 (yellow 125, green 135, grey 145): about 27 crafts to 140. Each takes 1 {item:2838}. One {item:2838} a craft (Iron Deposits). Keep some: Iron Grenades take one each.`
+- `forever/professions/engineering`: `{skill:202} recipes at 140`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:3973} (from 90) and {spell:3950} (from 140).`
+- `forever/professions/engineering`: `{spell:3950} to 150`
+- `forever/professions/engineering`: `{spell:3950} is yellow at 140 (yellow 140, green 165, grey 190): about 10 crafts to 150. Each takes 2 {item:4377}, 3 {item:2841} and 1 {spell:3973} and makes 3. Make the 10 {spell:3973} (2 crafts) first. Use the 20 {item:4377} you made earlier; the counts above leave them out. The trainer teaches it, and it is the cheapest way through these points in the data. Needs an anvil nearby. {skill:202} 150 is a Legacy System milestone.`
+- `forever/professions/engineering`: `Expert {skill:202}` → maybe `Train Expert {skill:202}`
+- `forever/professions/engineering`: `Expert raises the cap from 150 to 225 for 50s (Classic's price; Forever's is not in the data); it needs {skill:202} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:5174} ({zone:1455}); Horde {npc:11017} ({zone:1454}). The arrow picks the nearest of your faction. Learn now: {spell:9271} (from 150) and {spell:3953} (from 145). 150-225 takes about 31s of vendor goods, plus 19 {item:2319}, 19 {item:2592}, 31 {item:2836}, 74 {item:2838}, 100 {item:2841}, 6 {item:2842}, 81 {item:3575}, 19 {item:3860} and 62 {item:7912} to gather or buy.`
+- `forever/professions/engineering`: `{skill:202} 150-225: vendor goods`
+- `forever/professions/engineering`: `Buy the whole bracket's share in one go: 31 {item:6530} (31s); about 31s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:5494} and {npc:1286}).`
+- `forever/professions/engineering`: `{skill:202} 150-225: Auction House`
+- `forever/professions/engineering`: `What 150-225 takes that the Auction House sells: 19 {item:2319}, 19 {item:2592}, 31 {item:2836}, 74 {item:2838}, 100 {item:2841}, 6 {item:2842}, 81 {item:3575}, 19 {item:3860} and 62 {item:7912}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/engineering`: `{item:2319} (Alliance)`
+- `forever/professions/engineering`: `19 {item:2319} for {spell:3953}: {skill:393}: beasts of level 18-30. Skin {npc:2248}, {npc:2356}, {npc:2385}, {npc:2351}, Snapjaw, {npc:2384} and {npc:2354} here (level 18-30); the {skill:393} guide routes this.`
+- `forever/professions/engineering`: `{item:2319} (Horde)`
+- `forever/professions/engineering`: `19 {item:2319} for {spell:3953}: {skill:393}: beasts of level 18-30. Skin {npc:3809}, {npc:3810}, {npc:3818}, {npc:3823}, {npc:3811} and {npc:3817} here (level 18-30); the {skill:393} guide routes this.`
+- `forever/professions/engineering`: `19 {item:2592} for {spell:3953}: humanoids of level 15-30 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/engineering`: `{item:2836} (Alliance)`
+- `forever/professions/engineering`: `31 {item:2836} for {item:6533}: {skill:186}: {object:1732} (skill 65) in {zone:1432} (10-20), {zone:1440} (18-30) and {zone:1424} (20-30). The densest cluster of {object:1732} in {zone:1432} is marked.`
+- `forever/professions/engineering`: `{item:2836} (Horde)`
+- `forever/professions/engineering`: `31 {item:2836} for {item:6533}: {skill:186}: {object:1732} (skill 65) in {zone:1413} (10-25), {zone:1440} (18-30) and {zone:1424} (20-30). The densest cluster of {object:1732} in {zone:1413} is marked.`
+- `forever/professions/engineering`: `{item:2838} (Alliance)`
+- `forever/professions/engineering`: `74 {item:2838} for {spell:3967}: {skill:186}: {object:1735} (skill 125) in {zone:1417} (30-40), {zone:1434} (30-45) and {zone:1443} (30-40). The densest cluster of {object:1735} in {zone:1417} is marked.`
+- `forever/professions/engineering`: `{item:2838} (Horde)`
+- `forever/professions/engineering`: `74 {item:2838} for {spell:3967}: {skill:186}: {object:1735} (skill 125) in {zone:1441} (25-35), {zone:1417} (30-40) and {zone:1434} (30-45). The densest cluster of {object:1735} in {zone:1441} is marked.`
+- `forever/professions/engineering`: `100 {item:2841} for {item:6533} and {spell:3953}: {skill:186}: smelt {item:2840} and {item:3576}.`
+- `forever/professions/engineering`: `6 {item:2842} for {spell:3967}: {skill:186}: smelt {item:2775}.`
+- `forever/professions/engineering`: `81 {item:3575} for {spell:3967}: {skill:186}: smelt {item:2772}.`
+- `forever/professions/engineering`: `19 {item:3860} for {item:10512}: {skill:186}: smelt {item:3858}.`
+- `forever/professions/engineering`: `{item:7912} (Alliance)`
+- `forever/professions/engineering`: `62 {item:7912} for {item:10505}: {skill:186}: {object:2040} (skill 175) in {zone:1434} (30-45), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1434} is marked.`
+- `forever/professions/engineering`: `{item:7912} (Horde)`
+- `forever/professions/engineering`: `62 {item:7912} for {item:10505}: {skill:186}: {object:2040} (skill 175) in {zone:1443} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1443} is marked.`
+- `forever/professions/engineering`: `{item:6533} to 166`
+- `forever/professions/engineering`: `{item:6533} is yellow at 150 (yellow 150, green 160, grey 170): about 31 crafts to 166. Each takes 2 {item:2841}, 1 {item:6530} and 1 {spell:3929} and makes 3. Make the 31 {spell:3929} first. {item:6530} come from trade and fishing suppliers; the attractors sell to fishermen. If you got here without learning {spell:3929}, learn it now: an earlier step teaches it.`
+- `forever/professions/engineering`: `{spell:3953} to 175`
+- `forever/professions/engineering`: `{spell:3953} is yellow at 166 (yellow 145, green 170, grey 195): about 19 crafts to 175. Each takes 2 {item:2841}, 1 {item:2319} and 1 {item:2592}. Bronze Frameworks are parts for later gadgets; the extras sell to vendors.`
+- `forever/professions/engineering`: `{skill:202} recipes at 175`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:12585} (from 175).`
+- `forever/professions/engineering`: `{item:10505} to 191`
+- `forever/professions/engineering`: `{item:10505} is yellow at 175 (yellow 175, green 185, grey 195): about 31 crafts to 191. Each takes 2 {item:7912}. Two {item:7912} a craft (Mithril Deposits). Make plenty: the triggers, slugs and Gyro-Shot all use it.`
+- `forever/professions/engineering`: `{skill:202} recipes at 191`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:3967} (from 190).`
+- `forever/professions/engineering`: `{spell:3967} to 210`
+- `forever/professions/engineering`: `{spell:3967} is yellow at 191 (yellow 190, green 210, grey 230): about 27 crafts to 210. Each takes 3 {item:3575}, 3 {spell:3945} and 1 {spell:3973} and makes 2. Make the 74 {spell:3945} and 30 {spell:3973} (6 crafts) first. Use the 7 {spell:3945} you made earlier; the counts above leave them out. A {item:2842} makes five Silver Contacts (grey by now: no points, but no trip to a vendor either); the {spell:3945} comes from {item:2838}. Each craft makes two bombs. Specialisation (optional): at 200 and character level 30, {npc:5174} ({zone:1455}), {npc:5518} ({zone:1453}), {npc:4586} ({zone:1458}) or Tinkerwiz ({area:392}) sends you to {spell:20220} ({npc:7944}, {zone:1455}, or {npc:7406}, {area:35}: 6 Mithril Tubes, an {item:4407} and 2 Advanced Target Dummies) or Goblin Engineering ({npc:8126}, {area:976}: 20 Big Iron Bombs, 20 {item:10507} and 5 {npc:2675}). The {item:4407} schematic now binds when picked up, but the quest takes a scope someone else made. The membership card lasts 14 days of play; renewing it costs 2g. You can take only one; neither is needed for 300, and the beta never tested them (it stopped at level 30). Needs an anvil nearby. If you got here without learning {spell:3945} and {spell:3973}, learn them now: an earlier step teaches them.`
+- `forever/professions/engineering`: `{skill:202} recipes at 210`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:12596} (from 210).`
+- `forever/professions/engineering`: `{item:10512} to 225`
+- `forever/professions/engineering`: `{item:10512} is yellow at 210 (yellow 210, green 230, grey 250): about 19 crafts to 225. Each takes 1 {item:3860} and 1 {item:10505} and makes 200. Use the 19 {item:10505} you made earlier; the counts above leave them out. One {item:3860} and one {item:10505} a craft; hunters buy the slugs. Needs an anvil nearby. {skill:202} 225 is a Legacy System milestone.`
+- `forever/professions/engineering`: `Artisan {skill:202}` → maybe `Train Artisan {skill:202}`
+- `forever/professions/engineering`: `Artisan raises the cap from 225 to 300 for 4g 50s (Classic's price; Forever's is not in the data); it needs {skill:202} 200 and character level 35, so you can take it on any visit from 200. Only a few trainers teach it: Alliance {npc:8736} ({zone:1446}); Horde {npc:8736} ({zone:1446}). The arrow picks the nearest of your faction. 225-300 takes about 2g 80s of recipes, plus 118 {item:3860}, 212 {item:7912}, 156 {item:12359} and 24 {item:14047} to gather or buy.`
+- `forever/professions/engineering`: `{item:16042} teaches {item:15994} ({skill:202} 260) for 1g 20s. Sold by Alliance: {npc:5175} ({zone:1455}), limited stock; Horde: {npc:3413} ({zone:1454}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; the Auction House often has it too.`
+- `forever/professions/engineering`: `{item:16047} teaches {item:16000} ({skill:202} 275) for 1g 60s. Sold by {npc:260565} ({zone:2548}) and {npc:11185} ({zone:1452}), limited stock.`
+- `forever/professions/engineering`: `{skill:202} 225-300: Auction House`
+- `forever/professions/engineering`: `What 225-300 takes that the Auction House sells: 118 {item:3860}, 212 {item:7912}, 156 {item:12359} and 24 {item:14047}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/engineering`: `118 {item:3860} for {item:10512} and {item:10513}: {skill:186}: smelt {item:3858}.`
+- `forever/professions/engineering`: `212 {item:7912} for {item:10512} and {item:10513}: {skill:186}: {object:2040} (skill 175) in {zone:1425} (40-50), {zone:1444} (40-50) and {zone:1447} (45-55). The densest cluster of {object:2040} in {zone:1425} is marked.`
+- `forever/professions/engineering`: `212 {item:7912} for {item:10512} and {item:10513}: {skill:186}: {object:2040} (skill 175) in {zone:1443} (30-40), {zone:1425} (40-50) and {zone:1444} (40-50). The densest cluster of {object:2040} in {zone:1443} is marked.`
+- `forever/professions/engineering`: `156 {item:12359} for {item:15994} and {item:16000}: {skill:186}: smelt {item:10620}.`
+- `forever/professions/engineering`: `24 {item:14047} for {item:15994}: humanoids of level 45-60 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/engineering`: `{item:10512} to 245`
+- `forever/professions/engineering`: `{item:10512} is yellow at 225 (yellow 210, green 230, grey 250): about 62 crafts to 245. Each takes 1 {item:3860} and 1 {item:10505} and makes 200. Make the 50 {item:10505} first. Use the 12 {item:10505} you made earlier; the counts above leave them out. One {item:3860} and one {item:10505} a craft; hunters buy the slugs. Needs an anvil nearby. If you got here without learning {item:10505} and {item:10512}, learn them now: an earlier step teaches them.`
+- `forever/professions/engineering`: `{skill:202} recipes at 245`
+- `forever/professions/engineering`: `Back to an {skill:202} trainer: {spell:12621} (from 245).`
+- `forever/professions/engineering`: `{item:10513} to 265`
+- `forever/professions/engineering`: `{item:10513} is yellow at 245 (yellow 245, green 265, grey 285): about 28 crafts to 265. Each takes 2 {item:3860} and 2 {item:10505} and makes 200. Make the 56 {item:10505} first. Two Mithril Bars and two {item:10505} a craft. Needs an anvil nearby. If you got here without learning {item:10505}, learn it now: an earlier step teaches it.`
+- `forever/professions/engineering`: `{item:15994} to 287`
+- `forever/professions/engineering`: `{item:15994} is orange at 265 (yellow 280, green 290, grey 300): about 24 crafts to 287. Each takes 3 {item:12359} and 1 {item:14047}. Three Thorium Bars and a {item:14047} a craft; the widgets are parts for the later Thorium gadgets. Needs an anvil nearby.`
+- `forever/professions/engineering`: `from the recipe in your bags`
+- `forever/professions/engineering`: `{item:16000} to 300`
+- `forever/professions/engineering`: `{item:16000} is orange at 287 (yellow 295, green 305, grey 315): about 14 crafts to 300. Each takes 6 {item:12359}. The schematic binds when picked up; six Thorium Bars a craft. Needs an anvil nearby. {skill:202} 300 is a Legacy System milestone.`
+- `forever/professions/first-aid`: `Any {skill:129} trainer of your faction teaches Apprentice {skill:129} (any character level, 1s); the arrow picks the nearest. Forever teaches {item:118} with it: {item:2447}, {item:2678} and an {item:3371}, orange to 55. With {skill:182} it can replace the Linen Bandages below.`
+- `forever/professions/first-aid`: `{item:1251}: Auction House`
+- `forever/professions/first-aid`: `What {item:1251} takes that the Auction House sells: 41 {item:2589}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:1251}: cloth`
+- `forever/professions/first-aid`: `{item:2589} drops from humanoids of level 5-20: keep what you loot as you level, or take it from your bank.`
+- `forever/professions/first-aid`: `{item:1251} is orange from 1 (yellow at 30, green at 45, grey at 60): about 41 crafts to 40. Bandages need no fire: craft them anywhere. At 20 the trainer also teaches {item:279968} (1s; the Camping 101: {skill:129} quest at your starting area's camp teaches it free), Forever's camping item for {skill:129}: three Linen Bandages and a {item:159}; it gives a few points until 25.`
+- `forever/professions/first-aid`: `{item:2581}: Auction House`
+- `forever/professions/first-aid`: `What {item:2581} takes that the Auction House sells: 20 {item:2589}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:2581}: cloth`
+- `forever/professions/first-aid`: `{item:2581} is orange from 40 (yellow at 50, green at 75, grey at 100): about 10 crafts to 50. Bandages need no fire: craft them anywhere. Any {skill:129} trainer of your faction teaches it from skill 40 for 1s; the arrow picks the nearest.`
+- `forever/professions/first-aid`: `Journeyman {skill:129}` → maybe `Train Journeyman {skill:129}`
+- `forever/professions/first-aid`: `Journeyman {skill:129} raises the cap to 150; it needs skill 50 and no character level: the arrow picks the nearest {skill:129} trainer of your faction; training costs 5s.`
+- `forever/professions/first-aid`: `What {item:2581} takes that the Auction House sells: 92 {item:2589}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:2581} is yellow from 50 (yellow at 50, green at 75, grey at 100): about 46 crafts to 80. Bandages need no fire: craft them anywhere. If you got here without learning it, learn it now: any {skill:129} trainer of your faction teaches it for 1s; the arrow picks the nearest. Herbalists: {item:858} (from 55, 1s 50c; {item:2450}, two {item:2678} and an {item:3371}) is orange to 85.`
+- `forever/professions/first-aid`: `{spell:3277}: Auction House`
+- `forever/professions/first-aid`: `What {spell:3277} takes that the Auction House sells: 49 {item:2592}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{spell:3277}: cloth`
+- `forever/professions/first-aid`: `{item:2592} drops from humanoids of level 15-30: keep what you loot as you level, or take it from your bank.`
+- `forever/professions/first-aid`: `{spell:3277} is yellow from 80 (yellow at 80, green at 115, grey at 150): about 49 crafts to 115. Bandages need no fire: craft them anywhere. Any {skill:129} trainer of your faction teaches it from skill 80 for 2s 50c; the arrow picks the nearest. {item:6452} ({item:1475}, from spiders) is taught at 80 too: Rogues need it for {spell:9810}, and it sells.`
+- `forever/professions/first-aid`: `{spell:3278}: Auction House`
+- `forever/professions/first-aid`: `What {spell:3278} takes that the Auction House sells: 22 {item:2592}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{spell:3278}: cloth`
+- `forever/professions/first-aid`: `{spell:3278} is yellow from 115 (yellow at 115, green at 150, grey at 185): about 11 crafts to 125. Bandages need no fire: craft them anywhere. Any {skill:129} trainer of your faction teaches it from skill 115 for 10s; the arrow picks the nearest. Herbalists: {item:929} (from 110, 8s; {item:2453}, {item:2692} and a {item:3372}) is orange to 135.`
+- `forever/professions/first-aid`: `Expert {skill:129}`
+- `forever/professions/first-aid`: `Expert {skill:129} raises the cap to 225; it needs skill 125 and character level 20: it is a book, {item:16084} (1g); the arrow picks its nearest seller for your faction. Buy it and read it. The same vendor sells the Heavy Silk and {item:8544} manuals (22s and 50s): buy both now, you read them at 180 and 210.`
+- `forever/professions/first-aid`: `Buy and read {item:16084} (Expert {skill:129})`
+- `forever/professions/first-aid`: `What {spell:3278} takes that the Auction House sells: 76 {item:2592}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{spell:3278} is yellow from 125 (yellow at 115, green at 150, grey at 185): about 38 crafts to 150. Bandages need no fire: craft them anywhere. If you got here without learning it, learn it now: any {skill:129} trainer of your faction teaches it for 10s; the arrow picks the nearest.`
+- `forever/professions/first-aid`: `{item:6450}: Auction House`
+- `forever/professions/first-aid`: `What {item:6450} takes that the Auction House sells: 42 {item:4306}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:6450}: cloth`
+- `forever/professions/first-aid`: `{item:4306} drops from humanoids of level 25-45: keep what you loot as you level, or take it from your bank.`
+- `forever/professions/first-aid`: `{item:6450} is yellow from 150 (yellow at 150, green at 180, grey at 210): about 42 crafts to 180. Bandages need no fire: craft them anywhere. Any {skill:129} trainer of your faction teaches it from skill 150 for 50s; the arrow picks the nearest.`
+- `forever/professions/first-aid`: `{item:6451}: Auction House`
+- `forever/professions/first-aid`: `What {item:6451} takes that the Auction House sells: 84 {item:4306}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:6451}: cloth`
+- `forever/professions/first-aid`: `{item:6451} is yellow from 180 (yellow at 180, green at 210, grey at 240): about 42 crafts to 210. Bandages need no fire: craft them anywhere. Read the {item:16112} you bought with Expert {skill:129} to learn it; without one, the vendor who sold you the book sells it too.`
+- `forever/professions/first-aid`: `{item:8544}: Auction House`
+- `forever/professions/first-aid`: `What {item:8544} takes that the Auction House sells: 18 {item:4338}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:8544}: cloth`
+- `forever/professions/first-aid`: `{item:4338} drops from humanoids of level 35-50: keep what you loot as you level, or take it from your bank.`
+- `forever/professions/first-aid`: `{item:8544} is yellow from 210 (yellow at 210, green at 240, grey at 270): about 18 crafts to 225. Bandages need no fire: craft them anywhere. Read the {item:16113} you bought with Expert {skill:129} to learn it; without one, the vendor who sold you the book sells it too.`
+- `forever/professions/first-aid`: `Trauma`
+- `forever/professions/first-aid`: `Artisan {skill:129} comes from the {quest:6624} quest. It needs skill 225 and level 35; the {skill:129} trainer in {zone:1455} sends you to the doctor in Theramore. Bring the Mageweave (about 74) and {item:14047} (about 65) for 225-300 now: bandages need no fire, so you craft 225-300 beside the doctor, who teaches the Artisan bandages.`
+- `forever/professions/first-aid`: `Artisan {skill:129} comes from the {quest:6622} quest. It needs skill 225 and level 35; the {skill:129} trainer in {zone:1454} sends you to the doctor in {area:321}. Bring the Mageweave (about 74) and {item:14047} (about 65) for 225-300 now: bandages need no fire, so you craft 225-300 beside the doctor, who teaches the Artisan bandages.`
+- `forever/professions/first-aid`: `{quest:6624}: the doctor hands you Triage Bandages; use those, not your own. Fifteen wounded soldiers lie inside: bandage the critically injured first, then the badly injured, then the injured, before any die (show the health bars with Ctrl+V). Turn the quest in the moment fifteen are saved: the others keep dying, and too many deaths fail it even after it reads complete. If it fails, abandon it and take it again.`
+- `forever/professions/first-aid`: `Artisan {skill:129}`
+- `forever/professions/first-aid`: `{quest:6622}: the doctor hands you Triage Bandages; use those, not your own. Fifteen wounded soldiers lie on the floor inside: bandage the critically injured first, then the badly injured, then the injured, before any die (show the health bars with Ctrl+V). Turn the quest in the moment fifteen are saved: the others keep dying, and too many deaths fail it even after it reads complete. If it fails, abandon it and take it again.`
+- `forever/professions/first-aid`: `What {item:8544} takes that the Auction House sells: 24 {item:4338}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:8544} is yellow from 225 (yellow at 210, green at 240, grey at 270): about 24 crafts to 240. Bandages need no fire: craft them anywhere. If you got here without learning it, learn it now: read the {item:16113} (the vendor who sold you the Expert {skill:129} book sells it). {item:8544} turns green at 240: switch to Heavy Mageweave there, which costs less cloth than green Mageweave Bandages to 260.`
+- `forever/professions/first-aid`: `{spell:10841} (skill 240) is an Artisan recipe: only the {quest:6622} doctor teaches it ({npc:12939} in Theramore, {npc:12920} in {area:321}).`
+- `forever/professions/first-aid`: `{item:8545}: Auction House`
+- `forever/professions/first-aid`: `What {item:8545} takes that the Auction House sells: 50 {item:4338}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:8545}: cloth`
+- `forever/professions/first-aid`: `{item:8545} is yellow from 240 (yellow at 240, green at 270, grey at 300): about 25 crafts to 260. Bandages need no fire: craft them anywhere. If you got here without learning it, learn it now: only the {quest:6622} doctor teaches it ({npc:12939} in Theramore, {npc:12920} in {area:321}).`
+- `forever/professions/first-aid`: `{spell:18629} (skill 260) is an Artisan recipe: only the {quest:6622} doctor teaches it ({npc:12939} in Theramore, {npc:12920} in {area:321}).`
+- `forever/professions/first-aid`: `{item:14529}: Auction House`
+- `forever/professions/first-aid`: `What {item:14529} takes that the Auction House sells: 65 {item:14047}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/first-aid`: `{item:14529}: cloth`
+- `forever/professions/first-aid`: `{item:14047} drops from humanoids of level 45-60: keep what you loot as you level, or take it from your bank.`
+- `forever/professions/first-aid`: `{item:14529} is yellow from 260 (yellow at 260, green at 290, grey at 320): about 65 crafts to 300. Bandages need no fire: craft them anywhere. If you got here without learning it, learn it now: only the {quest:6622} doctor teaches it ({npc:12939} in Theramore, {npc:12920} in {area:321}). {item:14529} turns green at 290, yet to 300 it takes about the same {item:14047} as switching to {item:14530} (the doctor teaches it at 290): one recipe is enough.`
+- `forever/professions/fishing`: `Any {skill:356} trainer of your faction teaches Apprentice {skill:356} at any character level (1s); the arrow picks the nearest, and every starting area has one on its lake or shore. Buy a {item:6256} (23c) from a trade goods or fishing vendor and equip it (you can only fish with a pole in your hands), and two or three Shiny Baubles (+25, 50c each): a lure adds its bonus to your skill for ten minutes, so fewer fish get away at the start. If you sat at your starting area's campfire for The Great Outdoors, the camping guide there also offers Camping 101: {skill:356}, handed in to the fishing trainer it names at skill 20 for the {spell:1229745} recipe.`
+- `forever/professions/fishing`: `Fish until skill 50, about 50 catches: below 75 every catch raises the skill, so any of your faction's starting-area shores will do and the arrow leads to the nearest: {area:18} ({zone:1429}), {area:211} ({zone:1426}) and {area:702} ({zone:1438}), and for Skyborne also {area:16638} shore (Zephras Isle). Cast {skill:356} from your spellbook, click the bobber when it splashes. Keep the fish: they are your first {skill:185} ingredients. Fish get away at these shores below skill 25; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6325} for the {item:6291} of lakes and rivers ({skill:185} 1, 40c: {npc:66} ({zone:1429}), {npc:8508} ({zone:1426}), Nyoma ({zone:1438}) and {npc:257006} (Zephras Isle)); {item:6326} for the {item:6303} of the coast ({skill:185} 1, 40c: {npc:4305} ({zone:1436}), {npc:5162} ({zone:1455}), {npc:10118} ({zone:1438}) and {npc:257006} (Zephras Isle)).`
+- `forever/professions/fishing`: `Fish until skill 50, about 50 catches: below 75 every catch raises the skill, so any of your faction's starting-area shores will do and the arrow leads to the nearest: Sen'jin coast ({zone:1411}), {area:223} ({zone:1412}) and {area:162} ({zone:1420}), and for Skyborne also {area:16638} shore (Zephras Isle). Cast {skill:356} from your spellbook, click the bobber when it splashes. Keep the fish: they are your first {skill:185} ingredients. Fish get away at these shores below skill 25; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6325} for the {item:6291} of lakes and rivers ({skill:185} 1, 40c: {npc:5940} ({zone:1412}), {npc:3550} ({zone:1420}) and {npc:257006} (Zephras Isle)); {item:6326} for the {item:6303} of the coast ({skill:185} 1, 40c: {npc:5942} ({zone:1411}), {npc:3550} ({zone:1420}) and {npc:257006} (Zephras Isle)).`
+- `forever/professions/fishing`: `Journeyman {skill:356}` → maybe `Train Journeyman {skill:356}`
+- `forever/professions/fishing`: `Journeyman {skill:356} raises the cap to 150; it needs skill 50 and character level 10 (Forever's sniffed trainer lists ask for that level), and costs 5s. The arrow picks the nearest {skill:356} trainer of your faction. {spell:1229745}, Forever's camping item for {skill:356} (from skill 20, 1s or free from Camping 101: {skill:356}), is a {item:6291} in an {item:3371}: it gives no skill, but placed beside a campfire it gives everyone at the camp a buff for an hour.`
+- `forever/professions/fishing`: `Fish the pools and open water here until skill 125, about 120 catches: from 75 a catch raises the skill less often (about one in two by 100, one in three by 125). Pools (floating wreckage, schools of fish) also give extra loot. {item:6530} (+50 from skill 50, 1s each) are twice as strong as a {item:6529}. The {item:6365} (+5 from skill 10, 9s 1c) is in limited stock at fishing vendors: buy it when you see it. Fish get away here below skill 75; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6328} for the {item:6289} of lakes and rivers ({skill:185} 50, 4s: {npc:66} ({zone:1429}) or {npc:5162} ({zone:1455})); {item:6368} for the {item:6361} of the coast ({skill:185} 50, 4s: {npc:5494} ({zone:1453}) or {npc:4305} ({zone:1436})). {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `{zone:1436} coast`
+- `forever/professions/fishing`: `Fish the pools and open water here until skill 125, about 120 catches: from 75 a catch raises the skill less often (about one in two by 100, one in three by 125). Pools (floating wreckage, schools of fish) also give extra loot. {item:6530} (+50 from skill 50, 1s each) are twice as strong as a {item:6529}. The {item:6365} (+5 from skill 10, 9s 1c) is in limited stock at fishing vendors: buy it when you see it. Fish get away here below skill 75; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6328} for the {item:6289} of lakes and rivers ({skill:185} 50, 4s: {npc:1684} ({zone:1432}) or {npc:5162} ({zone:1455})); {item:6368} for the {item:6361} of the coast ({skill:185} 50, 4s: {npc:3178} ({zone:1437}) or {npc:260487} ({zone:2548})).`
+- `forever/professions/fishing`: `Fish the pools and open water here until skill 125, about 120 catches: from 75 a catch raises the skill less often (about one in two by 100, one in three by 125). Pools (floating wreckage, schools of fish) also give extra loot. {item:6530} (+50 from skill 50, 1s each) are twice as strong as a {item:6529}. The {item:6365} (+5 from skill 10, 9s 1c) is in limited stock at fishing vendors: buy it when you see it. Fish get away here below skill 75; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6328} for the {item:6289} of lakes and rivers ({skill:185} 50, 4s: Nyoma ({zone:1438})); {item:6368} for the {item:6361} of the coast ({skill:185} 50, 4s: {npc:4307} ({zone:1439}) or {npc:10118} ({zone:1438})). {item:12238} bites only here: eat it as it is. {npc:10216} ({zone:1439}) takes 6 for The Family and the {item:6256}, which gives the {item:12221}. {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `{zone:1439} coast`
+- `forever/professions/fishing`: `Fish the pools and open water here until skill 125, about 120 catches: from 75 a catch raises the skill less often (about one in two by 100, one in three by 125). Pools (floating wreckage, schools of fish) also give extra loot. {item:6530} (+50 from skill 50, 1s each) are twice as strong as a {item:6529}. The {item:6365} (+5 from skill 10, 9s 1c) is in limited stock at fishing vendors: buy it when you see it. Fish get away here below skill 75; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6328} for the {item:6289} of lakes and rivers ({skill:185} 50, 4s: {npc:5940} ({zone:1412}) or {npc:3027} ({zone:1456})); {item:6368} for the {item:6361} of the coast ({skill:185} 50, 4s: {npc:5942} ({zone:1411}) or {npc:3333} ({zone:1454})). {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `{zone:1413} oasis`
+- `forever/professions/fishing`: `Fish the pools and open water here until skill 125, about 120 catches: from 75 a catch raises the skill less often (about one in two by 100, one in three by 125). Pools (floating wreckage, schools of fish) also give extra loot. {item:6530} (+50 from skill 50, 1s each) are twice as strong as a {item:6529}. The {item:6365} (+5 from skill 10, 9s 1c) is in limited stock at fishing vendors: buy it when you see it. Fish get away here below skill 75; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6328} for the {item:6289} of lakes and rivers ({skill:185} 50, 4s: {npc:5748} ({zone:1421}) or {npc:4574} ({zone:1458})); {item:6368} for the {item:6361} of the coast ({skill:185} 50, 4s: {npc:4553} ({zone:1458}) or {npc:5748} ({zone:1421})). {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `Expert {skill:356}`
+- `forever/professions/fishing`: `Expert {skill:356} (cap 225) is a book, not a trainer rank: {npc:2626} sells {item:16083} (1g) on the lowest dock of {area:35}, at the south tip of {zone:1434}, to both factions. Buy it and read it; it needs skill 125 and level 20. At level 20 the safe way in is the boat from {area:392} in {zone:1413}, not the road through Stranglethorn. He also sells {item:6532} (+75 from skill 100, 2s 50c each), the lure for the rest of the way.`
+- `forever/professions/fishing`: `Buy and read {item:16083} (Expert {skill:356})`
+- `forever/professions/fishing`: `Fish the pools here until skill 225, about 500 catches: one in three raises the skill at 125, one in seven by 225, so this is the long stretch. Forever's second camping item, the {item:279965} (from skill 140), is a blueprint that drops from Gelihast in {area:2797}. Fish get away here below skill 150; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6330} for the {item:6308} of lakes and rivers ({skill:185} 100, 12s: {npc:2383} ({zone:1424}) or {npc:5494} ({zone:1453})); {item:6369} for the {item:6362} of the coast ({skill:185} 175, 22s: {npc:3178} ({zone:1437}) or {npc:5162} ({zone:1455})). {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `{zone:1437} coast`
+- `forever/professions/fishing`: `Fish the pools here until skill 225, about 500 catches: one in three raises the skill at 125, one in seven by 225, so this is the long stretch. Forever's second camping item, the {item:279965} (from skill 140), is a blueprint that drops from Gelihast in {area:2797}. Fish get away here below skill 150; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6369} for the {item:6362} of the coast ({skill:185} 175, 22s: {npc:4307} ({zone:1439})).`
+- `forever/professions/fishing`: `{zone:1440} waters`
+- `forever/professions/fishing`: `Fish the pools here until skill 225, about 500 catches: one in three raises the skill at 125, one in seven by 225, so this is the long stretch. Forever's second camping item, the {item:279965} (from skill 140), is a blueprint that drops from Gelihast in {area:2797}. Fish get away here below skill 150; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6330} for the {item:6308} of lakes and rivers ({skill:185} 100, 12s: {npc:3029} ({zone:1456}) or {npc:3027} ({zone:1456})); {item:6369} for the {item:6362} of the coast ({skill:185} 175, 22s: {npc:12962} ({zone:1440}) or Wulan ({zone:1443})).`
+- `forever/professions/fishing`: `Fish the pools here until skill 225, about 500 catches: one in three raises the skill at 125, one in seven by 225, so this is the long stretch. Forever's second camping item, the {item:279965} (from skill 140), is a blueprint that drops from Gelihast in {area:2797}. Fish get away here below skill 150; a lure on the pole adds to your skill for ten minutes and closes the gap. To cook what you catch: {item:6330} for the {item:6308} of lakes and rivers ({skill:185} 100, 12s: {npc:2397} ({zone:1424}) or {npc:4553} ({zone:1458})); {item:6369} for the {item:6362} of the coast ({skill:185} 175, 22s: {npc:4574} ({zone:1458})). {item:6358} from the schools here is no food: alchemists make {item:6370} from it ({skill:171} 80); keep it to sell or trade.`
+- `forever/professions/fishing`: `{area:287} coast`
+- `forever/professions/fishing`: `Artisan {skill:356} (cap 300) comes from {npc:12919} in {zone:1445}. The fishing trainer in {zone:1455} sends you to him; the quest needs skill 225 and level 35.`
+- `forever/professions/fishing`: `Artisan {skill:356} (cap 300) comes from {npc:12919} in {zone:1445}. The fishing trainer in {zone:1454} sends you to him; the quest needs skill 225 and level 35.`
+- `forever/professions/fishing`: `{npc:12919} fishes from the shore of a small island off the east coast, south of Theramore; swim over from the coast.`
+- `forever/professions/fishing`: `Fish along the coast of {zone:1443} ({area:598} in the north-west, or the shore west of {area:2408}) until you catch a {item:16968}: about one catch in five there brings it up, and it bites nowhere else. At skill 225 nothing gets away here.`
+- `forever/professions/fishing`: `Fish along the {area:2521} in {zone:1444} (south-east of {area:2577}) until you catch a {item:16967}: about one catch in five there brings it up, and it bites nowhere else. This water loses fish below skill 300: at 225 most get away, so put {item:6532} (+75) on the pole first.`
+- `forever/professions/fishing`: `Fish along {zone:1434}'s {area:301} (the west shore) until you catch a {item:16969}: about one catch in five there brings it up, and it bites nowhere else. At skill 225 nothing gets away here.`
+- `forever/professions/fishing`: `Fish along the {area:300} (the east shore of {zone:1435}) until you catch a {item:16970}: about one catch in five there brings it up, and it bites nowhere else. At skill 225 nothing gets away here.`
+- `forever/professions/fishing`: `Artisan {skill:356}` → maybe `Train Artisan {skill:356}`
+- `forever/professions/fishing`: `Fish the pools along the coast here (eels, snappers, wreckage) until skill 300, about 650 catches (one in seven raises the skill at 225, one in ten by 300). Harder water levels no faster: a catch counts the same anywhere. From skill 225 this water loses no fish, so no lure is needed. The {item:6533} (+100 from skill 100, 2s 50c) and {item:6532} are for harder water and rare fish, not for skill.`
+- `forever/professions/fishing`: `{area:35} coast`
+- `forever/professions/herbalism`: `Any {skill:182} trainer of your faction teaches Apprentice {skill:182} at any level (10c), and so does the Junior Herbalism Trainer in each starting area; the arrow picks the nearest. Turn on {spell:2383} (spellbook, General tab) so herbs show on the minimap. Forever's starting areas also have {object:656160} and {object:656161} (skill 1). The first-hour quest of each starting area (Rascally Rodents, Coldridge Valley Mail Delivery, The Woodland Protector, Galgar's {item:11584}, A Humble Task, Marla's Last Wish) offers {item:247841} as a reward: reading it gives 2 skill, up to 15. Trade goods vendors sell the {item:277113}, a four-slot bag for herbs (25c). If you sat at your starting area's campfire for The Great Outdoors, the camping guide there also offers Camping 101: {skill:182}: hand it in to the herbalism trainer it names once you reach skill 20, for the {spell:1229705} recipe.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange), {object:656160} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange, rare), {object:656160} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, orange), {item:765} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-15. Expect about 60 herbs for these 49 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange, rare), {object:656160} (1, orange, rare), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points.`
+- `forever/professions/herbalism`: `Journeyman {skill:182}` → maybe `Train Journeyman {skill:182}`
+- `forever/professions/herbalism`: `Journeyman {skill:182} raises the cap to 150; it needs skill 50 and no character level, and costs 5s: train it as soon as you reach 50. The arrow picks the nearest {skill:182} trainer of your faction. {spell:1229705}, Forever's camping item for {skill:182}, is taught from skill 20 (1s, or free from Camping 101: {skill:182}): a {item:2447} and a {item:765} each, it gives points until 25; placed beside a campfire it gives everyone at the camp a buff for an hour.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 10-20. Expect about 130 herbs for these 50 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 10-20. Expect about 140 herbs for these 50 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. A quest here needs {skill:182}: Root Samples (level 16, {npc:3446}). Zone level 10-25. Expect about 110 herbs for these 50 points.`
+- `forever/professions/herbalism`: `Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 10-20. Expect about 140 herbs for these 50 points.`
+- `forever/professions/herbalism`: `Pick every {item:2449} (15, green), {item:785} (50, green), {item:2450} (70, yellow), {item:2453} (100, orange) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 15-25. Expect about 60 herbs for these 25 points.`
+- `forever/professions/herbalism`: `Pick every {item:785} (50, green), {item:2450} (70, yellow), {item:2453} (100, orange), {object:1623} (from 115) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 15-27. Expect about 40 herbs for these 25 points.`
+- `forever/professions/herbalism`: `Pick every {item:765} (1, green, rare), {item:2449} (15, green, rare), {item:785} (50, green), {item:2450} (70, yellow), {item:3820} (85, orange), {item:2453} (100, orange), {object:1623} (from 115) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 20-30. Expect about 40 herbs for these 25 points.`
+- `forever/professions/herbalism`: `Expert {skill:182}` → maybe `Train Expert {skill:182}`
+- `forever/professions/herbalism`: `Expert {skill:182} raises the cap to 225; it needs skill 125 and no character level, and costs 50s: train it as soon as you reach 125. The arrow picks the nearest {skill:182} trainer of your faction.`
+- `forever/professions/herbalism`: `Pick every {item:3820} (85, yellow), {object:1623} (115, orange), {item:3356} (125, orange), {item:3357} (from 150) you pass and circle the waypoints until {skill:182} 160. {item:3820} grows underwater along the shore: watch your breath. Zone level 30-45. Expect about 70 herbs for these 35 points.`
+- `forever/professions/herbalism`: `Pick every {item:3820} (85, green), {item:3356} (125, yellow), {item:3357} (150, orange), {item:3818} (160, orange), {item:3821} (from 170) you pass and circle the waypoints until {skill:182} 185. {item:3820} grows underwater along the shore: watch your breath. Zone level 35-45. Expect about 40 herbs for these 25 points.`
+- `forever/professions/herbalism`: `Pick every {item:3356} (125, green), {item:3357} (150, yellow), {item:3818} (160, yellow), {item:3821} (170, orange), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 200. Zone level 35-45. Expect about 20 herbs for these 15 points.`
+- `forever/professions/herbalism`: `Artisan {skill:182}` → maybe `Train Artisan {skill:182}`
+- `forever/professions/herbalism`: `Artisan {skill:182} raises the cap to 300; it needs skill 200 and no character level, and costs 5g: train it as soon as you reach 200. The arrow picks the nearest {skill:182} trainer of your faction.`
+- `forever/professions/herbalism`: `{item:3821} & {object:2043}: {zone:1435} (200-210) cont.`
+- `forever/professions/herbalism`: `Pick every {item:3356} (125, green), {item:3357} (150, green), {item:3818} (160, yellow), {item:3821} (170, yellow), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 210. Zone level 35-45. Expect about 20 herbs for these 10 points.`
+- `forever/professions/herbalism`: `Pick every {object:1623} (115, green, rare), {item:3357} (150, green), {item:3818} (160, green, rare), {item:3821} (170, yellow), {object:2043} (185, yellow), {item:8831} (210, orange) you pass and circle the waypoints until {skill:182} 230. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 30 herbs for these 20 points.`
+- `forever/professions/herbalism`: `Pick every {item:3357} (150, green, rare), {item:3818} (160, green, rare), {item:3821} (170, green), {object:2043} (185, yellow, rare), {item:8831} (210, orange), {item:8838} (230, orange), {item:8845} (from 245) you pass and circle the waypoints until {skill:182} 260. {item:8845} grows in caves and dark hollows: look inside as well. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 50 herbs for these 30 points.`
+- `forever/professions/herbalism`: `Pick every {item:3821} (170, green), {object:2043} (185, green, rare), {item:8831} (210, green), {item:8838} (230, yellow), {item:8845} (245, orange), {item:13464} (260, orange) you pass and circle the waypoints until {skill:182} 285. {item:8845} grows in caves and dark hollows: look inside as well. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 70 herbs for these 25 points.`
+- `forever/professions/herbalism`: `Pick every {item:8836} (220, green), {item:8838} (230, green), {item:8846} (250, yellow), {item:13464} (260, yellow), {item:13463} (270, orange), {item:13465} (280, orange), {item:13466} (285, orange) you pass and circle the waypoints until {skill:182} 300. {item:8846} grows near demon and satyr camps: pull carefully. Quests here that need {skill:182}: Salve via Gathering (level 55, {npc:9528}; Alliance), Salve via Gathering (level 55, {npc:9529}; Horde). Zone level 48-55. Expect about 20 herbs for these 15 points.`
+- `forever/professions/leatherworking`: `Apprentice {skill:165} lets you craft up to 75 for 10c, at any character level. Not every {skill:165} trainer teaches it: Alliance {npc:1632} ({zone:1429}), {npc:11083} ({zone:1457}), {npc:252376} ({zone:2521}), {npc:1466} ({zone:1455}), {npc:251993} ({zone:2521}), {npc:3605} ({zone:1438}) and {npc:11096} ({zone:1453}); Horde {npc:3069} ({zone:1412}), {npc:223} ({zone:1458}), {npc:252376} ({zone:2521}), {npc:251993} ({zone:2521}), {npc:5811} ({zone:1454}), {npc:3008} ({zone:1456}) and {npc:3549} ({zone:1420}). The arrow picks the nearest of your faction. Pair it with {skill:393}: {item:2318} comes from the beasts of every starting zone. {item:2320} and Salt are sold by leatherworking and trade supplies vendors. 1-75 takes about 1s 50c of recipes and 5s of vendor goods, plus 349 {item:2318} to gather or buy.`
+- `forever/professions/leatherworking`: `{skill:165} 1-75: vendor goods`
+- `forever/professions/leatherworking`: `Buy the whole bracket's share in one go: 50 {item:2320} (5s); about 5s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, {npc:3367} and {npc:5817}).`
+- `forever/professions/leatherworking`: `{skill:165} 1-75: Auction House`
+- `forever/professions/leatherworking`: `What 1-75 takes that the Auction House sells: 349 {item:2318}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:1922}, Prowler, {npc:524}, {npc:113} and {npc:822} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:1125}, {npc:1127}, {npc:1196}, {npc:1199}, {npc:1126}, {npc:1689}, {npc:1201}, {npc:1138}, {npc:1131} and {npc:1128} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:2033}, Nightsaber and {npc:2043} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin Cloudrunner, Galestrider, {npc:250928}, {npc:251284}, {npc:251291}, {npc:251707}, Prideclaw, {npc:256092}, {npc:253282}, Vuldren, {npc:250874} and {npc:254588} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:3126}, {npc:3123}, {npc:3122}, {npc:3125}, {npc:3099}, {npc:3110}, {npc:3121}, {npc:3100}, {npc:3130} and {npc:3127} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:2956}, {npc:2957}, {npc:3035}, {npc:3566}, {npc:2972}, {npc:2959}, {npc:2958} and {npc:2960} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `349 {item:2318} for {spell:2152}, {spell:3756} and {spell:3763} (210 of them for 75-150: pick them all now): {skill:393}: beasts of level 5-20. Skin {npc:1548}, {npc:1547}, {npc:1553}, {npc:1549} and {npc:1554} here (level 5-20); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{spell:2152} to 51`
+- `forever/professions/leatherworking`: `{spell:2152} is orange at 1 (yellow 30, green 45, grey 60): about 64 crafts to 51. Each takes 1 {item:2318}. One {item:2318} a craft; the kits sell to vendors.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 51`
+- `forever/professions/leatherworking`: `Back to a {skill:165} trainer: {spell:3756} (from 40, 1s 50c). Also learn {spell:1229432} (1s): Forever's {skill:165} camp item, 5 {item:2318}, placed at a campsite beside a campfire. The Camping 101: {skill:165} quest from your starting area's camping guide (after The Great Outdoors) sends you to a leatherworking trainer who teaches it free.`
+- `forever/professions/leatherworking`: `{spell:3756} to 75`
+- `forever/professions/leatherworking`: `{spell:3756} is orange at 51 (yellow 70, green 85, grey 100): about 25 crafts to 75. Each takes 3 {item:2318} and 2 {item:2320}. Forever teaches {spell:3756} from 40.`
+- `forever/professions/leatherworking`: `Journeyman {skill:165}` → maybe `Train Journeyman {skill:165}`
+- `forever/professions/leatherworking`: `Journeyman raises the cap from 75 to 150 for 5s; it needs {skill:165} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:165} trainer teaches it: Alliance {npc:3967} ({zone:1440}), {npc:252376} ({zone:2521}), {npc:11081} ({zone:1457}), {npc:5127} ({zone:1455}) and {npc:5564} ({zone:1453}); Horde {npc:4588} ({zone:1458}), {npc:1385} ({zone:1434}), {npc:252376} ({zone:2521}), {npc:3365} ({zone:1454}), {npc:3703} ({zone:1413}), {npc:8153} ({zone:1443}) and {npc:11084} ({zone:1456}). The arrow picks the nearest of your faction. Learn now: {spell:3763} (from 55, 3s). 75-150 takes about 15s 50c of recipes and 57s of vendor goods, plus 144 {item:2319}, 24 {item:2457} and 321 {item:4234} to gather or buy.`
+- `forever/professions/leatherworking`: `{skill:165} 75-150: vendor goods`
+- `forever/professions/leatherworking`: `Buy the whole bracket's share in one go: 70 {item:2320} (7s) and 50 {item:2321} (50s); about 57s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, {npc:3367} and {npc:5817}).`
+- `forever/professions/leatherworking`: `{skill:165} 75-150: Auction House`
+- `forever/professions/leatherworking`: `What 75-150 takes that the Auction House sells: 144 {item:2319}, 24 {item:2457} and 321 {item:4234}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/leatherworking`: `144 {item:2319} for {item:7285}: {skill:393}: beasts of level 18-30. Skin {npc:2248}, {npc:2356}, {npc:2385}, {npc:2351}, Snapjaw, {npc:2384} and {npc:2354} here (level 18-30); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `144 {item:2319} for {item:7285}: {skill:393}: beasts of level 18-30. Skin {npc:3823} and {npc:2071} here (level 18-30); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `144 {item:2319} for {item:7285}: {skill:393}: beasts of level 18-30. Skin {npc:3236} and Thunderhead here (level 18-30); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `24 {item:2457} for {item:7285}: {skill:171}: {item:2457}.`
+- `forever/professions/leatherworking`: `321 {item:4234} for {spell:3780}, {item:5964} and {item:5966} (191 of them for 150-225: pick them all now): {skill:393}: beasts of level 28-40. Skin {npc:2248}, {npc:2249}, {npc:2251}, {npc:2407}, {npc:2406}, {npc:2250} and Snapjaw here (level 28-40); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `321 {item:4234} for {spell:3780}, {item:5964} and {item:5966} (191 of them for 150-225: pick them all now): {skill:393}: beasts of level 28-40. Skin {npc:4107}, {npc:4147}, {npc:4140}, {npc:4139}, {npc:4143} and {npc:4142} here (level 28-40); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{spell:3763} to 102`
+- `forever/professions/leatherworking`: `{spell:3763} is orange at 75 (yellow 85, green 100, grey 115): about 35 crafts to 102. Each takes 6 {item:2318} and 2 {item:2320}. Forever teaches {spell:3763} from 55.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 102`
+- `forever/professions/leatherworking`: `Back to a {skill:165} trainer: {spell:9074} (from 95, 5s).`
+- `forever/professions/leatherworking`: `{item:7285} to 125`
+- `forever/professions/leatherworking`: `{item:7285} is orange at 102 (yellow 120, green 132, grey 145): about 24 crafts to 125. Each takes 1 {item:2457}, 6 {item:2319} and 1 {item:2321}. Each takes an {item:2457}: an alchemist makes it from a {item:2452} and a {item:765}, and the Auction House has it cheap. With no elixirs, take {spell:3763} on to 105 and {item:2316} (from 85: 8 {item:2319}, a {item:4340} and a {item:2321}) to 125: about 28 cloaks, 224 {item:2319} in all.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 125`
+- `forever/professions/leatherworking`: `Back to a {skill:165} trainer: {spell:3780} (from 125, 7s 50c).`
+- `forever/professions/leatherworking`: `{spell:3780} to 150`
+- `forever/professions/leatherworking`: `{spell:3780} is orange at 125 (yellow 145, green 155, grey 165): about 26 crafts to 150. Each takes 5 {item:4234} and 1 {item:2321}. Five {item:4234} a craft (beasts of level 28-40); the kits sell to vendors. {skill:165} 150 is a Legacy System milestone.`
+- `forever/professions/leatherworking`: `{skill:165} 150-225: vendor goods`
+- `forever/professions/leatherworking`: `Buy the whole bracket's share in one go: 29 {item:2321} (29s), 66 Salt (33s) and 145 {item:4291} (7g 25s); about 7g 87s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, {npc:3367} and {npc:5817}).`
+- `forever/professions/leatherworking`: `{skill:165} 150-225: Auction House`
+- `forever/professions/leatherworking`: `What 150-225 takes that the Auction House sells: 22 {item:4235} and 373 {item:4304}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/leatherworking`: `{item:4235} (Alliance)`
+- `forever/professions/leatherworking`: `22 {item:4235} for {item:5964} and {item:5966}: {skill:393}: beasts of level 28-40. Skin {npc:2248}, {npc:2249}, {npc:2251}, {npc:2407}, {npc:2406}, {npc:2250} and Snapjaw here (level 28-40); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{item:4235} (Horde)`
+- `forever/professions/leatherworking`: `22 {item:4235} for {item:5964} and {item:5966}: {skill:393}: beasts of level 28-40. Skin {npc:4107}, {npc:4147}, {npc:4140}, {npc:4139}, {npc:4143} and {npc:4142} here (level 28-40); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{item:4304} (Alliance)`
+- `forever/professions/leatherworking`: `373 {item:4304} for {item:8176} and {item:8193}: {skill:393}: beasts of level 38-50. Skin {npc:2729}, {npc:2730}, {npc:2732} and {npc:2734} here (level 38-50); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{item:4304} (Horde)`
+- `forever/professions/leatherworking`: `373 {item:4304} for {item:8176} and {item:8193}: {skill:393}: beasts of level 38-50. Skin {npc:5292}, {npc:5300}, {npc:5304}, {npc:5272}, {npc:5260}, {npc:5262}, {npc:5268}, {npc:5274}, {npc:5287}, {npc:5286} and {npc:5296} here (level 38-50); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `Expert {skill:165}` → maybe `Train Expert {skill:165}`
+- `forever/professions/leatherworking`: `Expert raises the cap from 150 to 225; it needs {skill:165} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:4212} ({zone:1457}); Horde {npc:3007} ({zone:1456}). The arrow picks the nearest of your faction. Learn now: {spell:3818} (from 125, 5s) and {spell:7151} (from 150). 150-225 takes about 5s of recipes and 7g 87s of vendor goods, plus 22 {item:4235} and 373 {item:4304} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {item:5966} (from 165) and {item:8176} (from 180), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 3. {item:8193} (from 210) takes a second trip, to other trainers (below).`
+- `forever/professions/leatherworking`: `{spell:3780} to 158`
+- `forever/professions/leatherworking`: `{spell:3780} is yellow at 150 (yellow 145, green 155, grey 165): about 15 crafts to 158. Each takes 5 {item:4234} and 1 {item:2321}. Five {item:4234} a craft (beasts of level 28-40); the kits sell to vendors. If you got here without learning {spell:3780}, learn it now: an earlier step teaches it.`
+- `forever/professions/leatherworking`: `{item:5964} to 165`
+- `forever/professions/leatherworking`: `{item:5964} is orange at 158 (yellow 170, green 180, grey 190): about 7 crafts to 165, a point every craft. Each takes 8 {item:4234}, 1 {spell:3818} and 2 {item:2321}. Make the 7 {spell:3818} first. The trainer teaches it, and it is the cheapest way through these points in the data.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 165`
+- `forever/professions/leatherworking`: `Still at the Expert trainer: {spell:7156} (from 165).`
+- `forever/professions/leatherworking`: `{item:5966} to 180`
+- `forever/professions/leatherworking`: `{item:5966} is orange at 165 (yellow 185, green 195, grey 205): about 15 crafts to 180, a point every craft. Each takes 4 {item:4234}, 1 {spell:3818} and 1 {item:4291}. Make the 15 {spell:3818} first. The trainer teaches it, and it is the cheapest way through these points in the data.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 180`
+- `forever/professions/leatherworking`: `Still at the Expert trainer: {spell:10507} (from 180).`
+- `forever/professions/leatherworking`: `{item:8176} to 213`
+- `forever/professions/leatherworking`: `{item:8176} is orange at 180 (yellow 200, green 210, grey 220): about 41 crafts to 213. Each takes 5 {item:4304} and 2 {item:4291}. The trainer teaches it, and it is the cheapest way through these points in the data.`
+- `forever/professions/leatherworking`: `{skill:165} recipes at 213`
+- `forever/professions/leatherworking`: `{spell:10548} (from 210) is taught only by the Artisan trainers: Alliance {npc:11097} ({zone:1425}); Horde {npc:11098} ({zone:1444}). You can train Artisan there now if you are level 35 (it needs {skill:165} 200), which saves the trip at 225.`
+- `forever/professions/leatherworking`: `{item:8193} to 225`
+- `forever/professions/leatherworking`: `{item:8193} is orange at 213 (yellow 225, green 235, grey 245): about 12 crafts to 225, a point every craft. Each takes 14 {item:4304} and 4 {item:4291}. The trainer teaches it, and it is the cheapest way through these points in the data. {skill:165} 225 is a Legacy System milestone.`
+- `forever/professions/leatherworking`: `Artisan {skill:165}` → maybe `Train Artisan {skill:165}`
+- `forever/professions/leatherworking`: `Artisan raises the cap from 225 to 300; it needs {skill:165} 200 and character level 35, so you can take it on any visit from 200. Only a few trainers teach it: Alliance {npc:11097} ({zone:1425}); Horde {npc:11098} ({zone:1444}). The arrow picks the nearest of your faction. Learn now: {spell:19058} (from 225). 225-300 takes about 3g 40s of recipes and 44g 90s of vendor goods, plus 1029 {item:8170} and 430 {item:14047} to gather or buy.`
+- `forever/professions/leatherworking`: `{skill:165} 225-300: vendor goods`
+- `forever/professions/leatherworking`: `Buy the whole bracket's share in one go: 39 {item:2325} (3g 90s) and 82 {item:14341} (41g); about 44g 90s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, {npc:3367} and {npc:5817}).`
+- `forever/professions/leatherworking`: `{item:15725} teaches {item:15083} ({skill:165} 235) for 1g 20s. Sold by Alliance: {npc:12942} ({zone:1422}), limited stock; Horde: {npc:12943} ({zone:1422}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; it binds when picked up, so the Auction House never has it.`
+- `forever/professions/leatherworking`: `{item:15756} teaches {item:15094} ({skill:165} 265) for 2g 20s. Sold by {npc:12941} ({zone:1423}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; it binds when picked up, so the Auction House never has it.`
+- `forever/professions/leatherworking`: `{skill:165} 225-300: Auction House`
+- `forever/professions/leatherworking`: `What 225-300 takes that the Auction House sells: 1029 {item:8170} and 430 {item:14047}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/leatherworking`: `{item:8170} (Alliance)`
+- `forever/professions/leatherworking`: `1029 {item:8170} for {item:15564}, {item:15083} and {item:15094}: {skill:393}: beasts of level 48-60. Skin {npc:8598}, Plaguehound and {npc:8596} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `{item:8170} (Horde)`
+- `forever/professions/leatherworking`: `1029 {item:8170} for {item:15564}, {item:15083} and {item:15094}: {skill:393}: beasts of level 48-60. Skin {npc:6369}, {npc:8760}, {npc:6380}, {npc:6379}, {npc:6378} and {npc:6377} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/leatherworking`: `430 {item:14047} for {item:15094}: humanoids of level 45-60 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/leatherworking`: `{item:15564} to 239`
+- `forever/professions/leatherworking`: `{item:15564} is yellow at 225 (yellow 225, green 235, grey 245): about 23 crafts to 239. Each takes 5 {item:8170}. Five {item:8170} a craft. Specialisation (optional): at 225 and character level 40. Dragonscale: {npc:7866} ({zone:1447}) or {npc:7867} ({zone:1418}) wants 2 Tough Scorpid Breastplates, 2 {item:8204} (patterns drop from the Wastewander bandits in {zone:1446}) and 10 {item:8165}. Elemental: {npc:7868} ({zone:1427}) or {npc:7869} ({zone:1417}) wants 2 each of {item:7077}, {item:7079}, {item:7075} and {item:7081}. Tribal (from 235): {npc:7870} ({zone:1444}) or {npc:7871} ({zone:1434}) wants a {item:8211} and Helmet, after the Wild Leather quests from {npc:7852} or {npc:7854} in {zone:1444}. On Forever the specialisation patterns need a {item:279941}. You can take only one; none is needed for 300, and the beta never tested them (it stopped at level 30).`
+- `forever/professions/leatherworking`: `{item:15083} to 269`
+- `forever/professions/leatherworking`: `{item:15083} is orange at 239 (yellow 255, green 265, grey 275): about 39 crafts to 269. Each takes 8 {item:8170}, 1 {item:2325} and 1 {item:14341}. Eight {item:8170} a craft; {item:2325} and {item:14341} from leatherworking or tailoring vendors.`
+- `forever/professions/leatherworking`: `from the recipe in your bags`
+- `forever/professions/leatherworking`: `{item:15094} to 300`
+- `forever/professions/leatherworking`: `{item:15094} is orange at 269 (yellow 285, green 295, grey 305): about 43 crafts to 300. Each takes 14 {item:8170}, 10 {item:14047} and 1 {item:14341}. 14 {item:8170} and 10 {item:14047} a craft: the dearest stretch. {skill:165} 300 is a Legacy System milestone.`
+- `forever/professions/mining`: `Any {skill:186} trainer of your faction teaches Apprentice {skill:186} at any level (10c), and so does the Junior Mining Trainer in each starting area; the arrow picks the nearest. Buy a {item:2901} from a trade goods or general vendor: keep it in your bags, you cannot mine without it. Turn on {spell:2580} (spellbook, General tab) so veins show on the minimap. Forever's starting areas also have Poor Copper Veins ({item:2770} and {item:2835}, from skill 1). The first-hour quest of each starting area (Rascally Rodents, Coldridge Valley Mail Delivery, The Woodland Protector, Galgar's {item:11584}, A Humble Task, Marla's Last Wish) offers {item:247840} as a reward: reading it gives 2 skill, up to 15. Trade goods vendors and the junior trainers sell the {item:277115}, a four-slot bag for ore and stone (25c). If you sat at your starting area's campfire for The Great Outdoors, the camping guide there also offers Camping 101: {skill:186}: hand it in to the mining trainer it names once you reach skill 20, for the {spell:1230161} recipe.`
+- `forever/professions/mining`: `Copper: {zone:1429} (1-50)`
+- `forever/professions/mining`: `Mine every Copper (1, orange), Poor Copper (1, orange) node you pass and circle the waypoints until {skill:186} 50. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 60 nodes for these 49 points.`
+- `forever/professions/mining`: `Copper`
+- `forever/professions/mining`: `Poor Copper`
+- `forever/professions/mining`: `Copper, Poor Copper`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1426} (1-50)`
+- `forever/professions/mining`: `Mine every {object:656332} (1, orange), {object:656333} (1, orange) node you pass and circle the waypoints until {skill:186} 50. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 60 nodes for these 49 points.`
+- `forever/professions/mining`: `Copper: {zone:2521} (1-50)`
+- `forever/professions/mining`: `Mine every Copper (1, orange) node you pass and circle the waypoints until {skill:186} 50. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-15. Expect about 60 nodes for these 49 points.`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1411} (1-50)`
+- `forever/professions/mining`: `Poor Copper, Copper`
+- `forever/professions/mining`: `Copper: {zone:1412} (1-50)`
+- `forever/professions/mining`: `Mine every Copper (1, orange), Poor Copper (1, orange, rare) node you pass and circle the waypoints until {skill:186} 50. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 60 nodes for these 49 points.`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1420} (1-50)`
+- `forever/professions/mining`: `Journeyman {skill:186}` → maybe `Train Journeyman {skill:186}`
+- `forever/professions/mining`: `Journeyman {skill:186} raises the cap to 150; it needs skill 50 and no character level, and costs 5s: train it as soon as you reach 50. The arrow picks the nearest {skill:186} trainer of your faction. {spell:1230161}, Forever's camping item for {skill:186}, is taught from skill 20 (1s, or free from Camping 101: {skill:186}): a {item:2835} and a {item:2840} each, it gives points until 25; placed beside a campfire it gives everyone at the camp a buff for an hour.`
+- `forever/professions/mining`: `Copper: {zone:1429} (50-65) cont.`
+- `forever/professions/mining`: `Mine every Copper (1, yellow), Poor Copper (1, yellow) node you pass and circle the waypoints until {skill:186} 65. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 80 nodes for these 15 points.`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1426} (50-65) cont.`
+- `forever/professions/mining`: `{object:656332} & {object:656333}: {zone:1438} (50-65) cont.`
+- `forever/professions/mining`: `Mine every {object:656332} (1, yellow), {object:656333} (1, yellow) node you pass and circle the waypoints until {skill:186} 65. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 80 nodes for these 15 points.`
+- `forever/professions/mining`: `Copper: {zone:2521} (50-65) cont.`
+- `forever/professions/mining`: `Mine every Copper (1, yellow) node you pass and circle the waypoints until {skill:186} 65. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-15. Expect about 80 nodes for these 15 points.`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1411} (50-65) cont.`
+- `forever/professions/mining`: `Copper: {zone:1412} (50-65) cont.`
+- `forever/professions/mining`: `Mine every Copper (1, yellow), Poor Copper (1, yellow, rare) node you pass and circle the waypoints until {skill:186} 65. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70) gives points too. Zone level 1-10. Expect about 80 nodes for these 15 points.`
+- `forever/professions/mining`: `Copper & Poor Copper: {zone:1420} (50-65) cont.`
+- `forever/professions/mining`: `At 65 a {skill:186} trainer teaches {spell:2659} (2s; grey at 115) and {spell:3304} (50c; grey at 75): smelting at a forge raises {skill:186} too, so smelt what you mine.`
+- `forever/professions/mining`: `Incendicite & Tin: {zone:1437} (65-125)`
+- `forever/professions/mining`: `Mine every Copper (1, green), Incendicite (65, orange), Tin (65, orange), Silver (from 75, rare) node you pass and circle the waypoints until {skill:186} 125. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70), {spell:3304} (grey at 75), {spell:2659} (grey at 115) give points too. {spell:2659} takes a {item:2840} and a {item:3576} each: keep bars from the smelts before it. Zone level 20-30. Expect about 130 nodes for these 60 points. {spell:2658} (2s; orange to 100, grey at 125) is taught from 75: learn it if you pass a {skill:186} trainer, it is not worth a trip of its own.`
+- `forever/professions/mining`: `Copper, Tin`
+- `forever/professions/mining`: `Tin, Copper`
+- `forever/professions/mining`: `Incendicite, Tin`
+- `forever/professions/mining`: `Tin: {zone:1440} (65-125)`
+- `forever/professions/mining`: `Mine every Copper (1, green), Tin (65, orange), Silver (from 75, rare) node you pass and circle the waypoints until {skill:186} 125. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70), {spell:3304} (grey at 75), {spell:2659} (grey at 115) give points too. {spell:2659} takes a {item:2840} and a {item:3576} each: keep bars from the smelts before it. Zone level 18-30. Expect about 130 nodes for these 60 points. {spell:2658} (2s; orange to 100, grey at 125) is taught from 75: learn it if you pass a {skill:186} trainer, it is not worth a trip of its own.`
+- `forever/professions/mining`: `Tin`
+- `forever/professions/mining`: `Tin: {zone:1424} (65-125)`
+- `forever/professions/mining`: `Mine every Copper (1, green), Tin (65, orange), Silver (from 75, rare) node you pass and circle the waypoints until {skill:186} 125. Smelt at a forge when your bags fill: {spell:2657} (orange to 25, grey at 70), {spell:3304} (grey at 75), {spell:2659} (grey at 115) give points too. {spell:2659} takes a {item:2840} and a {item:3576} each: keep bars from the smelts before it. Zone level 20-30. Expect about 140 nodes for these 60 points. {spell:2658} (2s; orange to 100, grey at 125) is taught from 75: learn it if you pass a {skill:186} trainer, it is not worth a trip of its own.`
+- `forever/professions/mining`: `Expert {skill:186}` → maybe `Train Expert {skill:186}`
+- `forever/professions/mining`: `Expert {skill:186} raises the cap to 225; it needs skill 125 and no character level, and costs 50s: train it as soon as you reach 125. The arrow picks the nearest {skill:186} trainer of your faction. Learn {spell:3307} (5s; orange to 130, grey at 140) on the same visit: smelting at a forge raises {skill:186} too, so smelt what you mine.`
+- `forever/professions/mining`: `Iron: {zone:1417} (125-155)`
+- `forever/professions/mining`: `Mine every Tin (65, green), Lesser Bloodstone (75, green), Silver (75, green, rare), Iron (125, orange) node you pass and circle the waypoints until {skill:186} 155. Smelt at a forge when your bags fill: {spell:3307} (orange to 130, grey at 140) gives points too. Zone level 30-40. Expect about 50 nodes for these 30 points.`
+- `forever/professions/mining`: `Iron, Tin`
+- `forever/professions/mining`: `Lesser Bloodstone, Iron`
+- `forever/professions/mining`: `Iron: {zone:1417} (155-175)`
+- `forever/professions/mining`: `Mine every Tin (65, green), Lesser Bloodstone (75, green), Silver (75, green, rare), Iron (125, yellow), Gold (155, orange, rare) node you pass and circle the waypoints until {skill:186} 175. Smelt at a forge when your bags fill: {spell:3308} (orange to 170, grey at 185) gives points too. Zone level 30-40. Expect about 40 nodes for these 20 points. {spell:3308} (25s; orange to 170, grey at 185) is taught from 155: learn it if you pass a {skill:186} trainer, it is not worth a trip of its own.`
+- `forever/professions/mining`: `Mithril: {zone:1418} (175-200)`
+- `forever/professions/mining`: `Mine every Iron (125, green), Gold (155, orange), Mithril (175, orange) node you pass and circle the waypoints until {skill:186} 200. Smelt at a forge when your bags fill: {spell:3308} (orange to 170, grey at 185) gives points too. Zone level 35-45. Expect about 40 nodes for these 25 points.`
+- `forever/professions/mining`: `Mithril, Iron`
+- `forever/professions/mining`: `Iron, Mithril`
+- `forever/professions/mining`: `Artisan {skill:186}` → maybe `Train Artisan {skill:186}`
+- `forever/professions/mining`: `Artisan {skill:186} raises the cap to 300; it needs skill 200 and no character level, and costs 5g: train it as soon as you reach 200. The arrow picks the nearest {skill:186} trainer of your faction.`
+- `forever/professions/mining`: `Mithril: {zone:1418} (200-230) cont.`
+- `forever/professions/mining`: `Mine every Iron (125, green), Gold (155, yellow), Mithril (175, yellow) node you pass and circle the waypoints until {skill:186} 230. Smelting gives no points from here (the higher smelts are grey once learned): smelt to craft or sell, or sell the ore. Zone level 35-45. Expect about 90 nodes for these 30 points.`
+- `forever/professions/mining`: `Mithril & {object:147516}: {zone:1427} (230-245)`
+- `forever/professions/mining`: `Mine every Gold (155, green, rare), Mithril (175, green), {object:147516} (230, orange), Truesilver (230, orange) node you pass and circle the waypoints until {skill:186} 245. Smelting gives no points from here (the higher smelts are grey once learned): smelt to craft or sell, or sell the ore. {item:11099} smelts only at the {object:174824} in {area:1584} (8 ore a bar). Zone level 43-50. Expect about 40 nodes for these 15 points.`
+- `forever/professions/mining`: `Mithril, {object:147516}`
+- `forever/professions/mining`: `Small Thorium: {zone:1448} (245-275)`
+- `forever/professions/mining`: `Mine every Gold (155, green, rare), Mithril (175, green), Truesilver (230, orange), Small Thorium (245, orange) node you pass and circle the waypoints until {skill:186} 275. Smelting gives no points from here (the higher smelts are grey once learned): smelt to craft or sell, or sell the ore. Quests here that need {skill:186}: Salve via {skill:186} (level 55, {npc:9528}; Alliance), Salve via {skill:186} (level 55, {npc:9529}; Horde). Zone level 48-55. Expect about 50 nodes for these 30 points.`
+- `forever/professions/mining`: `Small Thorium, Truesilver`
+- `forever/professions/mining`: `Mithril, Small Thorium`
+- `forever/professions/mining`: `Small Thorium & Rich Thorium: {zone:1423} (275-300)`
+- `forever/professions/mining`: `Mine every Truesilver (230, yellow), Small Thorium (245, yellow), Rich Thorium (275, orange) node you pass and circle the waypoints until {skill:186} 300. Smelting gives no points from here (the higher smelts are grey once learned): smelt to craft or sell, or sell the ore. Zone level 53-60. Expect about 30 nodes for these 25 points.`
+- `forever/professions/mining`: `Rich Thorium, Small Thorium`
+- `forever/professions/skinning`: `Any {skill:393} trainer of your faction teaches Apprentice {skill:393} at any level (10c), and so does the Junior Skinning Trainer in each starting area; the arrow picks the nearest. Buy a {item:7005} from a trade goods or general vendor: keep it in your bags, you cannot skin without it. The first-hour quest of each starting area (Rascally Rodents, Coldridge Valley Mail Delivery, The Woodland Protector, Galgar's {item:11584}, A Humble Task, Marla's Last Wish) offers {item:247846} as a reward: reading it gives 2 skill, up to 15. Trade goods vendors and the junior trainers sell the {item:277114}, a four-slot bag for leather and hides (25c). If you sat at your starting area's campfire for The Great Outdoors, the camping guide there also offers Camping 101: {skill:393}: hand it in to the skinning trainer it names once you reach skill 20, for the {spell:1229517} recipe.`
+- `forever/professions/skinning`: `Beasts 1-9: {zone:1429} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:1922} (7), {npc:525} (4), Prowler (9), {npc:524} (7), {npc:113} (5), {npc:69} (2), {npc:822} (8), {npc:299} (1) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. A quest here needs {skill:393}: Rough Wolf Pelts (level 8, {npc:6306}). Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `{npc:822}, Prowler`
+- `forever/professions/skinning`: `Prowler, {npc:822}`
+- `forever/professions/skinning`: `Beasts 1-9: {zone:1426} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:1125} (5), {npc:1127} (6), {npc:1196} (7), {npc:1199} (5), {npc:1126} (6), {npc:704} (2), {npc:705} (1), {npc:1689} (9), {npc:708} (3), {npc:1201} (7), {npc:1138} (6), {npc:1131} (7), {npc:1128} (5) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `Beasts 1-8: {zone:1438} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:2033} (8), {npc:2032} (2), Nightsaber (5), {npc:2043} (7), {npc:1985} (2), {npc:2031} (1), {npc:1984} (1) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `Nightsaber`
+- `forever/professions/skinning`: `Beasts 1-10: {zone:2521} (1-50)`
+- `forever/professions/skinning`: `Kill and skin Cloudrunner (6), Galestrider (5), {npc:250928} (7), {npc:251284} (6), {npc:251291} (6), {npc:250873} (1), {npc:251707} (8), Prideclaw (5), {npc:250926} (3), {npc:256092} (10), {npc:253282} (8), {npc:250937} (4), Vuldren (6), {npc:250874} (10), {npc:254588} (8) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 1-15. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `{npc:251291}, Prideclaw`
+- `forever/professions/skinning`: `Prideclaw, Galestrider`
+- `forever/professions/skinning`: `Cloudrunner, Galestrider`
+- `forever/professions/skinning`: `Prideclaw, Vuldren`
+- `forever/professions/skinning`: `Beasts 1-9: {zone:1411} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:3126} (7), {npc:3123} (8), {npc:3122} (6), {npc:3125} (5), {npc:3099} (6), {npc:3110} (9), {npc:3121} (7), {npc:3100} (8), {npc:3098} (1), {npc:3124} (3), {npc:3130} (9), {npc:3127} (9) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `Beasts 1-9: {zone:1412} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:2956} (6), Battleboar (3), {npc:2957} (8), {npc:3035} (7), {npc:3566} (9), {npc:2972} (7), {npc:2961} (3), Plainstrider (1), {npc:2959} (7), {npc:2958} (5), {npc:2960} (9) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. A quest here needs {skill:393}: Gathering Leather (level 8, {npc:3050}). Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `Plainstrider`
+- `forever/professions/skinning`: `{npc:2961}, Plainstrider`
+- `forever/professions/skinning`: `Battleboar, {npc:2961}`
+- `forever/professions/skinning`: `Battleboar, Plainstrider`
+- `forever/professions/skinning`: `Beasts 1-9: {zone:1420} (1-50)`
+- `forever/professions/skinning`: `Kill and skin {npc:1548} (7), {npc:1547} (5), Duskbat (1), {npc:1553} (6), {npc:1513} (3), {npc:1549} (9), {npc:1554} (8) along the loop until {skill:393} 50; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 1-10. Expect about 60 beasts for these 49 points.`
+- `forever/professions/skinning`: `{npc:1513}, Duskbat`
+- `forever/professions/skinning`: `Journeyman {skill:393}` → maybe `Train Journeyman {skill:393}`
+- `forever/professions/skinning`: `Journeyman {skill:393} raises the cap to 150; it needs skill 50 and no character level, and costs 5s: train it as soon as you reach 50. The arrow picks the nearest {skill:393} trainer of your faction. {spell:1229517}, Forever's camping item for {skill:393}, is taught from skill 20 (1s, or free from Camping 101: {skill:393}): three {item:2318} and two {item:4470} each, it gives points until 25; placed beside a campfire it gives everyone at the camp a buff for an hour.`
+- `forever/professions/skinning`: `Beasts 10-15: {zone:1436} (50-100)`
+- `forever/professions/skinning`: `Kill and skin Coyote (10), {npc:833} (10), {npc:454} (12), Goretusk (14), {npc:547} (15) along the loop until {skill:393} 100; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-20. Expect about 120 beasts for these 50 points.`
+- `forever/professions/skinning`: `Goretusk, {npc:547}`
+- `forever/professions/skinning`: `{npc:454}, Coyote`
+- `forever/professions/skinning`: `{npc:833}, Goretusk`
+- `forever/professions/skinning`: `Goretusk`
+- `forever/professions/skinning`: `{npc:547}, Goretusk`
+- `forever/professions/skinning`: `Beasts 10-16: {zone:1432} (50-100)`
+- `forever/professions/skinning`: `Kill and skin {npc:1190} (10), {npc:1186} (11), {npc:1188} (13), {npc:1693} (14), {npc:1191} (14), {npc:1189} (16, needs 60), {npc:1192} (16, needs 60) along the loop until {skill:393} 100; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-20. Expect about 100 beasts for these 50 points.`
+- `forever/professions/skinning`: `Beasts 10-19: {zone:1439} (50-100)`
+- `forever/professions/skinning`: `Kill and skin {npc:2070} (10), {npc:2163} (11), {npc:2164} (13), Moonstalker (14), {npc:2165} (16, needs 60), {npc:2237} (17, needs 70), {npc:3823} (19, needs 90), {npc:2071} (19, needs 90) along the loop until {skill:393} 100; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-20. Expect about 130 beasts for these 50 points.`
+- `forever/professions/skinning`: `{npc:2164}, Moonstalker`
+- `forever/professions/skinning`: `{npc:2165}, Moonstalker`
+- `forever/professions/skinning`: `Moonstalker, {npc:2164}`
+- `forever/professions/skinning`: `Beasts 8-19: {zone:1413} (50-100)`
+- `forever/professions/skinning`: `Kill and skin {npc:3110} (9), {npc:2957} (8), {npc:2960} (9), {npc:3127} (9), {npc:3244} (11), {npc:3415} (11), {npc:3254} (11), {npc:3246} (12), {npc:3243} (12), {npc:3255} (13), {npc:3242} (13), {npc:3234} (14), {npc:3425} (14), {npc:3241} (15), {npc:3245} (16, needs 60), {npc:3256} (16, needs 60), {npc:3426} (17, needs 70), {npc:3236} (19, needs 90) along the loop until {skill:393} 100; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-25. Expect about 110 beasts for these 50 points.`
+- `forever/professions/skinning`: `Beasts 10-16: {zone:1421} (50-100)`
+- `forever/professions/skinning`: `Kill and skin Worg (10), {npc:1778} (11), {npc:1766} (11), {npc:1797} (12), {npc:1923} (16, needs 60) along the loop until {skill:393} 100; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-20. Expect about 160 beasts for these 50 points.`
+- `forever/professions/skinning`: `{npc:1778}, Worg`
+- `forever/professions/skinning`: `Worg, {npc:1766}`
+- `forever/professions/skinning`: `{npc:1766}, Worg`
+- `forever/professions/skinning`: `Beasts 19-20: {zone:1431} (100-125)`
+- `forever/professions/skinning`: `Kill and skin {npc:213} (19), {npc:565} (20) along the loop until {skill:393} 125; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 18-30. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `Beasts 19-21: {zone:1440} (100-125)`
+- `forever/professions/skinning`: `Kill and skin {npc:3823} (19), {npc:3809} (20), {npc:3817} (21, needs 105) along the loop until {skill:393} 125; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 18-30. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `Beasts 10-16: {zone:1421} (100-105)`
+- `forever/professions/skinning`: `Kill and skin Worg (10), {npc:1778} (11), {npc:1766} (11), {npc:1797} (12), {npc:1923} (16) along the loop until {skill:393} 105; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 10-20. Expect about 30 beasts for these 5 points.`
+- `forever/professions/skinning`: `Beasts 21-23: {zone:1424} (105-125)`
+- `forever/professions/skinning`: `Kill and skin {npc:2351} (21), {npc:2354} (22, needs 110), {npc:2384} (23, needs 115) along the loop until {skill:393} 125; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 20-30. Expect about 30 beasts for these 20 points.`
+- `forever/professions/skinning`: `Expert {skill:393}` → maybe `Train Expert {skill:393}`
+- `forever/professions/skinning`: `Expert {skill:393} raises the cap to 225; it needs skill 125 and no character level, and costs 50s: train it as soon as you reach 125. The arrow picks the nearest {skill:393} trainer of your faction.`
+- `forever/professions/skinning`: `Beasts 21-29: {zone:1424} (125-150)`
+- `forever/professions/skinning`: `Kill and skin {npc:2351} (21), {npc:2354} (22), {npc:2384} (23), {npc:2356} (25), {npc:2385} (27, needs 135), Snapjaw (29, needs 145) along the loop until {skill:393} 150; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 20-30. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `{npc:2351}, Snapjaw`
+- `forever/professions/skinning`: `Beasts 19-29: {zone:1440} (125-150)`
+- `forever/professions/skinning`: `Kill and skin {npc:3823} (19), {npc:3809} (20), {npc:3817} (21), {npc:3810} (25), {npc:3818} (26, needs 130), {npc:3811} (29, needs 145) along the loop until {skill:393} 150; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 18-30. Expect about 40 beasts for these 25 points.`
+- `forever/professions/skinning`: `Beasts 21-33: {zone:1416} (150-175)`
+- `forever/professions/skinning`: `Kill and skin {npc:2351} (21), {npc:2356} (25), Snapjaw (29), {npc:2248} (30), {npc:2249} (31, needs 155), {npc:2406} (32, needs 160), {npc:2250} (32, needs 160), {npc:2251} (33, needs 165), {npc:2407} (33, needs 165) along the loop until {skill:393} 175; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 30-40. Expect about 40 beasts for these 25 points.`
+- `forever/professions/skinning`: `Snapjaw`
+- `forever/professions/skinning`: `Snapjaw, {npc:2251}`
+- `forever/professions/skinning`: `Snapjaw, {npc:2407}`
+- `forever/professions/skinning`: `Snapjaw, {npc:2406}`
+- `forever/professions/skinning`: `Beasts 29-39: {zone:1434} (175-200)`
+- `forever/professions/skinning`: `Kill and skin {npc:681} (29), {npc:1150} (30), {npc:683} (30), {npc:855} (30), {npc:688} (31), {npc:1108} (32), Panther (32), {npc:682} (32), {npc:685} (33), {npc:689} (34), {npc:1085} (34), {npc:686} (35), {npc:1151} (35), {npc:1152} (35), {npc:854} (36, needs 180), {npc:684} (37, needs 185), {npc:690} (39, needs 195) along the loop until {skill:393} 200; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 30-45. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `Panther, {npc:682}`
+- `forever/professions/skinning`: `{npc:684}, Panther`
+- `forever/professions/skinning`: `{npc:682}, Panther`
+- `forever/professions/skinning`: `Artisan {skill:393}` → maybe `Train Artisan {skill:393}`
+- `forever/professions/skinning`: `Artisan {skill:393} raises the cap to 300; it needs skill 200 and no character level, and costs 5g: train it as soon as you reach 200. The arrow picks the nearest {skill:393} trainer of your faction.`
+- `forever/professions/skinning`: `Beasts 35-41: {zone:1435} (200-225)`
+- `forever/professions/skinning`: `Kill and skin {npc:1084} (35), {npc:1082} (38), {npc:768} (39), {npc:1087} (41, needs 205) along the loop until {skill:393} 225; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 35-45. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `Beasts 42-49: {zone:1425} (225-250)`
+- `forever/professions/skinning`: `Kill and skin {npc:2927} (42), {npc:2924} (43), {npc:2928} (44), {npc:2929} (46, needs 230), {npc:2926} (47, needs 235), {npc:2505} (49, needs 245) along the loop until {skill:393} 250; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 40-50. Expect about 40 beasts for these 25 points.`
+- `forever/professions/skinning`: `Beasts 48-54: {zone:1449} (250-275)`
+- `forever/professions/skinning`: `Kill and skin {npc:9165} (48), Ravasaur (48), {npc:6507} (49), {npc:6506} (49), {npc:9162} (49), Pterrordax (50), {npc:6514} (50), {npc:6508} (50), Diemetradon (51, needs 255), {npc:9167} (51, needs 255), {npc:6513} (51, needs 255), {npc:6516} (52, needs 260), {npc:9164} (53, needs 265), {npc:11735} (54, needs 270) along the loop until {skill:393} 275; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 48-55. Expect about 30 beasts for these 25 points.`
+- `forever/professions/skinning`: `Pterrordax, {npc:6514}`
+- `forever/professions/skinning`: `Pterrordax`
+- `forever/professions/skinning`: `Ravasaur, {npc:6506}`
+- `forever/professions/skinning`: `Diemetradon`
+- `forever/professions/skinning`: `Beasts 51-55: {zone:1422} (275-300)`
+- `forever/professions/skinning`: `Kill and skin {npc:1815} (51), {npc:1817} (53), {npc:1816} (55) along the loop until {skill:393} 300; loot each corpse, then skin it, and skin the highest-level beasts your skill allows. A beast of level L needs skill (L-10)x10 up to level 20 and Lx5 above. Zone level 51-58. Expect about 30 beasts for these 25 points.`
+- `forever/professions/tailoring`: `Apprentice {skill:197} lets you craft up to 75 for 10c, at any character level. Any {skill:197} trainer of your faction teaches it; the arrow picks the nearest. Keep every {item:2589} you loot: humanoids of level 5-20 drop it. 1-75 takes about 50c of recipes and 7s 20c of vendor goods, plus 144 {item:2589} to gather or buy.`
+- `forever/professions/tailoring`: `{skill:197} 1-75: vendor goods`
+- `forever/professions/tailoring`: `Buy the whole bracket's share in one go: 72 {item:2320} (7s 20c); about 7s 20c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, Felika and {npc:5817}).`
+- `forever/professions/tailoring`: `{skill:197} 1-75: Auction House`
+- `forever/professions/tailoring`: `What 1-75 takes that the Auction House sells: 144 {item:2589}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/tailoring`: `144 {item:2589} for {spell:2387} and {item:7026}: humanoids of level 5-20 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `{spell:2387} to 15`
+- `forever/professions/tailoring`: `{spell:2387} is orange at 1 (yellow 35, green 47, grey 60): about 7 crafts to 15, a point every craft. Each takes 1 {spell:2963} and 1 {item:2320}. Make the 7 {spell:2963} first: it gives points too while not grey. The trainer teaches it, and it is the cheapest way through these points in the data.`
+- `forever/professions/tailoring`: `{skill:197} recipes at 15`
+- `forever/professions/tailoring`: `Back to a {skill:197} trainer: {spell:8776} (from 15, 50c).`
+- `forever/professions/tailoring`: `{item:7026} to 75`
+- `forever/professions/tailoring`: `{item:7026} is orange at 15 (yellow 50, green 67, grey 85): about 65 crafts to 75. Each takes 1 {spell:2963} and 1 {item:2320}. Make the 65 {spell:2963} first: it gives points too while not grey. Each belt takes one bolt; the belts sell to vendors.`
+- `forever/professions/tailoring`: `Journeyman {skill:197}` → maybe `Train Journeyman {skill:197}`
+- `forever/professions/tailoring`: `Journeyman raises the cap from 75 to 150 for 5s; it needs {skill:197} 50 and character level 10, so you can take it on any visit from 50. Not every {skill:197} trainer teaches it: Alliance {npc:2627} ({zone:1434}), {npc:5153} ({zone:1455}), {npc:4159} ({zone:1457}), {npc:252380} (Zephras Isle), {npc:5567} ({zone:1453}) and {npc:251991} (Zephras Isle); Horde {npc:2627} ({zone:1434}), {npc:3363} ({zone:1454}), {npc:3704} ({zone:1413}), {npc:252380} (Zephras Isle), {npc:11049} ({zone:1458}), {npc:251991} (Zephras Isle) and {npc:3004} ({zone:1456}). The arrow picks the nearest of your faction. Learn now: {spell:2964} (from 55, 1s) and {spell:2402} (from 55, 2s 50c). Also learn {spell:1229504} (1s): Forever's {skill:197} camp item, a {spell:2963} and a {item:2320}; each faction has its own. The Camping 101: {skill:197} quest from your starting area's camping guide (after The Great Outdoors) sends you to a tailoring trainer who teaches it free. 75-150 takes about 11s of recipes and 1g 65s 50c of vendor goods, plus 567 {item:2592} and 204 {item:4306} to gather or buy.`
+- `forever/professions/tailoring`: `{skill:197} 75-150: vendor goods`
+- `forever/professions/tailoring`: `Buy the whole bracket's share in one go: 108 {item:2321} (1g 8s), 34 {item:2324} (8s 50c) and 98 {item:2604} (49s); about 1g 65s 50c in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, Felika and {npc:5817}).`
+- `forever/professions/tailoring`: `{skill:197} 75-150: Auction House`
+- `forever/professions/tailoring`: `What 75-150 takes that the Auction House sells: 567 {item:2592} and 204 {item:4306}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/tailoring`: `567 {item:2592} for {spell:2402} and {spell:3866}: humanoids of level 15-30 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `204 {item:4306} for {spell:3871}: humanoids of level 25-45 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `{spell:2402} to 104`
+- `forever/professions/tailoring`: `{spell:2402} is orange at 75 (yellow 80, green 97, grey 115): about 42 crafts to 104. Each takes 1 {spell:2964} and 1 {item:2321}. Make the 42 {spell:2964} first: it gives points too while not grey. {spell:2964} is taught from 55 on Forever.`
+- `forever/professions/tailoring`: `{skill:197} recipes at 104`
+- `forever/professions/tailoring`: `Back to a {skill:197} trainer: {spell:3866} (from 85, 2s 50c).`
+- `forever/professions/tailoring`: `{spell:3866} to 135`
+- `forever/professions/tailoring`: `{spell:3866} is orange at 104 (yellow 110, green 127, grey 145): about 49 crafts to 135. Each takes 3 {spell:2964}, 2 {item:2604} and 1 {item:2321}. Make the 147 {spell:2964} first. Three woolen bolts and two {item:2604} a shirt; {item:2592} drops from humanoids of level 15-30.`
+- `forever/professions/tailoring`: `{skill:197} recipes at 135`
+- `forever/professions/tailoring`: `Back to a {skill:197} trainer: {spell:3839} (from 100, 5s) and {spell:3871} (from 135).`
+- `forever/professions/tailoring`: `{spell:3871} to 150`
+- `forever/professions/tailoring`: `{spell:3871} is orange at 135 (yellow 145, green 150, grey 155): about 17 crafts to 150. Each takes 3 {spell:3839}, 2 {item:2324} and 1 {item:2321}. Make the 51 {spell:3839} first. Silk bolts from here on: {item:4306} drops from humanoids of level 25-45. {item:2324} from tailoring and trade supplies vendors. {skill:197} 150 is a Legacy System milestone.`
+- `forever/professions/tailoring`: `{skill:197} 150-225: vendor goods`
+- `forever/professions/tailoring`: `Buy the whole bracket's share in one go: 44 {item:2321} (44s), 108 {item:4291} (5g 40s), 44 {item:6260} (22s) and 74 {item:8343} (14g 80s); about 20g 86s in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, Felika and {npc:5817}).`
+- `forever/professions/tailoring`: `{item:7089} teaches {item:7053} ({skill:197} 140) for 15s. Sold by Alliance: {npc:6576} ({zone:1444}), limited stock and {npc:251997} ({zone:1416}); Horde: {npc:6574} ({zone:1417}), limited stock and {npc:251997} ({zone:1416}).`
+- `forever/professions/tailoring`: `{skill:197} 150-225: Auction House`
+- `forever/professions/tailoring`: `What 150-225 takes that the Auction House sells: 264 {item:4306} and 915 {item:4338}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/tailoring`: `264 {item:4306} for {item:7053}: humanoids of level 25-45 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `915 {item:4338} for {item:9998} and {item:10024}: humanoids of level 35-50 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `Expert {skill:197}` → maybe `Train Expert {skill:197}`
+- `forever/professions/tailoring`: `Expert raises the cap from 150 to 225; it needs {skill:197} 125 and character level 20, so you can take it on any visit from 125. Only a few trainers teach it: Alliance {npc:1346} ({zone:1453}); Horde {npc:4576} ({zone:1458}). The arrow picks the nearest of your faction. Learn now: {spell:3865} (from 140). 150-225 takes about 15s of recipes and 20g 86s of vendor goods, plus 264 {item:4306} and 915 {item:4338} to gather or buy. Come with all of it in your bags (the steps above, the rest from the Auction House): these trainers also teach {item:9998} (from 170), and the crafts need no station, so craft right here and learn each recipe as you reach its skill. One trip instead of 2. {item:10024} (from 200) takes a second trip, to other trainers (below).`
+- `forever/professions/tailoring`: `{item:7053} to 170`
+- `forever/professions/tailoring`: `{item:7053} is orange at 150 (yellow 160, green 175, grey 190): about 22 crafts to 170. Each takes 3 {spell:3839}, 2 {item:6260} and 2 {item:2321}. Make the 66 {spell:3839} first. Its recipe is the one bought above; it is the cheapest way through these points in the data. If you got here without learning {spell:3839}, learn it now: an earlier step teaches it.`
+- `forever/professions/tailoring`: `from the recipe in your bags`
+- `forever/professions/tailoring`: `{skill:197} recipes at 170`
+- `forever/professions/tailoring`: `Still at the Expert trainer: {spell:12048} (from 170).`
+- `forever/professions/tailoring`: `{item:9998} to 200`
+- `forever/professions/tailoring`: `{item:9998} is orange at 170 (yellow 185, green 200, grey 215): about 36 crafts to 200. Each takes 2 {spell:3865} and 3 {item:4291}. Make the 72 {spell:3865} first. The trainer teaches it, and it is the cheapest way through these points in the data.`
+- `forever/professions/tailoring`: `{skill:197} recipes at 200`
+- `forever/professions/tailoring`: `{spell:12072} (from 200) is taught only by the Artisan trainers: Alliance {npc:11052} ({zone:1445}); Horde {npc:2399} ({zone:1424}). You can train Artisan there now if you are level 35 (it needs {skill:197} 200), which saves the trip at 225.`
+- `forever/professions/tailoring`: `{item:10024} to 225`
+- `forever/professions/tailoring`: `{item:10024} is orange at 200 (yellow 205, green 220, grey 235): about 37 crafts to 225. Each takes 3 {spell:3865} and 2 {item:8343}. Make the 111 {spell:3865} first. The trainer teaches it, and it is the cheapest way through these points in the data. {skill:197} 225 is a Legacy System milestone.`
+- `forever/professions/tailoring`: `Artisan {skill:197}` → maybe `Train Artisan {skill:197}`
+- `forever/professions/tailoring`: `Artisan raises the cap from 225 to 300; it needs {skill:197} 200 and character level 35, so you can take it on any visit from 200. Only a few trainers teach it: Alliance {npc:11052} ({zone:1445}); Horde {npc:2399} ({zone:1424}). The arrow picks the nearest of your faction. Learn now: {spell:18401} (from 205) and {spell:18402} (from 210). 225-300 takes about 1g 60s of recipes and 58g of vendor goods, plus 420 {item:8170}, 3195 {item:14047} and 124 {item:14227} to gather or buy.`
+- `forever/professions/tailoring`: `{skill:197} 225-300: vendor goods`
+- `forever/professions/tailoring`: `Buy the whole bracket's share in one go: 116 {item:14341} (58g); about 58g in all. The arrow picks the nearest seller of your faction ({zone:1453}: {npc:1347}, {npc:1286} and {npc:5565}; {zone:1454}: {npc:3364}, Felika and {npc:5817}).`
+- `forever/professions/tailoring`: `{item:14481} teaches {item:13863} ({skill:197} 230) for 1g 60s. Sold by {npc:11189} ({zone:1452}), limited stock. Its sellers keep one or two in stock that come back some time after a sale; it binds when picked up, so the Auction House never has it.`
+- `forever/professions/tailoring`: `{skill:197} 225-300: Auction House`
+- `forever/professions/tailoring`: `What 225-300 takes that the Auction House sells: 420 {item:8170}, 3195 {item:14047}, 124 {item:14227} and a {item:14504}. The counts drop by what your bags, bank and mail hold.`
+- `forever/professions/tailoring`: `{item:8170} (Alliance)`
+- `forever/professions/tailoring`: `420 {item:8170} for {item:13863} and {item:13867}: {skill:393}: beasts of level 48-60. Skin {npc:8598}, Plaguehound and {npc:8596} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/tailoring`: `{item:8170} (Horde)`
+- `forever/professions/tailoring`: `420 {item:8170} for {item:13863} and {item:13867}: {skill:393}: beasts of level 48-60. Skin {npc:6369}, {npc:8760}, {npc:6380}, {npc:6379}, {npc:6378} and {npc:6377} here (level 48-60); the {skill:393} guide routes this.`
+- `forever/professions/tailoring`: `3195 {item:14047} for {item:13856}, {item:13863} and {item:13867}: humanoids of level 45-60 drop it. Keep what you loot as you level, or take it from your bank.`
+- `forever/professions/tailoring`: `{item:14227} (Alliance)`
+- `forever/professions/tailoring`: `124 {item:14227} for {item:13867}: it drops from {npc:1824} (level 54-55) at the marked spot.`
+- `forever/professions/tailoring`: `{item:14227} (Horde)`
+- `forever/professions/tailoring`: `124 {item:14227} for {item:13867}: it drops from {npc:11739} (level 57-59) at the marked spot.`
+- `forever/professions/tailoring`: `{item:13856} to 234`
+- `forever/professions/tailoring`: `{item:13856} is yellow at 225 (yellow 225, green 240, grey 255): about 11 crafts to 234. Each takes 3 {item:14048} and 1 {item:14341}. Make the 33 {item:14048} first. {item:14341} from tailoring vendors.`
+- `forever/professions/tailoring`: `{item:13863} to 265`
+- `forever/professions/tailoring`: `{item:13863} is orange at 234 (yellow 245, green 260, grey 275): about 43 crafts to 265. Each takes 4 {item:14048}, 4 {item:8170} and 1 {item:14341}. Make the 172 {item:14048} first. {npc:11189} in {area:2255} keeps one pattern at a time; the {area:1769} tunnel from {zone:1448} is the road in, so never kill Timbermaw furbolgs on the way.`
+- `forever/professions/tailoring`: `{item:13867} to 300`
+- `forever/professions/tailoring`: `{item:13867} is orange at 265 (yellow 275, green 290, grey 305): about 62 crafts to 300. Each takes 7 {item:14048}, 2 {item:14227}, 4 {item:8170} and 1 {item:14341}. Make the 434 {item:14048} first. Its pattern ({item:14504}) drops from mobs all over the world and does not bind: buy it at the Auction House. Seven bolts, two {item:14227} and four {item:8170} a craft: the dearest stretch. The spiders of {zone:1422} and {zone:1451} drop the silk (the marked spots), or the Auction House. No pattern on the Auction House? {item:13863} still give a point now and then to 275, and {item:13864} ({npc:7940}, {zone:1450}) to 280, at 4 bolts a craft. {item:14342} (pattern from {npc:11189} or {npc:11188} in {area:2255}; 2 {item:14256} at a Moonwell) stays orange to 270 and yellow to 285, but it can be made once every four days. The {item:279943} patterns (Merchant's Favor sandals and waistcords from {npc:248202} or {npc:256735}; the wheel's blueprint drops from the {npc:246017} in the City of Dalaran) and {item:254123} (Pexmit in {zone:2482}, 10g; we could not confirm that vendor yet) are the other ways on. {skill:197} 300 is a Legacy System milestone.`
+- `forever/professions/tailoring`: `from the pattern bought at the Auction House`
+- `forever/reputation/argent-dawn`: `{npc:10840} stands in {area:3197}, in the south of the {zone:1422}. {object:2160} starts at Neutral 200 for everyone. Wear the Commission trinket while you fight the Scourge: Scourgestones only drop while you wear it. {npc:11039} at {area:2268} gives the same Commission; you can only take one.` → maybe `{npc:10840} stands in {area:3197}, in the south of the {zone:1422}. {object:2160} starts at Neutral 200 for everyone. Scourgestones only drop while the Commission trinket is worn. {npc:11039} at {area:2268} gives the same Commission; only one can be taken.`
+- `forever/reputation/argent-dawn`: `{npc:10839} stands at the {area:152}, on the road from {zone:1420} into the {zone:1422}. {object:2160} starts at Neutral 200 for everyone. Wear the Commission trinket while you fight the Scourge: Scourgestones only drop while you wear it. {npc:11039} at {area:2268} gives the same Commission; you can only take one.` → maybe `{npc:10839} stands at the {area:152}, on the road from {zone:1420} into the {zone:1422}. {object:2160} starts at Neutral 200 for everyone. Scourgestones only drop while the Commission trinket is worn. {npc:11039} at {area:2268} gives the same Commission; only one can be taken.`
+- `forever/reputation/brood-of-nozdormu`: `{quest:8620} needs the eight chapters of {quest:8597}, Volume II: from {npc:15552} in his house on {area:2079} (a level 63 elite with guards, raid), the Felguard Elites, Doomguard Commanders and Dreadlords of the {zone:1419}, the Hederine south of {area:2255}, and a book in the {zone:1458}. {npc:11811} hands out the binding when you accept.` → maybe `{quest:8620} needs the eight chapters of {quest:8597}, Volume II. They come from {npc:15552} in his house on {area:2079} (a level 63 elite with guards, raid content), the Felguard Elites, Doomguard Commanders and Dreadlords of the {zone:1419}, the Hederine south of {area:2255}, and a book in the {zone:1458}.`
+- `forever/reputation/cenarion-circle`: `The dwarves' camp in the south of {zone:1451}. Talk {npc:15171} and {npc:15170} through their whole stories for {quest:8304}. {item:20379} lies on the mountain south-east of the camp. {npc:15196} lives up the trail east of the camp: an elite, and his {spell:10101} can throw you off the cliff.` → maybe `The dwarves' camp is in the south of {zone:1451}, and {npc:15171}'s and {npc:15170}'s whole stories count for {quest:8304}. {item:20379} lies on the mountain south-east of the camp. {npc:15196} lives up the trail east of the camp: an elite, and his {spell:10101} can throw you off the cliff.`
+- `forever/reputation/cenarion-circle`: `{npc:15540} stands by the moonwell of {area:3425}. {quest:8507} (25 reputation, repeatable) sends you with unsigned papers to your side's captain: {npc:15440}'s Ironforge Brigade outside {area:2743} (Alliance) or {npc:15612}'s Orgrimmar Legion outside {area:2744} (Horde). Use the papers first, then talk to the captain: a level 60 elite silithid attacks; keep the captain alive and he signs. Kaldon then lets you pick a Combat, Logistics or {item:20809}, each holding a random briefing worth 50 reputation and a badge: 30 hive silithid kills (elites), goods such as 30 Heavy Runecloth Bandages or 3 {item:7936}, or one Templar, {npc:15542} or scout report. One badge of each kind buys {quest:9338} at Kaldon: 200 reputation, repeatable. A full round is about 375 reputation.` → maybe `{npc:15540} stands by the moonwell of {area:3425}. {quest:8507} (25 reputation, repeatable) sends you with unsigned papers to your side's captain: {npc:15440}'s Ironforge Brigade outside {area:2743} (Alliance) or {npc:15612}'s Orgrimmar Legion outside {area:2744} (Horde). The captain signs the papers once they are prepared, after a level 60 elite silithid attacks and he survives it. Kaldon then lets you pick a Combat, Logistics or {item:20809}, each holding a random briefing worth 50 reputation and a badge: 30 hive silithid kills (elites), goods such as 30 Heavy Runecloth Bandages or 3 {item:7936}, or one Templar, {npc:15542} or scout report. One badge of each kind buys {quest:9338} at Kaldon: 200 reputation, repeatable. A full round is about 375 reputation.`
+- `forever/reputation/centaur-clans`: `From the quest data: {npc:5397} gives you her staff and a {item:6071}. Put them together into {item:256061}, take it to the ritual site by the pond just east of the village and dispel the curse on the {item:255945}. Then east again to {npc:253177}.` → maybe `From the quest data: {npc:5397} gives you her staff and a {item:6071}. Put them together into {item:258661}, take it to the ritual site by the pond just east of the village and dispel the curse on the {item:255945}. Then east again to {npc:253177}.`
+- `forever/reputation/centaur-clans`: `From the quest data: east of {npc:253177}, in the heart of the valley, the Magram hold Gelkis Captives: free five. Among them lie {npc:253446}, failed summons stuck in the ground: lay eight to rest with {item:256061}, which the quest gives you. Corpsefeeders and Magram Necrokhans, elite and level 45, walk the valley and attack a friend of the Gelkis: let them pass before you pull.`
+- `forever/reputation/centaur-clans`: `From the quest data: {npc:253136} gives you a {item:254870}. He laid out two skeletons on the hill just east of his post: put the staff to use there, and the Nascent Undead Ravagers give the Well Cursed Bones.` → maybe `From the quest data: {npc:253136}'s {item:254870} raises the two skeletons he laid out on the hill just east of his post, and the Nascent Undead Ravagers give the Well Cursed Bones.`
+- `forever/reputation/centaur-clans`: `From the quest data: south-east of {npc:253136}, in the heart of the valley, the Magram keep Gelkis Captives: kill five. The {npc:253446} there are failed summons stuck in the ground: raise ten with the Enhanced Necromancy Staff Orgrul gave you, and kill the ones that fight back. Corpsefeeders, elite and level 45, walk the valley and attack anyone; the Magram Necrokhans, elite too, leave a friend of the Magram alone.`
+- `forever/reputation/merchants-favor`: `Your first {item:248549} or writ`
+- `forever/reputation/merchants-favor`: `From level 10, mobs anywhere drop Waylaid Crates and sealed writs (Journeyman's, Expert's and Artisan's). Fill a crate with one of the bundles it lists (right-click it), or open a sealed writ: by beta reports, the first time you do either you also get a {quest:98247}. Right-click the label to start its quest. Crates and writs can be traded, so the Auction House sells them too.`
+- `forever/reputation/merchants-favor`: `{area:1002}: the {quest:98247}`
+- `forever/reputation/merchants-favor`: `The {faction:2586} camp is at {area:1002}, where the roads from {zone:1429}, {zone:1431} and {area:69} meet in western Redridge. The label pays 2000 reputation once (and, by beta reports, 50 Merchant's Favor): two thirds of the way to Friendly. Filled crates go to {npc:256390} too, but they pay only Merchant's Favor and silver, never reputation.`
+- `forever/reputation/merchants-favor`: `{area:380} camp: the {quest:98248}`
+- `forever/reputation/merchants-favor`: `The {faction:2587} camp stands just outside the west gate of the Crossroads. The label pays 2000 reputation once (and, by beta reports, 50 Merchant's Favor): two thirds of the way to Friendly. Filled crates go to {npc:256386} too, but they pay only Merchant's Favor and silver, never reputation.`
+- `forever/reputation/merchants-favor`: `Gather your writs`
+- `forever/reputation/merchants-favor`: `Craftsman's Writs are the camp's reputation: 75 for a Journeyman writ, 125 for an Expert, 200 for an Artisan. Each asks for one crafted item, the one its title names. Make it or buy it on the Auction House; you need not know the profession. Each writ can be done once a day, and any number of different ones. Take the quest only of writs whose item you have or will buy on the way (right-click the writ), keep the writ in your bags, then tick this: the next steps lead to each customer you hold a writ for.`
+- `forever/reputation/merchants-favor`: `Take the quests of the writs you can fill`
+- `forever/reputation/merchants-favor`: `{zone:1431} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:3134} stands about 450 yards north of {area:42}. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1434} writ customers`
+- `forever/reputation/merchants-favor`: `{area:35} holds three customers: "Sea Wolf" MacKinley (on the inn's top floor), {npc:7853}, the goblin transporter's engineer, and {npc:2663}. {npc:14508} stands at the {area:1741}, about 800 yards south of {object:3202}; {npc:261961} is in northern Stranglethorn. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1437} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:8305} stands about 600 yards south of {area:205}. Five Journeyman writs go to him: the most of any customer. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1417} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:257296} is about 250 yards south of {area:320}, {npc:257304} about 700 yards north-west of it. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `bring it: engineers make it; {npc:789} in {area:69} lists it (not yet seen in her window up to level 30), or the Auction House`
+- `forever/reputation/merchants-favor`: `{zone:1424} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:261932} and {npc:3536} are in the east of the foothills; the {npc:261928} hangs in a spider cocoon about 500 yards south-east of {area:271}. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `bring it: craft it or buy it at the Auction House`
+- `forever/reputation/merchants-favor`: `{zone:1416} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:257281} and {npc:257282} are close together in the south-west of the mountains; Syndicate thugs roam around {npc:257282}. {npc:6176} stands on the eastern edge, above {area:272}. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `bring it: leatherworkers make it, or buy it at the Auction House`
+- `forever/reputation/merchants-favor`: `{zone:1440} writ customers`
+- `forever/reputation/merchants-favor`: `All four stand around {area:431}: {npc:257315} about 850 yards south-west of it, {npc:257322} to the south, the {npc:257316} about 350 yards south-east and {npc:257317} about 650 yards north-east. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `A {item:7371} for the writ` → maybe `Buy the {item:7371} for your writ`
+- `forever/reputation/merchants-favor`: `Leatherworkers make the {item:7371}; the bow and gun vendors of {zone:1453}, {zone:1455} and the {zone:1458} sell it. Otherwise buy one at the Auction House.` → maybe `Vendors in {zone:1453}, {zone:1455} and the {zone:1458} sell it; leatherworkers make it; the Auction House has it.`
+- `forever/reputation/merchants-favor`: `{zone:1442} writ customers`
+- `forever/reputation/merchants-favor`: `{npc:4201} has a small hut about 550 yards east of {area:460}. Four Journeyman writs go to him. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1441} writ customers`
+- `forever/reputation/merchants-favor`: `All five stand at the {area:2240} on the {area:439}, south-east of {area:484}: {npc:4720}, the chicken "Plucky" Johnson, {npc:4706}, the {npc:4496} and {npc:6548}. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `Neutral to Friendly`
+- `forever/reputation/merchants-favor`: `After the {quest:98247}, Friendly is 1000 more: 14 Journeyman writs, 8 Expert or 5 Artisan. Expert and Artisan customers are mostly not in Polestar's data yet: follow the mark the quest puts on your map. Journeyman envelopes drop from mobs of about level 11 to 31; Expert and Artisan ones from higher mobs.`
+- `forever/reputation/merchants-favor`: `Gather your writs again`
+- `forever/reputation/merchants-favor`: `{zone:1431} writ customers again`
+- `forever/reputation/merchants-favor`: `{npc:3134} stands about 450 yards north of {area:42}, by the road. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1434} writ customers again`
+- `forever/reputation/merchants-favor`: `{area:35} holds three customers: "Sea Wolf" MacKinley (on the inn's top floor), {npc:7853} at the zeppelin-style transporter pad and {npc:2663}. {npc:14508} stands about 800 yards south of {object:3202}, by the {area:1741}; {npc:261961} is in northern Stranglethorn. Customers show no quest mark: right-click them anyway.`
+- `forever/reputation/merchants-favor`: `{zone:1437} writ customers again`
+- `forever/reputation/merchants-favor`: `{zone:1417} writ customers again`
+- `forever/reputation/merchants-favor`: `{zone:1424} writ customers again`
+- `forever/reputation/merchants-favor`: `{zone:1416} writ customers again`
+- `forever/reputation/merchants-favor`: `{zone:1440} writ customers again`
+- `forever/reputation/merchants-favor`: `A {item:7371} for the writ again`
+- `forever/reputation/merchants-favor`: `{zone:1442} writ customers again`
+- `forever/reputation/merchants-favor`: `{zone:1441} writ customers again`
+- `forever/reputation/merchants-favor`: `Friendly to Honored`
+- `forever/reputation/merchants-favor`: `Friendly opens the first gated recipes at the camp's profession vendors ({skill:197} 25, {skill:165} 17, {skill:333} 13, {skill:164} 10, {skill:202} 10, {skill:171} 5, {skill:185} 2) and the Uncertified Scribe: {npc:256742} at {area:1002}, {npc:256672} at the south end of the Crossroads camp. The scribe's {item:262902} (15 Merchant's Favor) turns an empty {item:248549} into a {item:262917}; hand it to {npc:256390} or {npc:256386} for 50 reputation ({quest:93862}). Any crate works, so buy the cheapest one the Auction House has. Honored is 6000 more: 80 Journeyman writs, 48 Expert, 30 Artisan, or 120 crate returns (1,800 Favor and 120 crates). Mix both: every writ you can fill, returns with spare Favor. The Legacy perk Diplomat adds up to 10% to every gain.`
+- `forever/reputation/merchants-favor`: `{item:262902}, 15 Merchant's Favor`
+- `forever/reputation/merchants-favor`: `{quest:93862}: 50 reputation` → maybe `50 reputation.`
+- `forever/reputation/merchants-favor`: `{zone:1418} writ customer`
+- `forever/reputation/merchants-favor`: `{npc:2921} works about 550 yards east of {area:340}. He is the only Expert customer Polestar's data knows.`
+- `forever/reputation/merchants-favor`: `Honored to Revered`
+- `forever/reputation/merchants-favor`: `Honored opens the rest of the gated recipes ({skill:165} 28, {skill:164} 21, {skill:333} 16, {skill:171} 15, {skill:202} 9, {skill:197} 6, {skill:185} 1), the {item:270887} (1,200 Favor from {npc:256389} or {npc:256384}: it starts the quest for a Tradeskill Sign toy) and the scribe's {item:262896} (15 Favor), which swaps a writ you cannot fill for a random one of the same rank. Revered is 12000 more: 160 Journeyman writs, 96 Expert, 60 Artisan, or 240 crate returns (3,600 Favor). Forever's quest data sets no standing limit on Journeyman writs: their customers are the ones in the zone steps above.`
+- `forever/reputation/merchants-favor`: `{item:270887}, 1,200 Merchant's Favor`
+- `forever/reputation/merchants-favor`: `Revered to Exalted`
+- `forever/reputation/merchants-favor`: `Revered opens the {item:284664}, the Minimule pet (1,500 Favor from {npc:256389} or {npc:256384}). Exalted is 21000 more: 280 Journeyman writs, 168 Expert, 105 Artisan, or 420 crate returns (6,300 Favor). Keep 6,000 Favor for the {npc:10636} if you want it.`
+- `forever/reputation/merchants-favor`: `{item:284664}, 1,500 Merchant's Favor`
+- `forever/reputation/merchants-favor`: `Exalted`
+- `forever/reputation/merchants-favor`: `Exalted opens the camp's tabard (200 Favor) at {npc:256389} or {npc:256384}, and the {item:262766} (6,000 Favor; the mount needs level 60 and Journeyman mount training) at {npc:256736} in {area:1002} or Okamache at the Crossroads camp. The {npc:10636} guide under Collectibles leads you there.`
+- `forever/reputation/merchants-favor`: `{item:262765}, 200 Merchant's Favor`
+- `forever/reputation/merchants-favor`: `{item:262764}, 200 Merchant's Favor`
+- `forever/reputation/thorium-brotherhood`: `Optional, and it saves every later trip to {npc:12944} the Ring of Law fight. {npc:8888} is a ghost in the middle of {area:1445}: only the dead see him, so die in the mountain and walk to his tomb as a spirit. He sends you after {npc:9056} in {area:1584}, who always drops {item:10999}; place it on {npc:8888}'s monument in the Shrine of Thaurissan and the {item:11000} falls out. {area:1584} is a five-player dungeon: group up.` → maybe `Optional, and it saves every later trip to {npc:12944} the Ring of Law fight. {npc:8888} is a ghost at his tomb in the middle of {area:1445} whom only the dead see. He sends you after {npc:9056} in {area:1584}, who always drops {item:10999}, and {npc:8888}'s monument in the Shrine of Thaurissan takes it and gives the {item:11000}. {area:1584} is a five-player dungeon.`
+- `forever/reputation/timbermaw-hold`: `At Exalted, {npc:11555}, in the tunnel by {npc:11557}, gives {quest:8481}: plant his {item:21144} in the mouth of {npc:10738}'s cave and defeat the demon {npc:15623} (level 62, elite: bring a group). The reward is {item:21326}, a trinket that calls a Timbermaw ally, and 200 reputation.` → maybe `At Exalted, {npc:11555}, in the tunnel by {npc:11557}, gives {quest:8481}: his {item:21144}, planted in the mouth of {npc:10738}'s cave, calls the demon {npc:15623} (level 62, elite, a group's fight). The reward is {item:21326}, a trinket that calls a Timbermaw ally, and 200 reputation.`
+- `forever/reputation/timbermaw-hold`: `{area:2244}, the cave at the back. Clear the furbolgs around the mouth first, plant the torch, kill {npc:15623} and loot the Essence from his Demon Bag.` → maybe `{area:2244}, the cave at the back, with furbolgs around its mouth. The torch planted there calls {npc:15623}, and the Essence is in his Demon Bag.`
+- `forever/alliance/02-westfall`: `North along the road from {area:87} to {zone:1453}: {npc:6122} waits in the cellar of the {object:2164}, in the {object:2101}. Use the {item:6928} at the summoning circle there and defeat the voidwalker it calls, then back south through {area:87} to {zone:1436}.`
+- `forever/alliance/02-westfall`: `{item:6810} is already with {npc:6122}: take {quest:1689} from him in the cellar of the {object:2164}, in the {object:2101}. Use the {item:6928} at the summoning circle there and defeat the voidwalker it calls.`
+- `forever/alliance/03-darkshore`: `Rabid Thistle Bears roam the hills just east of {area:442}. Use {quest:2139} on one and lead it back to him.`
+- `forever/alliance/03-darkshore`: `Climb the eastern mountains east of {area:447}; the {object:175524} sits on a ledge.` → maybe `The {object:175524} sits on a ledge in the mountains east of {area:447}.`
+- `forever/alliance/03-darkshore`: `Follow the hills north to the {area:456} and up to the falls. Two more beached remains lie on the north shore: near the {area:443} and north of {quest:954}.` → maybe `Two more beached remains lie on the north shore, near the {area:443} and north of {quest:954}.`
+- `forever/alliance/03-darkshore-return`: `Moonstalker Sires prowl the woods around the glaive. The {object:12666} sits at the bottom of the crater. For {quest:948}'s quest, use the {item:5251} at the bottom of the crater: it makes the {object:10076}, and you hand the quest in to the bowl.` → maybe `Moonstalker Sires prowl the woods around the glaive. The {object:12666} is at the bottom of the crater, and the {item:5251} makes the {object:10076} that takes {quest:948}'s quest.`
+- `forever/alliance/03-darkshore-return`: `{npc:3692} hides in the hills east of the {area:449}, inside {area:455}.` → maybe `{area:455} is in the hills east of the {area:449}.`
+- `forever/alliance/03-darkshore-return`: `Both half pendants in your bags (the {zone:1436} half from your last {zone:1436} visit, the {zone:1439} half from the north coast): stand by the {area:2362} on the north-west shore of the lake and use a half to join them, then take the pendant to {npc:11802} with the {spell:499} hand-in. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.`
+- `forever/alliance/03-loch-modan`: `Back to {area:442} for {zone:1439}'s southern loops: the gryphon to {zone:1453}, then the boat from the harbour. Hearthstone ready (bound in {area:442} since the first {zone:1439} visit)? Use it instead: these steps drop once you are in {zone:1439}.` → maybe `Back to {area:442} for {zone:1439}'s southern loops: the gryphon to {zone:1453}, then the boat from the harbour. The hearthstone is bound in {area:442} since the first {zone:1439} visit, and these steps drop once you are in {zone:1439}.`
+- `forever/alliance/06-ashenvale`: `Back north from the glaive (Druids: south along the road from {area:442}) to the {area:448}, where {npc:11218} sleeps beside Arbal. Take his quest: it gives you the {item:13536}. Use the horn to wake him and lead him south along the road to his bag at the southern edge of {zone:1439}; blow it again whenever he falls asleep. Then go on to {npc:11219} at {area:413}.\nCareful: Scripted ambushes of three mobs each attack along the road.` → maybe `{npc:11218} sleeps beside Arbal at the {area:448}, back north from the glaive (Druids: south along the road from {area:442}). His quest gives the {item:13536}, which wakes him, and he falls asleep again on the way south to his bag at the southern edge of {zone:1439}.\nCareful: Scripted ambushes of three mobs each attack along the road.`
+- `forever/alliance/06-ashenvale`: `{npc:3885} stands at the {area:420} on the east shore of {area:421}. Befouled Water Elementals (23-25) wade in the lake.\nCareful: {npc:12759}, a level 27 water elemental, walks the lake's west shore among them: leave it be.` → maybe `{npc:3885} is at the {area:420} on the east shore of {area:421}, where Befouled Water Elementals (23-25) wade. {npc:12759}, a level 27 water elemental, walks the west shore among them.`
+- `forever/alliance/06-wetlands`: `Cast {spell:18960}. With both half pendants in your bags, stand by the {area:2362} on the north-west shore of the lake and use a half to join them, then go to {npc:11802} in {area:2361}. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.`
+- `forever/alliance/06-wetlands`: `The Goaz Warders stand just west of Whelgar's camp: use the {item:279996} he gave you beside one.\n{npc:270892} is elite: grouping up is advised.` → maybe `The Goaz Warders stand just west of Whelgar's camp, and his {item:279996} works beside one.\n{npc:270892} is elite: grouping up is advised.`
+- `forever/alliance/06-wetlands`: `{npc:3885} stands at the {area:420} on the east shore of {area:421}, just north of the road to {npc:3897}. Befouled Water Elementals wade in the lake; {npc:12759}, a level 27 water elemental, walks among them and drops the bracers too.` → maybe `{npc:3885} is at {area:420} on the east shore of {area:421}, just north of the road to {npc:3897}. Befouled Water Elementals wade in the lake, and {npc:12759}, a level 27 water elemental among them, also drops the bracers.`
+- `forever/alliance/06-wetlands`: `{npc:3897}, a furbolg untouched by the corruption, sits south of the road below {area:421}. Use {item:5462} near him first: he only speaks to you in furbolg form.` → maybe `{npc:3897}, a furbolg untouched by the corruption, sits south of the road below {area:421}. He only speaks to a furbolg, and {item:5462} makes you one.`
+- `forever/alliance/30-40/04-stranglethorn-vale`: `{npc:4631} stands on the dock where the boat lands. Bind your hearthstone at the inn: it is your way back here from the north of the jungle at the end of the loop.` → maybe `{npc:4631} stands on the dock where the boat lands. Bind your hearthstone at the inn: it is your way back here from the north of the jungle at the end of this loop, and again at the end of the second loop, after {zone:1443}.`
+- `forever/alliance/30-40/04-stranglethorn-vale`: `From {area:415} head north-west into the hills: the {quest:1738} is a glowing tree north of the road to {area:413}. If you took {quest:65602}, the {item:190309} lies in a house among the trees north of {area:413} (26.6,22.0): light the {item:190307} from the table outside at a campfire and throw it onto the archaeologist's cart outside the house, which draws the figure in the house away so you can take the figurine upstairs. Then take the road west to Stonetalon.` → maybe `The {quest:1738} is a glowing tree north of the road to {area:413}, in the hills north-west of {area:415}. For {quest:65602}, the {item:190309} lies in a house among the trees north of {area:413} (26.6,22.0): the {item:190307} on the table outside lights at a campfire, and on the archaeologist's cart it draws the figure in the house away from the figurine upstairs. The road west leads on to Stonetalon.`
+- `forever/alliance/30-40/04b-stranglethorn-vale`: `Snapjaw Crocolisks bask along the river in the middle of the jungle, on the way south to {area:35}.` → maybe `Snapjaw Crocolisks bask along the river in the middle of the jungle, on the way south to {area:35}. Then hearth back to {area:35}: the hearthstone is still bound there from the first loop.`
+- `forever/alliance/30-40/05-arathi-highlands`: `{npc:6122} waits in the {object:2164}'s cellar, in the {object:2101}. Use the {item:6913} at the summoning circle there and defeat the succubus it calls. If you took {quest:65602}, hand him the {item:190309} too, place it at the same circle and defeat the incubus.`
+- `forever/alliance/40-50/01b-riverglades`: `The cultists fill the streets and fields of {area:16723}. Start at the ritual circles in the middle (fill Claire's catalyst there), then work west through the burnt houses to the edge of town. The charms, pages and finger bones drop from the cultists; keep the {item:266148} the Twilight Raiders drop: five, one for each grave west of Elbrim's farm.\nKeep the {item:4338} they drop: {npc:263613} in {area:16724} asks for twenty when you are back there. Now and then a cultist drops the {quest:94885}: right-click it to start the quest.\nCareful: {npc:256899}, an elite ogre (level 41), walks the western streets of {area:16723}, around 44-47,47-52. Pull the cultists out towards you and let him pass; players died here more than anywhere else in the zone.\n{npc:263380}, the river's elite (level 42), can wander up from the south-western fields: let him pass.`
+- `forever/alliance/40-50/01b-riverglades`: `Back north-east to the loose soil west of Elbrim's farm: bury the {item:266148} there, one in each grave.` → maybe `The loose soil is north-east, west of Elbrim's farm, and each grave takes one memento.`
+- `forever/alliance/40-50/01b-riverglades`: `The {npc:260244} comes up when you call him: right-click the thing floating in the water at the arrow, in the shallows south-west of the port, and he surfaces there. {npc:257001}, an elite, walks the shore close by: give him room.`
+- `forever/alliance/40-50/01b-riverglades`: `Your hearthstone is bound at {area:16724}'s inn: use it, or ride back south to the keep.`
+- `forever/alliance/40-50/04-tanaris`: `Ride north-west to the Sandfury troll camp at {area:979}. Use the {item:8584} at the edge of its pool to tap it; the trolls stand close, so pull the nearest first.\nCareful: tapping the pool brings Scarabs (level 44-47) out of the sand to attack you: tap it, then step away from the trolls and fight the Scarabs one by one.` → maybe `The pool is in the Sandfury troll camp at {area:979}, north-west of {area:976}; the trolls stand close, so pull the nearest first.\nCareful: tapping the pool brings Scarabs (level 44-47) out of the sand to attack you: tap it, then step away from the trolls and fight the Scarabs one by one.`
+- `forever/alliance/40-50/04-tanaris`: `Ride south to the dig camp at the {area:1938}. {npc:7771} hands you a detector helm: wear it to see the {quest:3161} mounds, which lie thick in the sand around the camp and south-west toward the ogres.` → maybe `The dig camp is at the {area:1938}, to the south. {npc:7771}'s detector helm shows the {quest:3161} mounds, which lie thick in the sand around the camp and south-west toward the ogres.`
+- `forever/alliance/40-50/06-searing-gorge`: `Dorius stands by the road beside the {area:247}. Escort him north-east to {area:1959} and keep him alive; when it is over, read the {object:175704} he leaves on the road.` → maybe `Dorius stands by the road beside the {area:247}. The escort runs north-east to {area:1959}, and the {object:175704} he leaves on the road takes the hand-in.`
+- `forever/alliance/40-50/06-searing-gorge`: `Carry the {object:149047} south along the rim of the Cauldron and light the four Sentry Braziers, from the south-west round to the south-east.` → maybe `The four Sentry Braziers sit along the rim of the Cauldron, from the south-west round to the south-east.`
+- `forever/alliance/40-50/07-un-goro-crater`: `{object:161504}, underwater`
+- `forever/alliance/50-60/01-burning-steppes`: `The Spitelash naga of the {area:1221} carry {item:13815}. Tymor's runes stand among the ruins: use his {item:10445} on each.`
+- `forever/alliance/50-60/02-felwood`: `The Jadefire satyrs hold the glen west of the road, with {npc:9454} at its back.\nCareful: Jadefire Shadowstalkers (level 51-52) use Sneak and {spell:7992} and are stealthed, so they often join fights uninvited.\nCursed Oozes slide about the glen's streams: kill them and use Laris's Empty Ooze Jar on their remains.` → maybe `The Jadefire satyrs hold the glen west of the road, with {npc:9454} at its back, and Cursed Oozes roam its streams. Jadefire Shadowstalkers (level 51-52) are stealthed and use Sneak and {spell:7992}, so they often join fights uninvited.`
+- `forever/alliance/50-60/02-felwood`: `{area:1763} is the ruined temple north of the glen.\nCareful: the {npc:11141} (53, elite) haunts the west end of {area:1763}, around 35,60: work the south-east, where the arrow points, and pull the cultists and hounds away from him.` → maybe `{area:1763} is the ruined temple north of the glen, and Tainted Oozes slide around its fel pools. Careful: the {npc:11141} (53, elite) haunts the west end around 35,60.`
+- `forever/alliance/50-60/03-winterspring`: `{npc:9684}'s lair lies in the jungle north of {npc:9619}, below the eastern cliffs: use {item:11568} there.\nCareful: {npc:9684} is level 56, a level or two over you here: start at full health, and clear the raptors around the lair first.`
+- `forever/alliance/50-60/03-winterspring`: `Ride east to {area:537}, climb it and use {npc:10541} at the lava vents near the top.`
+- `forever/alliance/50-60/03-winterspring`: `Lead {npc:9999} north to {area:541}. When he faints, use {item:11804} on him to wake him.`
+- `forever/alliance/50-60/03-winterspring`: `{npc:9116}'s next task, {npc:222647}, ends with {npc:3848} at {area:2358}, south of the route once {zone:1448} is done: skip it.` → maybe `{npc:9116}'s next task, {quest:4261}, ends with {npc:3848} at {area:2358}, south of the route once {zone:1448} is done: skip it.`
+- `forever/alliance/50-60/03-winterspring`: `{area:1770} is the cave at the back of {area:1763}, west of the road. Use the {item:12906} on the four braziers inside.\nCareful: Shadow Council mobs of level 53-55 fill the cave and often come in large linked groups, many with stuns: pull at the edge of each group and fight one pack at a time.\nThe Jaedenar Darkweavers, Warlocks and Enforcers in here drop a {item:13140}, about one kill in thirty: keep killing them until it drops. It opens the cell of {npc:11018}, the night elf held in the cave.`
+- `forever/alliance/50-60/03-winterspring`: `The ruins lie around the frozen lake south of {area:2253}. Pick up the four relic fragments lying in the ruins: {npc:10304} in the {zone:1423} takes them, on the next guide.`
+- `forever/alliance/50-60/04-western-plaguelands`: `The three pieces of the doll lie in the ruined houses of {area:2262}; picking one up can call out ghosts. Combine them into the doll.` → maybe `The three doll pieces are in the ruined houses of {area:2262}. Picking one up can call out ghosts.`
+- `forever/alliance/50-60/04-western-plaguelands`: `West through the {area:2277} to {area:2627}: fill the {item:15042} at the big termite mounds, and kill the Frenzied Plaguehounds and the Carrion Devourers on the way.\nCareful: the Frenzied Plaguehounds are 57-58: pull them one at a time.`
+- `forever/alliance/dwarf/01-dun-morogh`: `Each of Grif Wildheart's quests hands you a {item:15908}: use it on the beast he names, then bring the rod back to him at the {area:131} smithy. Large Crag Boars, Snow Leopards and Ice Claw Bears all roam the fields just south and east of {area:131}.` → maybe `Each of Grif Wildheart's quests comes with a {item:15908} for the beast he names, and the rod goes back to him at the {area:131} smithy. Large Crag Boars, Snow Leopards and Ice Claw Bears all roam the fields just south and east of {area:131}.`
+- `forever/alliance/dwarf/01-dun-morogh`: `On the {zone:1455} platform of the {area:2257}, {npc:12997} asks for help with the rats: use his {item:17117} on the Deeprun Rats around the platform, hand them in, then take his letter to his brother {npc:13018} at the {zone:1453} end. The tram has no map inside. The city markers show the entrances, not the two brothers.` → maybe `{npc:12997} is on the {zone:1455} platform of the {area:2257}, and his brother {npc:13018} is at the {zone:1453} end. The tram has no map inside, so the city markers show the entrances, not the brothers.`
+- `forever/alliance/gnome/01-dun-morogh`: `Head back out of {zone:1455} and east along the road to {area:212}. {npc:6177} lies dead by its shore: use the {item:6866} on him. The Dark Iron Spies sneaking around the lake carry the script.` → maybe `{npc:6177} lies dead by the shore of {area:212}, east along the road out of {zone:1455}, and the {item:6866} raises him. The Dark Iron Spies sneaking around the lake carry the script.`
+- `forever/alliance/gnome/01-dun-morogh`: `On the {zone:1455} platform of the {area:2257}, {npc:12997} asks for help with the rats: use his {item:17117} on the Deeprun Rats around the platform, hand them in, then take his letter to his brother {npc:13018} at the {zone:1453} end. The tram has no map inside. The city markers show the entrances, not the two brothers.` → maybe `{npc:12997} is on the {zone:1455} platform of the {area:2257}, and his brother {npc:13018} is at the {zone:1453} end. The tram has no map inside, so the city markers show the entrances, not the brothers.`
+- `forever/alliance/gnome/01-dun-morogh`: `Leave {zone:1453} by the main gate. The {quest:1861} waterfall is south-west of the gates, on the way west to {zone:1436}: fill {item:7207} at its base.` → maybe `The {quest:1861} waterfall is south-west of {zone:1453}'s main gate, on the way west to {zone:1436}.`
+- `forever/alliance/human/01-elwynn-forest`: `Leave {zone:1453} by the main gate. The {quest:1861} waterfall is south-west of the gates, on the way west to {zone:1436}: fill {item:7207} at its base.` → maybe `The {quest:1861} waterfall is south-west of {zone:1453}'s main gate, on the way west to {zone:1436}.`
+- `forever/alliance/human/01-elwynn-forest`: `Back to {npc:6122}. Use the {item:6928} at the summoning circle in the {object:2164}'s cellar and defeat the voidwalker it calls.`
+- `forever/alliance/human/01-elwynn-forest`: `{npc:251507} stands with the {area:87} trainers. Each of her quests hands you a {item:15908}: use it on the beast she names, then bring the rod back to her. Rockhide Boars and Young Forest Bears roam the hills south of the {area:64}, Gray Forest Wolves the woods east of {area:18}.` → maybe `{npc:251507} stands with the {area:87} trainers. Each of her quests comes with a {item:266158} for the beast she names, and the rod goes back to her. Rockhide Boars and Young Forest Bears roam the hills south of the {area:64}, Gray Forest Wolves the woods east of {area:18}.`
+- `forever/alliance/human/01-elwynn-forest`: `{npc:524}: tame it with the {item:15908}` → maybe `{npc:524}: tame it with the {item:266158}`
+- `forever/alliance/human/01-elwynn-forest`: `{npc:1922}: tame it with the {item:15908}` → maybe `{npc:1922}: tame it with the {item:266158}`
+- `forever/alliance/human/01-elwynn-forest`: `{npc:822}: tame it with the {item:15908}` → maybe `{npc:822}: tame it with the {item:266158}`
+- `forever/alliance/nightelf/01-teldrassil`: `{npc:3595}'s quest, {quest:97979}, asks for your two night elf racial spells: open your spellbook (P), cast {spell:1259799} and Shadowmeld once each, then hand it back to her.` → maybe `{npc:3595}'s quest, {quest:97979}, asks for the two night elf racial spells, {spell:1259799} and {spell:20580}, once each; both are in the spellbook (P).`
+- `forever/alliance/nightelf/01-teldrassil`: `{quest:97979}: cast {spell:1259799} and Shadowmeld, then hand it back to {npc:3595}` → maybe `{quest:97979}: cast {spell:1259799} and {spell:20580}, then hand it back to {npc:3595}`
+- `forever/alliance/nightelf/01-teldrassil`: `Each of Dazalar's quests hands you a {item:15908}: use it on the beast he names, then bring the rod back to him in {area:186}. Webwood Lurkers creep around the village, Nightsaber Stalkers and Strigid Screechers roam the woods south of it.` → maybe `Each of Dazalar's quests comes with a {item:15921} for the beast he names, and the rod goes back to him in {area:186}. Webwood Lurkers creep around the village, Nightsaber Stalkers and Strigid Screechers roam the woods south of it.`
+- `forever/alliance/nightelf/01-teldrassil`: `{npc:1998}: tame it with the {item:15908}` → maybe `{npc:1998}: tame it with the {item:15921}`
+- `forever/alliance/nightelf/01-teldrassil`: `{npc:2043}: tame it with the {item:15908}` → maybe `{npc:2043}: tame it with the {item:15921}`
+- `forever/alliance/nightelf/01-teldrassil`: `{npc:1996}: tame it with the {item:15908}` → maybe `{npc:1996}: tame it with the {item:15921}`
+- `forever/alliance/nightelf/01-teldrassil`: `Go back down to {area:702} and fly to {area:442}. The {object:177525} stands in the hills just east of the village: use the {item:15208} there, defeat Lunaclaw and speak to the {npc:12144}.`
+- `forever/alliance/nightelf/02-darkshore`: `Rabid Thistle Bears roam the hills south of {area:442}: use {quest:2139} on one to capture it. Then walk up to the furbolg camp just east of them: nothing to kill yet.`
+- `forever/alliance/nightelf/02-darkshore`: `Climb the eastern mountains east of {area:447}; the {object:175524} sits on a ledge.` → maybe `The {object:175524} sits on a ledge in the mountains east of {area:447}.`
+- `forever/alliance/nightelf/02-darkshore`: `Back north to {area:447}: the flame burns in the south of the ruins.` → maybe `The flame burns in the south of the {area:447} ruins, to the north.`
+- `forever/alliance/skyborne/01-zephras-isle`: `Jump off the top of the watchtower and use {spell:1259416} to float down to {npc:251361}, west of the tower.` → maybe `{spell:1259416} floats down from the top of the watchtower to {npc:251361}, west of the tower.`
+- `forever/alliance/skyborne/01-zephras-isle`: `Leave {zone:1453} by the main gate. The {quest:1861} waterfall is south-west of the gates, on the way west to {zone:1436}: fill {item:7207} at its base.` → maybe `The {quest:1861} waterfall is south-west of {zone:1453}'s main gate, on the way west to {zone:1436}.`
+- `forever/class/hunter/taming-the-beast-alliance`: `Your own pet at 10: three practice tames with a {item:15908} teach {spell:1515}, then {spell:5149}.` → maybe `Your own pet at 10: three practice tames with a {item:15911} teach {spell:1515}, then {spell:5149}.`
+- `forever/class/hunter/taming-the-beast-alliance`: `{npc:252389}: the first {item:15908}` → maybe `{npc:252389}: the first {item:15911}`
+- `forever/class/hunter/taming-the-beast-alliance`: `Windsong Crawlers live only by water: the nearest scuttle along the shore south-west of {area:16638}, among the crabs. How the rod works: target a living crawler, use the {item:15908} and stand still for the whole channel while it hits you; moving, fighting back or anyone else's help breaks it and costs one of the rod's few charges. Killing one does not count. Keep each rod: it goes back to {npc:252389}.` → maybe `Windsong Crawlers live only by water: the nearest scuttle along the shore south-west of {area:16638}, among the crabs. The rod's channel only works on a living crawler, standing still while it hits you; moving, fighting back or anyone else's help breaks it and costs one of the rod's few charges. Killing one does not count. Each rod goes back to {npc:252389}.`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living crawler` → maybe `Use the {item:267272} on a living crawler`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living galestrider` → maybe `Use the {item:15911} on a living galestrider`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living alpha` → maybe `Use the {item:15911} on a living alpha`
+- `forever/class/hunter/taming-the-beast-alliance`: `{npc:1231}: the first {item:15908}` → maybe `{npc:1231}: the first {item:15911}`
+- `forever/class/hunter/taming-the-beast-alliance`: `Large Crag Boars (level 6-7) root around the fields west, south and north-west of {area:131} and respawn every 3 minutes. How the rod works: target a living beast, use the {item:15908} and stand still for the whole channel while it hits you. Moving, fighting back, being out of range or anyone else's help breaks it and costs one of the rod's few charges; if they run out, destroy the rod, abandon the quest and take it again from {npc:1231}. The boars use {spell:6268} from 25 yards, so start with the rod, not {spell:75}. Keep each rod: it goes back to {npc:1231}.` → maybe `Large Crag Boars (level 6-7) root around the fields west, south and north-west of {area:131} and respawn every 3 minutes. The rod's channel only works on a living beast, standing still while it hits you. Moving, fighting back, being out of range or anyone else's help breaks it and costs one of the rod's few charges; with none left, the quest has to be taken again from {npc:1231}. The boars use {spell:6268} from 25 yards, so the rod comes before {spell:75}. Each rod goes back to {npc:1231}.`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living boar` → maybe `Use the {item:15911} on a living boar`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living leopard` → maybe `Use the {item:15911} on a living leopard`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living bear` → maybe `Use the {item:15911} on a living bear`
+- `forever/class/hunter/taming-the-beast-alliance`: `{npc:3601}: the first {item:15908}` → maybe `{npc:3601}: the first {item:15911}`
+- `forever/class/hunter/taming-the-beast-alliance`: `Webwood Lurkers (level 5-6) creep through the woods just north-east, south-west and east of {area:186}. How the rod works: target a living beast, use the {item:15908} and stand still for the whole channel while it hits you; moving, attacking it or anyone else's help breaks it and costs one of the rod's few charges (out of charges: destroy the rod, abandon the quest, take it again). Their {spell:1265843} roots you but does not break the channel if you keep still. Keep each rod: it goes back to {npc:3601}.` → maybe `Webwood Lurkers (level 5-6) creep through the woods just north-east, south-west and east of {area:186}. The rod's channel only works on a living beast, standing still while it hits you; moving, attacking it or anyone else's help breaks it and costs one of the rod's few charges, and with none left the quest has to be taken again. Their {spell:1265843} roots you but does not break the channel. Each rod goes back to {npc:3601}.`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living spider` → maybe `Use the {item:15921} on a living spider`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living stalker` → maybe `Use the {item:15911} on a living stalker`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living owl` → maybe `Use the {item:15911} on a living owl`
+- `forever/class/hunter/taming-the-beast-alliance`: `{npc:251507}: the first {item:15908}` → maybe `{npc:251507}: the first {item:15911}`
+- `forever/class/hunter/taming-the-beast-alliance`: `Rockhide Boars (level 7-8) graze in three herds south and south-east of {area:87}, toward the {area:64}. How the rod works: target a living beast, use the {item:15908} and stand still for the whole channel while it hits you. Moving, fighting back, a heal from someone else or anyone else hitting the beast breaks it and costs one of the rod's few charges; if they run out, destroy the rod, abandon the quest and take it again. The boars use {spell:6268}, so start with the rod, not {spell:75}. Killing a boar does not count. Keep each rod: it goes back to Josephine. A Dwarf or Night Elf who took Josephine's rod instead of their home trainer's is led through {area:87} from here.` → maybe `Rockhide Boars (level 7-8) graze in three herds south and south-east of {area:87}, toward the {area:64}. The rod's channel only works on a living beast, standing still while it hits you. Moving, fighting back, a heal from someone else or anyone else hitting the beast breaks it and costs one of the rod's few charges; with none left, the quest has to be taken again. The boars use {spell:6268}, so the rod comes before {spell:75}, and killing a boar does not count. Each rod goes back to Josephine. A Dwarf or Night Elf who took Josephine's rod instead of their home trainer's is led through {area:87} from here.`
+- `forever/class/hunter/taming-the-beast-alliance`: `Use the {item:15908} on a living wolf` → maybe `Use the {item:15911} on a living wolf`
+- `forever/class/mage/teleports-alliance`: `At 50 {npc:4165} in {zone:1457} teaches the last one, {spell:11419}, for 3 gold 20 silver. Use your {spell:3565} to get there.` → maybe `At 50 {npc:4165} in {zone:1457} teaches the last one, {spell:11419}, for 3 gold 20 silver. {spell:3565} gets there.`
+- `forever/class/paladin/cloak-of-the-divine-storm`: `Climb to the top of the {area:444} in northern {zone:1439}. The Dark Strand Fanatics around it are easy (level 16-17), but four Dark Strand Voidcallers (level 28-29) stand in the tower on the way to the orb: each calls a voidwalker and casts {spell:686} from range. At 22-25 bring a friend or two, pull them one at a time and step behind a wall so they have to come to you. Loot the {object:409289} at the top: it gives you the {item:209748}; right-click it to start the quest. Keep the orb in your bags until the {object:409311}: three later quests need it.` → maybe `The {object:409289} is at the top of the {area:444} in northern {zone:1439}. The Dark Strand Fanatics around it are easy (level 16-17), but four Dark Strand Voidcallers (level 28-29) stand in the tower on the way to the orb: each calls a voidwalker and casts {spell:686} from range. At 22-25 a friend or two helps, and a wall to step behind makes them come to you. The {object:409289}'s {item:209748} starts the quest, and three later quests need it, up to the {object:409311}.`
+- `forever/class/paladin/holy-mightstone`: `The Scourge drop no Scourgestones unless you wear an {quest:5401}. {npc:10840} gives you one through her quest, {quest:5401}, which you hand in straight away (if you already have one from {area:2268}, wear that). Equip it in a trinket slot: it shows as a buff that never runs out. Keep it on until you have 20 stones.` → maybe `The Scourge drop no Scourgestones unless an {quest:5401} is worn. {npc:10840} gives one through her quest, {quest:5401}, handed in straight away (one from {area:2268} works the same). It shows as a buff that never runs out, and it stays on until the 20 stones are in.`
+- `forever/class/paladin/holy-mightstone`: `Back to Ashlam in {area:3197}: he forges the {item:20620}. Look at the reward window before you hand in: Classic also offered the {item:20505}, the {item:20504} or the {item:20512}, and Forever's notes say that choice may be gone. Use the stone before a fight against undead ({area:2279}, {area:2057}): it lasts ten minutes and is gone after one use.` → maybe `Back to Ashlam in {area:3197}: he forges the {item:20620}. Classic also offered the {item:20505}, the {item:20504} or the {item:20512}, and Forever's notes say that choice may be gone. The stone is for a fight against undead ({area:2279}, {area:2057}): it lasts ten minutes and is gone after one use.`
+- `forever/class/paladin/verigans-fist`: `At 20 {npc:6179}, upstairs in the {object:32386} in the {object:32362}, gives you the {item:6776}. Right-click it: it sends you to {npc:6171} in {zone:1453}'s Cathedral of Light. Take the {area:2257} from {zone:1455} to {zone:1453}.` → maybe `At 20 {npc:6179}, upstairs in the {object:32386} in the {object:32362}, gives the {item:6776}, which sends you to {npc:6171} in {zone:1453}'s Cathedral of Light, by the {area:2257}.`
+- `forever/class/rogue/poisons-alliance`: `Kearnen hides stealthed against the west side of a big tree with two small trees in front of it, just north of {npc:7053}'s Defias tower in the far east of {zone:1436}, by the {zone:1431} border. Read {item:8046} for the tower's layout if you like.` → maybe `Kearnen hides stealthed against the west side of a big tree with two small trees in front of it, just north of {npc:7053}'s Defias tower in the far east of {zone:1436}, by the {zone:1431} border. {item:8046} describes the tower's layout.`
+- `forever/class/rogue/poisons-alliance`: `Head north through Elwynn to {zone:1453}; Mathias Shaw is upstairs in SI:7. He teaches Poisons and gives you the {item:7676} recipe. Poisons are made, not bought: each batch of {spell:8681} takes a {item:2928} and an {item:3371}, which {npc:1325} and {npc:1326} sell in {object:2100} next to SI:7. Buy a stack of each, open Poisons from your spellbook to make them, then use a poison on your weapon.` → maybe `Mathias Shaw is upstairs in SI:7, north through Elwynn in {zone:1453}. He teaches Poisons and gives the {item:7676} recipe. Poisons are made, not bought: each batch of {spell:8681} takes a {item:2928} and an {item:3371}, which {npc:1325} and {npc:1326} sell in {object:2100} next to SI:7. A poison from the Poisons window then goes on the weapon.`
+- `forever/class/shaman/call-of-air-alliance`: `{npc:259023} hands you the {item:268582}. {zone:1441} is far: the boat to Theramore and the road west, or fly to {area:489} on the {zone:1444} border and head east into the canyon. Place the {item:268582} at the steam pools north-west of {area:484} to call the corrupted elementals and then the {npc:216474}; Razormane quilboar join the fight while the ritual runs. A group quest: bring at least one or two friends. The {item:212792} drops about every other kill, and every group member can loot it.` → maybe `{npc:259023} hands over the {item:268582}. {zone:1441} is far: the boat to Theramore and the road west, or the flight to {area:489} on the {zone:1444} border and east into the canyon. The totems at the steam pools north-west of {area:484} call the corrupted elementals and then the {npc:216474}; Razormane quilboar join the fight while the ritual runs. A group quest: one or two friends at least. The {item:212792} drops about every other kill, and every group member can loot it.`
+- `forever/class/shaman/call-of-fire-alliance`: `Click the {object:61934} atop the shrine with the torch in your bags to place the ember, then click it again for the next quest: the lit {item:277329}.` → maybe `The {object:61934} is atop the shrine and takes the ember with the torch in the bags, and a second click gives the next quest: the lit {item:277329}.`
+- `forever/class/shaman/call-of-water-alliance`: `Fill the {item:265732} at the bottom of the waterfalls below {npc:258203}'s cave, where the fresh water meets the brackish. {object:147516} dwarves roam near the falls.` → maybe `The water source is at the bottom of the waterfalls below {npc:258203}'s cave, where the fresh water meets the brackish. {object:147516} dwarves roam near the falls.`
+- `forever/class/shaman/call-of-water-alliance`: `{area:71} pour out of {area:68} at the east end of Redridge (fly from {zone:1455} to {area:69}). Fill the {item:265747} at their foot, where the Murloc Nightcrawlers gather; pull the murlocs off the spot first. If the skin vanishes without counting, abandon the quest and take it again from {npc:258203} for a new one.`
+- `forever/class/shaman/call-of-water-alliance`: `Take the boat from {area:150} to {area:442} (it stops in {area:271} on the way), then fly or walk south through {zone:1439} to {area:415} in {zone:1440}. Fill the {item:265772} in the lake around the town, then the boat back to Menethil.`
+- `forever/class/warlock/incubus-alliance`: `The house stands alone in the trees of north-western {zone:1440}, north-west of Ordil'Aran and well north of {area:413}: do it on the same trip as the {quest:1738}. Take the {item:190307} from the table outside, light it at a campfire (a {object:29784} of your own, or Talen's fire on {area:414}), and go straight back: the {item:190308} burns out after five minutes, so a fire of your own beside the house is quickest. Throw the lit torch onto the archaeologist's cart outside the house: that draws the figure in the house away, and you take the figurine upstairs unseen.` → maybe `The house stands alone in the trees of north-western {zone:1440}, north-west of Ordil'Aran and well north of {area:413}: on the same trip as the {quest:1738}. The {item:190307} from the table outside lights at a campfire (a {object:29784} of your own, or Talen's fire on {area:414}), and the {item:190308} burns out after five minutes, so a fire of your own beside the house is quickest. On the archaeologist's cart outside, the lit torch draws the figure in the house away from the figurine upstairs.`
+- `forever/class/warlock/incubus-alliance`: `Give Gakin the figurine, then use the {item:190309} at the middle of the same circle and defeat the incubus it calls (level 20, not elite; it can charm you) with your voidwalker tanking. Keep the figurine: {npc:6122} takes it back.`
+- `forever/collectibles/pets/chicken-egg`: `Target one of the chickens around Saldean's farm and type /chicken at it, again and again, until it offers {quest:3861}; this can take several minutes. Then /cheer at a chicken until it turns friendly (green) and hand in the feed; right-clicking a chicken before it is friendly attacks it. The chicken lays an egg on the ground: loot it for your {item:11110}.` → maybe `A chicken around Saldean's farm offers {quest:3861} only after many /chicken emotes at it, which can take several minutes, and takes the feed only once a /cheer has turned it friendly (green); right-clicking one before that attacks it. The chicken then lays the egg on the ground.`
+- `forever/reputation/darnassus`: `The furbolg camp south of town counts for How Big a Threat; the Rabid Thistle Bears roam the woods south of town; the Highborne ghosts of the Ruins of Ameth'Aran, south-east of town, carry the relics, and Anaya's ghost walks there too; the bones lie on the beach south of town; the mushrooms grow in the {area:445} cave to the north-east.` → maybe `The furbolg camp and the Rabid Thistle Bears are in the woods south of town, and the bones lie on the beach south of town. The relics come from the Highborne ghosts of the Ruins of Ameth'Aran to the south-east, where Anaya's ghost also walks, and the mushrooms grow in the {area:445} cave to the north-east.`
+- `forever/reputation/darnassus`: `{npc:2164}: use {quest:2139} on it and lead it back to {npc:3701}` → maybe `{npc:2164}: use {item:7586} on it and lead it back to {npc:3701}`
+- `forever/reputation/darnassus`: `The {item:5338} drops from the satyrs of {quest:956}; destroy the seal at the flame there. The {npc:6788} lairs north-east of {quest:956}; the Moonstalker Sires and Matriarchs roam the south of {zone:1439}.` → maybe `The {item:5338} drops from the satyrs of {quest:956}. The {npc:6788} lairs north-east of {quest:956}, and Moonstalker Sires and Matriarchs roam southern {zone:1439}.`
+- `forever/reputation/darnassus`: `{npc:9047}, beside Fandral in the {area:1658}, takes the soil. {npc:4217} sells the {item:11020} and Packets of Tharlendris Seeds. With a seed packet and 2 {quest:3764} in your bags, use the pouch to grow an {item:11024} and open it: about one casing in three holds {item:11040} (1 to 5), the rest other herbs. The pouch works once every 10 minutes, so use it whenever it is ready while you do other things.`
+- `forever/reputation/gnomeregan-exiles`: `The Cursed and Tainted Oozes slide about the streams and fel pools around {area:1763} and {area:1765}: kill one and use an empty jar on its remains.`
+- `forever/reputation/gnomeregan-exiles`: `The Primal Oozes live in the pools around {area:537} in the middle of the crater; the Muculent and Glutinous Oozes fill the jars too. Kill one and use a jar on its remains.` → maybe `Primal Oozes live in the pools around {area:537} in the middle of the crater. Muculent and Glutinous Oozes also fill the jars.`
+- `forever/reputation/ironforge`: `Plant {npc:9176}'s head on the soft dirt mound at the top of {area:249}.`
+- `forever/reputation/stormwind`: `Mark the four watchtowers around Andorhal, north of the camp, with the {item:12815} at each door. {npc:11075} guards the cauldron at {area:199}, west of Andorhal; his key opens it. {npc:10778}'s ghost wanders by the Felstone farmhouse, and her parcel lies inside: it goes to {faction:72} for 150 more.`
+- `forever/class/hunter/taming-the-beast-horde`: `Your own pet at 10: three practice tames with a {item:15908} teach {spell:1515}, then {spell:5149}.` → maybe `Your own pet at 10: three practice tames with a {item:15914} teach {spell:1515}, then {spell:5149}.`
+- `forever/class/hunter/taming-the-beast-horde`: `{npc:3171}: the first {item:15908}` → maybe `{npc:3171}: the first {item:15914}`
+- `forever/class/hunter/taming-the-beast-horde`: `Dire Mottled Boars (level 6-7) roam just north and west of {area:362}. How the rod works: target a living beast, use the {item:15908} from inside its range and stand still for the whole channel while the beast hits you. Moving, fighting back, a heal from someone else or anyone else hitting the beast breaks it and costs one of the rod's few charges; if they run out, destroy the rod, abandon the quest and take it again from {npc:3171}. The boars charge from 20 yards, so start with the rod, not {spell:75}. The tamed boar becomes your pet for practice. Keep each rod: it goes back to {npc:3171}.` → maybe `Dire Mottled Boars (level 6-7) roam just north and west of {area:362}. The rod's channel only works on a living beast from inside its range, standing still while the beast hits you. Moving, fighting back, a heal from someone else or anyone else hitting the beast breaks it and costs one of the rod's few charges; with none left, the quest has to be taken again from {npc:3171}. The boars charge from 20 yards, so the rod comes before {spell:75}. The tamed boar becomes your pet for practice. Each rod goes back to {npc:3171}.`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living boar` → maybe `Use the {item:15917} on a living boar`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living {npc:3107}` → maybe `Use the {item:15914} on a living {npc:3107}`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living scorpid` → maybe `Use the {item:15914} on a living scorpid`
+- `forever/class/hunter/taming-the-beast-horde`: `{npc:3065}: the first {item:15908}` → maybe `{npc:3065}: the first {item:15914}`
+- `forever/class/hunter/taming-the-beast-horde`: `Adult Plainstriders (level 6-7) walk the plains south-west and north-west of {area:222}. How the rod works: target a living beast, use the {item:15908} and stand still for the whole channel while it hits you; moving, fighting back or anyone else's help breaks it and costs one of the rod's few charges (out of charges: destroy the rod, abandon the quest, take it again). A plainstrider flees at 25% health, so do not damage it first. Keep each rod: it goes back to Yaw.` → maybe `Adult Plainstriders (level 6-7) walk the plains south-west and north-west of {area:222}. The rod's channel only works on a living beast, standing still while it hits you; moving, fighting back or anyone else's help breaks it and costs one of the rod's few charges, and with none left the quest has to be taken again. A plainstrider flees at 25% health, so damaging it first loses it. Each rod goes back to Yaw.`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living plainstrider` → maybe `Use the {item:15914} on a living plainstrider`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living stalker` → maybe `Use the {item:15914} on a living stalker`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living {npc:2970}` → maybe `Use the {item:15914} on a living {npc:2970}`
+- `forever/class/hunter/taming-the-beast-horde`: `{npc:252389}: the first {item:15908}` → maybe `{npc:252389}: the first {item:15914}`
+- `forever/class/hunter/taming-the-beast-horde`: `Windsong Crawlers live only by water: the nearest scuttle along the shore south-west of {area:16638}, among the crabs. How the rod works: target a living crawler, use the {item:15908} and stand still for the whole channel while it hits you; moving, fighting back or anyone else's help breaks it and costs a charge. Killing one does not count.` → maybe `Windsong Crawlers live only by water: the nearest scuttle along the shore south-west of {area:16638}, among the crabs. The rod's channel only works on a living crawler, standing still while it hits you; moving, fighting back or anyone else's help breaks it and costs a charge. Killing one does not count.`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living crawler` → maybe `Use the {item:267272} on a living crawler`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living galestrider` → maybe `Use the {item:15914} on a living galestrider`
+- `forever/class/hunter/taming-the-beast-horde`: `Use the {item:15908} on a living alpha` → maybe `Use the {item:15914} on a living alpha`
+- `forever/class/mage/teleports-horde`: `At 50 {npc:5957}, down in the {area:2197} under {area:1640} in {zone:1456}, teaches the last one, {spell:11420}, for 3 gold 20 silver. Use your {spell:3566} to get there.` → maybe `At 50 {npc:5957}, down in the {area:2197} under {area:1640} in {zone:1456}, teaches the last one, {spell:11420}, for 3 gold 20 silver. {spell:3566} gets there.`
+- `forever/class/paladin/lumina-windsinger`: `Hand in the key first: starting the escort before that gives the key quest no credit. Then open the cage: {npc:248755} walks out through the keep and its courtyard while the gnolls attack, then runs for the dock and makes her own way back to the {area:228}. Stay close and keep her alive; if she dies, take the quest again when she is back in her cage.` → maybe `The key goes in first: starting the escort before that gives the key quest no credit. Once she is out of her cage, {npc:248755} walks out through the keep and its courtyard while the gnolls attack, then runs for the dock and makes her own way back to the {area:228}. If she dies, the quest can be taken again when she is back in her cage.`
+- `forever/class/paladin/lumina-windsinger`: `Equip the {item:268484}. {quest:95140}, the great worgen, roams the woods south of the {area:228} toward the gates of {area:17065}. He is elite (level 25): the guide waits for level 25 first, and grouping up is encouraged; players have killed him from 22 up, one needed a second, another soloed him at 25. A purple shield guards him until your first swing with the blade lands: a message tells you it broke.` → maybe `{quest:95140}, the great worgen, roams the woods south of the {area:228} toward the gates of {area:17065}. He is elite (level 25): players have killed him from 22 up, one needed a second, another soloed him at 25. A purple shield guards him until the first swing with the {item:268484} lands, and a message says when it breaks.`
+- `forever/class/paladin/tyrs-watch`: `{npc:1569} gives you a {item:282423} after {quest:364}: read it, then bring it to {npc:244808} by the church. He asks you to heal five {npc:259377} lying around {area:154}. {spell:635} hurts a Forsaken paladin a little each time: watch your health.` → maybe `{npc:1569}'s {item:282423}, after {quest:364}, goes to {npc:244808} by the church, who wants five {npc:259377} around {area:154} healed. {spell:635} hurts a Forsaken paladin a little each time.`
+- `forever/class/paladin/tyrs-watch`: `{area:812} is at the far east end of the glades, a long walk. Falgan lies dead among the Scarlet Crusaders there: target his body and use the {item:6866}, then talk to him at once, as he does not stay alive long. If he is already up (another player), just talk to him; if he died again, raise him again.` → maybe `{area:812} is at the far east end of the glades, a long walk. Falgan lies dead among the Scarlet Crusaders there. Raised with the {item:6866}, he does not stay alive long, and another player may have raised him already.`
+- `forever/class/rogue/blade-of-cunning-horde`: `{npc:6497} (level 13) walks the road between the {area:228} and the {zone:1458}, north of the {area:228}. He looks like a friendly traveller with no quest mark. Talk to him and pick both of his answers: he turns hostile. Kill him for the letter (it always drops). Fight him away from guards, who can take the kill and leave no loot; only one rogue per kill gets the letter. He is back 5 minutes after a death.` → maybe `{npc:6497} (level 13) walks the road between the {area:228} and the {zone:1458}, north of the {area:228}. He looks like a friendly traveller with no quest mark, and both of his answers turn him hostile. His letter always drops, but guards nearby can take the kill and leave no loot; only one rogue per kill gets the letter. He is back 5 minutes after a death.`
+- `forever/class/rogue/plundering-the-plunderers`: `Follow the coast south from {area:392} to the first beached pirate ship, the Tide Razor, and climb aboard up its bow. On the middle deck the Buccaneer's Strongboxes come back fast: pick them until your Lockpicking is about 30 (a few are trapped with a frost nova or turn you into a rat; picking still works as a rat). Keep picking while they still give skill: the poisons job at 20 ends at a lockbox that needs about 75, and these boxes are the closest practice. Then go down to the bottom hold and pick the lock of {object:123462}: it is empty, but opening it calls a giant level 50 {npc:7168} into the next room. Stay stealthed, put the {item:7970} on your action bar, target {npc:7168} and use it: the parrot shrinks to level 18. Kill it for the {item:7968}.` → maybe `Follow the coast south from {area:392} to the first beached pirate ship, the Tide Razor, and climb aboard up its bow. On the middle deck the Buccaneer's Strongboxes come back fast: pick them until your Lockpicking is about 30 (a few are trapped with a frost nova or turn you into a rat; picking still works as a rat). Keep picking while they still give skill: the poisons job at 20 ends at a lockbox that needs about 75, and these boxes are the closest practice. Then go down to the bottom hold and pick the lock of {object:123462}: it is empty, but opening it calls a giant level 50 {npc:7168} into the next room. The {item:7970}, used on {npc:7168} from stealth, shrinks the parrot to level 18, and it drops the {item:7968}.`
+- `forever/class/rogue/poisons-horde`: `Fly to the Crossroads and head north to the Venture Co. tower above the {area:382}. Fizzule stands under a tree east of the tower, outside it, and is hostile until signalled. Target him from about 50 yards and fire the {item:8051} twice, then walk up in front of him and /salute. In any other order he attacks. Lost the {item:8051}? Abandon and retake from {npc:3401}.` → maybe `The Venture Co. tower is above the {area:382}, north of the Crossroads. Fizzule stands under a tree east of the tower, outside it, and is hostile until signalled. The {item:8051}, fired twice at him from about 50 yards, then a /salute in front of him, is the signal: in any other order he attacks. {npc:3401} gives a new {item:8051} when the quest is taken again.`
+- `forever/class/rogue/poisons-horde`: `{npc:7288} on the top floor is a level 23 elite: easier at 23 or with a friend. Keep {item:8066} in your bags and use it on him every time you come near, or he turns hostile. First Pick Pocket Silixiz's Tower Key from {npc:7287} (level 22), who walks by the tower: stealth up behind him (killing him does not give it). Then clear the tower floor by floor (everything comes back after 4 1/2 minutes): Mutated Venture Co. Drones (25) on the ground floor, Patrollers on the second, Lookouts on the open third, Gallywix on top, back 10 minutes after a kill. Pick {object:129127} beside him for the cache: it poisons you with the {spell:9810}, which weakens your stealth and agility until {npc:2391} cures it.` → maybe `{npc:7288} on the top floor is a level 23 elite: easier at 23 or with a friend. Fizzule turns hostile at every approach unless his whistle is used on him. First Pick Pocket Silixiz's Tower Key from {npc:7287} (level 22), who walks by the tower: stealth up behind him (killing him does not give it). Then clear the tower floor by floor (everything comes back after 4 1/2 minutes): Mutated Venture Co. Drones (25) on the ground floor, Patrollers on the second, Lookouts on the open third, Gallywix on top, back 10 minutes after a kill. Pick {object:129127} beside him for the cache: it poisons you with the {spell:9810}, which weakens your stealth and agility until {npc:2391} cures it.`
+- `forever/class/rogue/poisons-horde`: `Keep {item:8066} in your bags and use it on him every time you come near, or he turns hostile. {npc:7287} (level 22) walks by the tower: hug the wall, stealth up behind him and {spell:921} the key. Killing him does not give it; if his pockets are empty, kill him and wait 4 1/2 minutes for him to come back. Inside, floor by floor (everything comes back after 4 1/2 minutes): the Mutated Venture Co. Drones (level 25) on the ground floor die to one Ambush with a dagger; the Patrollers on the second floor take half their health from a one-point {spell:1943}; the Lookouts on the open third floor from a one-point {spell:2098}. {npc:7288} waits on the top floor: a level 23 elite, back 10 minutes after a kill. Open with Ambush (about half his health), then {spell:1776}, {spell:5277}, a healing potion and {item:7676}; a friend makes it easy. One head per kill. Then pick {object:129127} beside him for the cache: it poisons you with the {spell:9810}, which weakens your stealth and agility until {npc:2391} cures it.` → maybe `Fizzule turns hostile at every approach unless his whistle is used on him. {npc:7287} (level 22) walks by the tower: hug the wall, stealth up behind him and {spell:921} the key. Killing him does not give it; if his pockets are empty, kill him and wait 4 1/2 minutes for him to come back. Inside, floor by floor (everything comes back after 4 1/2 minutes): the Mutated Venture Co. Drones (level 25) on the ground floor die to one Ambush with a dagger; the Patrollers on the second floor take half their health from a one-point {spell:1943}; the Lookouts on the open third floor from a one-point {spell:2098}. {npc:7288} waits on the top floor: a level 23 elite, back 10 minutes after a kill. Open with Ambush (about half his health), then {spell:1776}, {spell:5277}, a healing potion and {item:7676}; a friend makes it easy. One head per kill. Then pick {object:129127} beside him for the cache: it poisons you with the {spell:9810}, which weakens your stealth and agility until {npc:2391} cures it.`
+- `forever/class/shaman/call-of-air-horde`: `{npc:5905} hands you the {item:268582}. Place the {item:268582} at the steam pools north-west of {area:484} to call the corrupted elementals and then the {npc:216474}; Razormane quilboar join the fight while the ritual runs. A group quest: bring at least one or two friends. The {item:212792} drops about every other kill, and every group member can loot it.` → maybe `{npc:5905} hands over the {item:268582}. The totems at the steam pools north-west of {area:484} call the corrupted elementals and then the {npc:216474}; Razormane quilboar join the fight while the ritual runs. A group quest: one or two friends at least. The {item:212792} drops about every other kill, and every group member can loot it.`
+- `forever/class/shaman/call-of-fire-horde`: `Click the {object:61934} on the plateau with the torch in your bags to place the ember, then click it a second time: the next quest does not open by itself. It gives you the lit {item:277329}.` → maybe `The {object:61934} on the plateau takes the ember with the torch in the bags. The next quest, the lit {item:277329}, does not open by itself: it takes a second click.`
+- `forever/class/shaman/call-of-fire-horde`: `Back to {npc:268592}. Accept the last quest, then wait by the {npc:268762} while he performs the ritual; when the fire spirits light the {object:148418}, hold the torch to it. From then you have six minutes: carry the flame straight to the {npc:268679} beside {npc:252382} in {area:16638}, with no detours or fights. Timer out? Abandon the quest and take it again from {npc:268592}.`
+- `forever/class/shaman/call-of-water-horde`: `Click the {object:113791} to place the bracers and the drops. A few seconds later the pure {npc:5895} rises on the stone in the middle of the pool: speak to it while the {spell:8202} lasts (drink again by the stone if it has worn off). It gives you the {item:7813} for {npc:5901}. Gone before you could speak to it? Back at {npc:5901} ask for {quest:63} (a fresh {quest:972} for {npc:7007}, who stands just west of the shrine): hand it to Tiev, stay close while he calls the spirit back, then speak to it.` → maybe `The {object:113791} takes the bracers and the drops. A few seconds later the pure {npc:5895} rises on the stone in the middle of the pool: seen only while the {spell:8202} lasts, and it gives the {item:7813} for {npc:5901}. If it is gone first, {npc:5901}'s {quest:63} gives a fresh {item:6637} for {npc:7007}, just west of the shrine, who calls the spirit back.`
+- `forever/class/shaman/darkreaver`: `A five-player dungeon event: {area:2057} lies under {area:2298}, the island town in the south-east of the {zone:1422}. In the {object:179746}'s basement, first clear every mob in the room, then use the {item:18746} at its centre: four waves of spirits follow, each closing with an Aspect mini-boss (the first wave weak and slow, the rest elite). Fight in a corner so nothing else joins, and drink between waves: it is long. Then {npc:14516} (level 62 elite) appears: he Cleaves, casts {spell:686} and {spell:6958}, and Dominates a player's mind against the group. His head always drops.` → maybe `A five-player dungeon event: {area:2057} lies under {area:2298}, the island town in the south-east of the {zone:1422}. The {item:18746} goes in the centre of the {object:179746}'s basement once every mob in the room is dead, and four waves of spirits follow, each closing with an Aspect mini-boss (the first wave weak and slow, the rest elite). A corner keeps other mobs out, and it is long. Then {npc:14516} (level 62 elite) appears: he Cleaves, casts {spell:686} and {spell:6958}, and Dominates a player's mind against the group. His head always drops.`
+- `forever/class/warlock/incubus-horde`: `Back to {npc:5875} with the scarf, then use the {item:190232} on the same circle in Neeru's tent and defeat the incubus it calls (level 20, not elite) with your voidwalker tanking. Keep the scarf: {npc:5875} takes it back.`
+- `forever/class/warlock/incubus-horde`: `Back to {npc:5675} with the lovers' hearts, then place the {item:190181} on the same circle and defeat the incubus they call (level 20, not elite; it can charm you). Keep the hearts: {npc:5675} takes them back.`
+- `forever/class/warrior/brutal-armor`: `The Dragonmaw orcs (level 26-30) camp in the middle of the {zone:1437}; from {area:321} in Arathi head south over the {area:881} ({area:150} is Alliance). With {quest:1846} from {npc:6411} in your log, every Raider, Swamprunner, Centurion, Shadowwarder and Bonewarder drops a {item:7131} (without the quest they drop none): right-click it to test it, and about one in four comes out sturdy, the rest break, so expect 30 or more kills for 8. You can test while moving or fighting. The orcs run for help at 15%; Raiders net you, Centurions shield-bash, Shadowwarders cast {spell:686}, Bonewarders raise skeletons.`
+- `forever/class/warrior/brutal-armor`: `from the Dragonmaw orcs: right-click to test it`
+- `forever/collectibles/pets/excitable-slime`: `Find an {npc:269452}, a little critter in the canal water beside {npc:4612}, target it and /dance at it, again and again, until it dances back and offers {quest:97583}; this takes many tries. Hand in the sludge right away. If the slime seems tired, /dance with it again before you hand in.`
+- `forever/horde/02-the-barrens`: `Back east over the bridge and up the trail to {npc:5900}'s shrine again. {npc:5900} makes {item:6636} from the tar and pouch. Use it by the brazier next to him to reveal the {npc:5893}, kill it for the {item:6655}, then place the ember in the brazier.` → maybe `{npc:5900}'s shrine is back east over the bridge and up the trail, and he makes {item:6636} from the tar and pouch. The Sapta shows the {npc:5893} by the brazier next to him, and its {item:6655} goes into the brazier.`
+- `forever/horde/02-the-barrens`: `South-west from {area:392} across the plains to the {area:1697}: the three nests sit together south-west of the oasis, and Sunscale Scytheclaws guard them. Each nest needs a {item:5165}: kill Sunscale raptors (most drop one) until you have three, then use a feather at each nest.`
+- `forever/horde/02-the-barrens`: `Head north from the Crossroads to {area:384} and fill the {item:15842} at the {object:19464}, then back to {npc:3448} in the Crossroads. No {skill:182}? {npc:3490} beside him sells {item:2449}, three at a time until he restocks.`
+- `forever/horde/02-the-barrens`: `{npc:3395} doesn't wander on his own: he comes out when you kill the Kolkar centaurs at the {area:388}, south-east of the Crossroads. Keep killing them around the oasis until he appears. Test {npc:3448}'s seeds at the bubbling fissure on the oasis' east bank while you are there.`
+- `forever/horde/02-the-barrens`: `{npc:5899}'s hut stands on the ridge above the quilboar watering hole, south of {area:378}: fill the {item:7766} at the watering hole below it.` → maybe `{npc:5899}'s hut is on the ridge above the quilboar watering hole, south of {area:378}.`
+- `forever/horde/04-the-barrens`: `South of Camp Taurajo, on the road to {npc:3341}, the Silithid Mounds dot the {area:390}; the eggs lie in them, and Silithid Swarmers come out to defend them.\nCareful: Silithid Swarmers in the area release many tiny adds that interrupt spells; damage shields such as Thorns kill them in one hit.` → maybe `Silithid Swarmers defend the mounds and release many tiny adds that interrupt spells, and damage shields such as Thorns kill those adds in one hit.`
+- `forever/horde/04-the-barrens`: `The dwarves' flying machine sits on its platform inside the dig site. Use the {item:5021} that {npc:3341} gave you on it.` → maybe `The {item:5021} destroys the dwarves' flying machine, on its platform inside the dig site.`
+- `forever/horde/04-the-barrens`: `South-west of Sun Rock lies the burned {area:465}. Plant the Gaea Seeds in the dirt mounds on the valley floor; the fire elementals drop {item:16312}. Bloodfury Harpies and Ambushers nest on the north side, Slayers and Roguefeathers to the south. Careful: the Burning Destroyers, Scorched Basilisks and Bloodfury Storm Witches here are level 27 and the valley floor is crowded: pull one at a time and keep to its edges.` → maybe `{area:465} is south-west of Sun Rock, and its fire elementals drop {item:16312}. Bloodfury Harpies and Ambushers nest on the north side, Slayers and Roguefeathers to the south. Careful: Burning Destroyers, Scorched Basilisks and Bloodfury Storm Witches are level 27, and the valley floor is crowded.`
+- `forever/horde/04-the-barrens`: `The {object:19594} is the platform just south-east of {npc:4202}'s tower: place Zamah's {item:5638} on it. Zamah takes it back on the next guide's {zone:1456} stop.`
+- `forever/horde/05-stonetalon-mountains`: `On the way north from Seereth's camp, keep east of the road to the Venture Co. tower north of the {area:382}. Before you go near Fizzule, use {item:8051} to fire two flares, then target him and /salute: he attacks anyone who comes in without signalling first.` → maybe `On the way north from Seereth's camp, the Venture Co. tower is north of the {area:382}, east of the road. Fizzule attacks anyone who comes near without the signal: two flares from {item:8051}, then a /salute.`
+- `forever/horde/06-hillsbrad-foothills`: `{area:272} is your base for this guide: you come back here between each loop. Everyone stands around the town square.` → maybe `{area:272} is the base for this guide, with a return here between each loop. Everyone stands around the town square.`
+- `forever/horde/06-hillsbrad-foothills`: `Cast {spell:18960}. Join the two pendant halves at the {area:2362}, on the north-west shore of the lake, before you see {npc:11802} in {area:2361}. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.`
+- `forever/horde/07-ashenvale`: `{area:2797} is a dungeon for a group of five, about levels 22 to 30, and a full run takes about an hour. Its portal is a little further along the tunnels you are in, past the Sapphires.\nInside: the {object:177964} lies under the water of the Moonshrine Ruins' pool, beneath the walkway (clear the crabs first): open it for the {item:16762}, and {quest:6922} comes; open the {item:16782} he drops for a quest for {npc:12736}. The Tide Priestesses sometimes drop a {item:16790}: open it for another quest for {npc:12736}. {npc:4787}, by a campfire in an underwater side room off Ghamoo-ra's room, offers Blackfathom Villainy ({npc:4832}' head, for {npc:9087} on {zone:1456}'s {area:1639}).` → maybe `{area:2797} is a dungeon for a group of five, about levels 22 to 30, and a full run takes about an hour. Its portal is a little further along the tunnels you are in, past the Sapphires.\nInside, the {object:177964} lies under the water of the Moonshrine Ruins' pool, beneath the walkway, among crabs, and opening it for the {item:16762} brings {quest:6922}. His {item:16782} and the {item:16790} the Tide Priestesses sometimes drop each start a quest for {npc:12736}. {npc:4787}, by a campfire in an underwater side room off Ghamoo-ra's room, offers Blackfathom Villainy ({npc:4832}' head, for {npc:9087} on {zone:1456}'s {area:1639}).`
+- `forever/horde/07-ashenvale`: `The fountain stands in the middle of the {area:418}, where {npc:12678} roams: use the {item:7767} there.`
+- `forever/horde/07-ashenvale`: `North of the camp, spiders overrun the burial ground at {area:17044}. Use {npc:264074}'s {item:273015} on the Gnawed Corpses; the Spinners drop the {item:273181}. {npc:264082} (30, elite) sits at the north end: leave her unless you do {quest:96261} with a group; her {item:273658} starts {quest:96294}.`
+- `forever/horde/07-ashenvale`: `These are elite mobs: grouping up is encouraged, look for people to do it with. {npc:10992} is a level 30 elite: most classes solo it at level 32, but you may need help. Skip it if you are alone.`
+- `forever/horde/30-40/02-thousand-needles`: `Head east to {area:599}. Beat a Burning Blade cultist down, then use the {item:6436} on it before it dies to fill one {item:6435}. The {npc:13019} stands on the fortress's top floor with the Sceptre. The cultists also drop a {item:20310} now and then (1-5%); if one drops, read it. Leave the red {object:176581} for now: its {npc:11876} is 37, and the second {zone:1443} visit comes back for it.` → maybe `{area:599} is to the east. The {item:6436} fills one {item:6435} from a Burning Blade cultist brought low before it dies. The {npc:13019} stands on the fortress's top floor with the Sceptre. The cultists also drop a {item:20310} now and then (1-5%), which starts a quest. The red {object:176581} waits: its {npc:11876} is 37, and the second {zone:1443} visit comes back for it.`
+- `forever/horde/30-40/02-thousand-needles`: `{object:177787} lies on the ground just south-west of {npc:11863}'s tower, on the way down to the shore: read it. Its two keys drop only while you have the quest.` → maybe `{object:177787} lies on the ground just south-west of {npc:11863}'s tower, on the way down to the shore, and its two keys drop only while its quest is in the log.`
+- `forever/horde/30-40/04-dustwallow-marsh`: `Head east to {area:602}. With the {quest:5381} from {npc:11624} in your bags, open a demon portal's ring: a {npc:11937} (38-39) comes out; kill it to close that portal. Six portals. Careful: Infernals, Doomguards and Burning Blade Summoners walk close by many portals and may join in; kill nearby mobs first or drag the guardian away, for example toward the coven's central lake.`
+- `forever/horde/40-50/01-stranglethorn-vale`: `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454}: {npc:4752} teaches Orcs in the {object:172958}, by {npc:3362}'s kennel (wolves 20 gold each). Then the zeppelin back to {object:3202}. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.` → maybe `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454}: {npc:4752} teaches Orcs in the {object:172958}, by {npc:3362}'s kennel (wolves 20 gold each). Then hearth back to {object:3202}, or take the zeppelin if your hearthstone is cooling down. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.`
+- `forever/horde/40-50/01-stranglethorn-vale`: `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454} and go south down the {zone:1411} road to {area:367}: {npc:7953} teaches Trolls there, with Zjolnir's raptors (20 gold each). Then back to the zeppelin for {object:3202}. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.` → maybe `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454} and go south down the {zone:1411} road to {area:367}: {npc:7953} teaches Trolls there, with Zjolnir's raptors (20 gold each). Then hearth back to {object:3202}, or take the zeppelin from {zone:1454} if your hearthstone is cooling down. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.`
+- `forever/horde/40-50/01-stranglethorn-vale`: `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454}, fly to {zone:1456} and ride down to {area:222}: {npc:3690} teaches Tauren there, with {npc:3685}'s kodos (20 gold each). Then fly back to {zone:1454} for the {object:3202} zeppelin. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1456} again at about 45.` → maybe `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454}, fly to {zone:1456} and ride down to {area:222}: {npc:3690} teaches Tauren there, with {npc:3685}'s kodos (20 gold each). Then hearth back to {object:3202}, or fly back to {zone:1454} for the {object:3202} zeppelin if your hearthstone is cooling down. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1456} again at about 45.`
+- `forever/horde/40-50/01-stranglethorn-vale`: `Riding needs level 40 and costs 100 gold; learning it gives you a Galestrider, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454} and fly to {zone:1456}: the skyboat to {zone:2521} leaves the cliffs south of {area:17045}, north of {zone:1456}, about every five minutes, and {npc:265756} teaches Skyborne at the {area:17684} in {area:16638}. Then back to {zone:1454} for the {object:3202} zeppelin. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.` → maybe `Riding needs level 40 and costs 100 gold; learning it gives you a Galestrider, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to {zone:1454} and fly to {zone:1456}: the skyboat to {zone:2521} leaves the cliffs south of {area:17045}, north of {zone:1456}, about every five minutes, and {npc:265756} teaches Skyborne at the {area:17684} in {area:16638}. Then hearth back to {object:3202}, or go back to {zone:1454} for the {object:3202} zeppelin if your hearthstone is cooling down. Short of gold? Skip this step: the {zone:1444} guide passes {zone:1454} again at about 45.`
+- `forever/horde/40-50/01-stranglethorn-vale`: `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to the {zone:1458}'s towers: {npc:4773} teaches the Forsaken in {area:159}, a short ride north, with {npc:4731}'s skeletal horses (20 gold each). Then the zeppelin back to {object:3202}. Short of gold? Skip this step: the {zone:1444} & {zone:1446} guide passes the {zone:1458} again at about 45.` → maybe `Riding needs level 40 and costs 100 gold; learning it gives you a mount, and the {zone:2548} after Stranglethorn are a long walk without one. Take the zeppelin from {object:3202}'s tower to the {zone:1458}'s towers: {npc:4773} teaches the Forsaken in {area:159}, a short ride north, with {npc:4731}'s skeletal horses (20 gold each). Then hearth back to {object:3202}, or take the zeppelin if your hearthstone is cooling down. Short of gold? Skip this step: the {zone:1444} & {zone:1446} guide passes the {zone:1458} again at about 45.`
+- `forever/horde/40-50/01b-riverglades`: `The {npc:260244} comes up when you call him: right-click the thing floating in the water at the arrow, in the shallows south-west of the port, and he surfaces there. {npc:257001}, an elite, walks the shore close by: give him room.`
+- `forever/horde/40-50/01b-riverglades`: `North of the camps the cult works ogre miners in a mine: talk five of them into rising up against their masters.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in.` → maybe `North of the camps the cult works ogre miners in a mine, and five of them can be talked into rising up against their masters.\nCareful: Twilight Enforcers (elites, level 45) walk past the mine's mouth on their way through the camps. Wait for one to pass before you go in.`
+- `forever/horde/40-50/02-feralas`: `If the town rewards just brought you to 42 and you still owe pirate work, use the shore tents, not the ships.`
+- `forever/horde/40-50/04-tanaris`: `West of Gadgetzan, use the {item:8584} beside the water hole in the troll camp.` → maybe `The water hole is in the Sandfury troll camp west of {area:976}.`
+- `forever/horde/40-50/04-tanaris`: `Back north, just south of {area:976}, use the {item:8524} now: the two-hour timer starts. The Blisterpaw Hyenas, Glasshide Basilisks and Scorpid Hunters share the dunes here. Each can drop an untested sample: use it, and it either passes as an acceptable one or is lost. Keep killing until you have eight of each. No power source in your bags, or its two hours ran out? Abandon {quest:654} if it is in your log, then take Another Power Source? from {npc:7407}: he gives a new one for ten more Wastewander Water Pouches, from the Wastewander camps east of {area:976}.`
+- `forever/horde/40-50/04-tanaris`: `Use the {item:8524}`
+- `forever/horde/40-50/05-the-hinterlands`: `West of the island, the Vilebranch scalpers hold the temples of {area:1884} and {area:1917}. Slagtree's tools lie at one of the temples.\nThe Silvermane Stalkers, Savage Owlbeasts and Razorbeak Skylords share the hills between the temples and {area:351}. Use the {item:9618} on the owlbeasts you kill. The Skylords also drop Long Elegant Feathers: keep ten for {npc:14738}'s second message.\nCareful: Silvermane Stalkers are level 47-48 and stay stealthed while out of combat. Up close they use {spell:7367}. When a {npc:2925} falls to 50% health or lower, it calls for help from anything within 25 yd.` → maybe `West of the island, the Vilebranch scalpers hold the temples of {area:1884} and {area:1917}. Slagtree's tools lie at one of the temples.\nThe Silvermane Stalkers, Savage Owlbeasts and Razorbeak Skylords share the hills between the temples and {area:351}. The {item:9618} works on owlbeasts once they die, and the Skylords' Long Elegant Feathers count for {npc:14738}'s second message (ten).\nCareful: Silvermane Stalkers are level 47-48 and stay stealthed while out of combat. Up close they use {spell:7367}. When a {npc:2925} falls to 50% health or lower, it calls for help from anything within 25 yd.`
+- `forever/horde/40-50/05-the-hinterlands`: `Ride all the way west to the Wildhammer town of {area:348} and place the message by the well in its centre. The town is full of Alliance guards: get in, place it and get out.` → maybe `{area:348}, the Wildhammer town, is all the way west, and the message goes by the well in its centre. The town is full of Alliance guards.`
+- `forever/horde/40-50/06-azshara`: `{npc:8659}, at the top of a tower in the Drag, has {quest:4300} for later; then your class trainer before you leave for {zone:1447}.` → maybe `{npc:8659}, in {object:172959}, upstairs in one of its tallest buildings, has {quest:4300} for later; then your class trainer before you leave for {zone:1447}.`
+- `forever/horde/40-50/06-azshara`: `{npc:8659}, at the top of a tower in the Drag`
+- `forever/horde/40-50/06-azshara`: `{npc:8075} (level 50, elite) roosts on the cliff just north of the harpies' nests. Clear the harpies around her first.` → maybe `{npc:8075} (level 50, elite) roosts on the cliff just north of the harpies' nests, with harpies around her.`
+- `forever/horde/50-60/01-un-goro-crater`: `Ride east to {area:537}, climb it and use {npc:10541} at the lava vent near the top, then ride back west to {npc:10302}.\nCareful: Living Blazes (54-55) and Scorching Elementals (53-54) burn on the slopes: ride up the path and pull only what stands on it.`
+- `forever/horde/50-60/01-un-goro-crater`: `Lead {npc:9999} north to {area:541}. When he faints, use {item:11804} on him to wake him.`
+- `forever/horde/50-60/01-un-goro-crater`: `Carry the {object:149047} south along the rim of the Cauldron and light the four Sentry Braziers, from the south-west round to the east.`
+- `forever/horde/50-60/01-un-goro-crater`: `From the {area:152}, follow the road east into the {zone:1422}. The Scarlet Crusade's tents stand just past Felstone Farm, between {area:199} and {area:200}. Torch the command tent with the {item:12814} and plant the Scourge banner. Careful: the Scarlets around the tents reach 54 and the Invokers cast: come in from the side nearest the command tent and leave the others be.`
+- `forever/horde/50-60/02-felwood`: `From the {area:152}, follow the road east into the {zone:1422}. The Scarlet Crusade's tents stand just past Felstone Farm, between {area:199} and {area:200}. Torch the command tent with the {item:12814} and plant the Scourge banner. Careful: the Scarlets around the tents reach 54 and the Invokers cast: come in from the side nearest the command tent and leave the others be.`
+- `forever/horde/50-60/02-felwood`: `{npc:8659} takes the ravasaur claws from Un'Goro; he stands at the top of a tower in the Drag.`
+- `forever/horde/50-60/02-felwood`: `{npc:8659}, at the top of a tower in the Drag`
+- `forever/horde/50-60/02-felwood`: `The Makrinni Burrowers (50-51) dig in the sands just east of the ruins, on the way north-east; they and the buried caches there give up the Highborne Treasure Fragments.`
+- `forever/horde/50-60/02-felwood`: `Rimtori's camp is at the east end of the base camp. Read the {object:151286} there: on Forever the Sin'dorei Tome beside it then asks for the seals of the camp's three officers.` → maybe `Rimtori's camp is at the east end of the base camp. On Forever the Sin'dorei Tome beside the {object:151286} then asks for the seals of the camp's three officers.`
+- `forever/horde/50-60/02-felwood`: `Back to the Sin'dorei Tome: hand in the seals, then use it to call {npc:8578}.\nCareful: Rimtori is level 55, and which crystal is linked to him is random: each of the other two summons a hostile infernal instead. Start at full health.`
+- `forever/horde/50-60/02-felwood`: `{npc:4485} is in the {object:172958}, {npc:3326} in the {object:172960} and {npc:8659} at the top of a tower in the Drag.`
+- `forever/horde/50-60/02-felwood`: `Follow the road north-east to {area:1767}. The Warpwood Moss Flayers and Shredders on the east side of the woods each carry a {item:11503}; Angerclaw Grizzlies and Felpaw Ravagers roam the same woods for Talo, and their organs are {npc:10920}'s.` → maybe `Follow the road north-east to {area:1767}: Angerclaw Grizzlies and Felpaw Ravagers roam the woods for Talo, and their organs are {npc:10920}'s. {npc:9529}'s {item:11503} comes from the Warpwood elementals inside {area:1768}, next.`
+- `forever/horde/50-60/02-felwood`: `Below ground`
+- `forever/horde/50-60/03-winterspring`: `Linken's letter`
+- `forever/horde/50-60/03-winterspring`: `{npc:10881} and {npc:14728} stand on {area:1641}. Each of Rumstag's donations takes sixty Wool, Silk or Mageweave from your bags: hand in what you carry, skip the rest.` → maybe `{npc:10881} and {npc:14728} stand on the central rise, not on {area:1641}. Each of Rumstag's donations takes sixty Wool, Silk or Mageweave from your bags: hand in what you carry, skip the rest.`
+- `forever/horde/50-60/03-winterspring`: `{npc:9087} buys {item:11040} grown from your {quest:3761}. {quest:3782} wants ten, and the {item:11020} gives one try every ten minutes: take it only if you already have the grain.`
+- `forever/horde/50-60/04-azshara`: `{npc:5901} camps on the shore just north of {area:392}.` → maybe `{npc:5901} camps on the shore just south of {area:392}, at the water's edge.`
+- `forever/horde/50-60/04-azshara`: `{npc:8659}, at the top of a tower in the Drag`
+- `forever/horde/50-60/04-azshara`: `{npc:15188}, {object:172957}: keep it for {zone:1451}` → maybe `{npc:15188}, {object:172982}: keep it for {zone:1451}`
+- `forever/horde/50-60/04-azshara`: `{npc:6522} stands in the {object:36073}.`
+- `forever/horde/50-60/04-azshara`: `{npc:10778}'s farm is the first one east of the {area:152}. Jabbering Ghouls on the farm carry the other half of her charm; {npc:11075} guards the cauldron in the field.\nCareful: One or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron.` → maybe `{npc:10778}'s farm is the first one east of the {area:152}. {npc:11075} guards the cauldron in the field. Careful: one or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `East along the road past {area:199}, {npc:11077} guards the cauldron at {area:200}: kill him for the key, then use the cauldron.` → maybe `East along the road past {area:199}, {npc:11077} carries the key to the cauldron at {area:200}.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `{npc:10739} camps by the {area:202}, beside the cauldron; his bears roam the hills north and east of it.` → maybe `{npc:10739} waits inside the farmhouse at the {area:202}, by the cauldron; his bears roam the hills north and east of it, towards the {zone:1423}.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `The doll's head and its two sides lie in the houses around {npc:10926}; join them from your bags.` → maybe `The doll's head and its two sides are in the houses around {npc:10926}.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Plaguehounds and their runts roam the shores of the lake south-west of the chapel; Plaguebats and Carrion Grubs share the ground. Careful: the biggest Plaguehounds are 56, pull them one at a time.\nThe shattered sword lies on the ground north-west of the lake.` → maybe `Plaguehounds and their runts roam the shores of the lake south-west of the chapel; Plaguebats and Carrion Grubs share the ground. The {item:12957} lies at the bottom of the gorge west of {area:2264}. Careful: the biggest Plaguehounds are 56, pull them one at a time.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `The book lies in the ruined inn of {area:2627}; the undead in the town are 54-56, so pull them one at a time.\nThe Large Termite Mounds stand all over the hills east of {area:2627}. Use the {item:15042} on each mound you pass.\nCareful: Ziggurat Protectors (58, elite) stand by the ziggurats east and north-east of the town: take the mounds nearer the town and stay clear of them.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Ride south to {area:2264}, on the road. {item:15447} spoils within ten minutes: kill the town's Scourge quickly and grind the seven pieces with the {item:15454} at once.\nCareful: Unseen Servants call for help within 25 yd once they drop to 40% health. Out of combat they also turn invisible with {spell:10228}. If a call for help happens inside the town, a large number of mobs can join the fight. Fighting near the outskirts lowers this risk.\nWith {quest:5211} in your log (from {npc:11063} at the start of this guide), the Scourge around the town leave Darrowshire Spirits: talk to each one to free it. Free them before you start on the {item:15447}.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Back north-east to the {area:192}: knights and magi work the camp, the medics and hunters camp south of it. Set {npc:11615}'s termite barrel down in the middle of the lumber mill while you are there.\nCareful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}: give it room.` → maybe `Back north-east at the {area:192}, knights and magi work the camp, and the medics and hunters camp south of it. {npc:11615}'s barrel of termites goes on the crate in the middle of the lumber mill, and the {object:177491} that appears finishes {quest:5902} and gives the next part for {npc:11615}. Careful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Ride south-east to {area:201}, the farm under the eastern hills: {npc:11078} (58) guards its cauldron. Kill him for the key, then use the cauldron.\nCareful: Soulwrath is about two levels over you here: clear the ghouls around the cauldron first, start at full health and use your cooldowns on him.` → maybe `{area:201} is the farm under the eastern hills to the south-east, and {npc:11078} (58) carries the key to its cauldron.\nCareful: Soulwrath is about two levels over you here, and ghouls stand around the cauldron.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Ride north-west to {area:1763}. The four braziers stand among the Shadow Council's buildings; use the Cleansed Water on each one.\nCareful: Shadow Council mobs of level 53-55 fill the cave and often come in linked groups, many with stuns: pull them one group at a time.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `{npc:9861}, {npc:9860} and {npc:9517} (57) wait at the back of {area:1770}, the cave in {area:1763}'s north. Clear the tunnel as you go.\nCareful: The three bosses fight as a group. Kill the nearby mobs first so you don't pull extra enemies.` → maybe `{npc:9861}, {npc:9860} and {npc:9517} (57) wait at the back of {area:1770}, the cave in {area:1763}'s north. Clear the tunnel as you go. Careful: the three bosses fight as a group: kill the nearby mobs first so you don't pull extra enemies. The cultists drop Corrupted Soul Shards only while you carry a {item:11511}, which {npc:9529} hands out on request once Cleansing Felwood is done: without one, the shards are not there to get.`
+- `forever/horde/50-60/05-eastern-plaguelands`: `Lead {npc:11018} out through the cave: she fights beside you, and the cultists you didn't clear on the way in come at you both. {npc:11019} takes her report at the {area:2479}, next.` → maybe `Escort {npc:11018}: she first goes to where Lightforge and her gear are held, then out through the cave. Keep her alive: she fights beside you, and the cultists you didn't clear on the way in come at you both. {npc:11019} takes her report at the {area:2479}, next.`
+- `forever/horde/50-60/06-silithus`: `{npc:9299} has already met you: drink the {item:11243} at the graveyard just east of {area:976} and find him, as a ghost, in the rocky crevice due north of it.` → maybe `{npc:9299} has already met you. He is seen only as a ghost, after the {item:11243}, in the rocky crevice due north of the graveyard just east of {area:976}.`
+- `forever/horde/50-60/06-silithus`: `The flight lands at {area:541}: {npc:8737} stands by the cave a few steps from the flight master, {npc:9117} inside it.` → maybe `The flight lands at {area:541}. {npc:8737} stands by the cave a few steps from the flight master, and {npc:9117} is inside it.`
+- `forever/horde/50-60/06-silithus`: `The {object:180503} lies in the outpost: read it and take its torn page back to {npc:15174}.` → maybe `The {object:180503} lies in the outpost, and its torn page goes back to {npc:15174}.`
+- `forever/horde/50-60/06-silithus`: `Ride north-east to {area:3447}.`
+- `forever/horde/50-60/06-silithus`: `Collect twenty Encrypted Twilight Texts from the cultists here, ten for {npc:15306} and ten for Ortell. Take them from the Twilight Avengers and Geolords; leave the Flamereavers and Stonecallers (59-60).` → maybe `Collect twenty Encrypted Twilight Texts, ten for {npc:15306} and ten for Ortell. The {area:2739} holds only elementals: the texts drop from the Twilight's Hammer cultists of the Vanguard in the far south-west, the Post in the west and the Outpost west of {area:3425}. Take them from the Twilight Avengers and Geolords; leave the Flamereavers and Stonecallers (59-60).`
+- `forever/horde/50-60/06-silithus`: `Ride east to {area:537}, climb it and use {npc:10541} at the lava vent near the top, then ride back west to {npc:10302}.`
+- `forever/horde/50-60/06-silithus`: `{npc:9684}'s lair is just south of the pylon. Use {npc:9619}'s bait there; {npc:9684} is level 56 and hits hard, so start at full health.`
+- `forever/horde/50-60/06-silithus`: `Lead {npc:9999} north to {area:541}. When he faints, use {item:11804} on him to wake him.`
+- `forever/horde/50-60/07-felwood`: `Only if {npc:11019} sent you after {npc:9518} (the {item:13140}'s chain): on the ride north, turn west into {area:1763}. {npc:9518} (56) stands by the remains of Trey Lightforge at the edge of the camp, well under you now; Trey's remains go back to {npc:11019} at the end of this guide.` → maybe `Only if {npc:11019} sent you after {npc:9518} (the {item:13140}'s chain): on the ride north, turn west into {area:1763} and go into {area:1770}, the cave at the back of the camp. {npc:9518} (56) and the remains of Trey Lightforge are inside: kill her first, then the remains take her quest and give the next, which goes back to {npc:11019} at the end of this guide.`
+- `forever/horde/50-60/07-felwood`: `Trey Lightforge's remains lie at the edge of the {area:1763} camp, west of the road: they go back to {npc:11019} at the end of this guide.`
+- `forever/horde/50-60/07-felwood`: `Ride north to {area:2255}.`
+- `forever/horde/50-60/07-felwood`: `Scare {npc:10978} with {npc:10980}` → maybe `Scare {npc:10978} with {item:12928}`
+- `forever/horde/orc/01-durotar`: `{npc:5887} stands outside the Den. {area:639} is the hill just south of it: drink the {item:6635} there to see the {npc:5891}, then take the {item:6656} back to {npc:5887}.`
+- `forever/horde/skyborne/01-zephras-isle`: `Jump off the top of the watchtower and use {spell:1259416} to float down to {npc:251361}, west of the tower.` → maybe `{spell:1259416} floats down from the top of the watchtower to {npc:251361}, west of the tower.`
+- `forever/horde/skyborne/01-zephras-isle`: `{npc:252382}, beside {npc:251968}: {quest:97243}`
+- `forever/horde/skyborne/01-zephras-isle`: `{npc:268602}, on the hill west of the falls just north of the watchtower`
+- `forever/horde/skyborne/01-zephras-isle`: `Back to {npc:268592}. Wait for him to light the {npc:268762}, then carry the flame straight to the {npc:268679} beside {npc:252382} in {area:16638} before the timer runs out.`
+- `forever/horde/skyborne/01-zephras-isle`: `{npc:251968} sends you on to Kalimdor. Once you have trained, board the skycutter at the dock on {area:16638}'s south-west edge: it flies to northern {zone:1412}, where {npc:259119} waits.` → maybe `{npc:251968} sends you on to Kalimdor. The skycutter at the dock on {area:16638}'s south-west edge flies to northern {zone:1412}, where {npc:259119} waits.`
+- `forever/horde/skyborne/01-zephras-isle`: `{npc:269068} wants tauren incense: buy its four parts from {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier, then combine them into {item:278078}.` → maybe `{npc:269068} wants tauren incense, made from four parts that {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier sell.`
+- `forever/horde/skyborne/01-zephras-isle`: `Into {zone:1412}`
+- `forever/horde/skyborne/01-zephras-isle`: `Take {zone:1456}'s west lift down: the road at its foot runs south-east across {zone:1412} to the {zone:1413}.`
+- `forever/horde/skyborne/01-zephras-isle`: `Into {zone:1413}`
+- `forever/horde/skyborne/01-zephras-isle`: `The road from {zone:1412} meets the {area:458} at {area:378}: {npc:10378}, the wind rider master, stands beside {npc:3418} on your way north to the Crossroads.`
+- `forever/horde/skyborne/01-zephras-isle`: `Learn the flight path from {npc:3615} on the tower platform. {area:380}' own quests come after {zone:1421}, in the {zone:1413} guide.`
+- `forever/horde/skyborne/01-zephras-isle`: `{npc:3293} camps beside the road north to {zone:1454}, below {area:370}. The stolen sacks lie along the road just east of him.` → maybe `Leave {zone:1454} by the main gate and follow the road south: {npc:3293} camps beside it, below {area:370}. The stolen sacks lie along the road just east of him.`
+- `forever/horde/skyborne/01-zephras-isle`: `From {npc:3293}'s camp, go on to {zone:1454}'s main gate, a few hundred yards away. The next guide starts in {zone:1454}: Thrall takes {quest:95350}, and the zeppelin leaves for {zone:1420} and {zone:1421}.` → maybe `Back north up the road to {zone:1454}'s main gate, a few hundred yards away. The next guide starts in {zone:1454}: Thrall takes {quest:95350}, and the zeppelin leaves for {zone:1420} and {zone:1421}.`
+- `forever/horde/tauren/01-mulgore`: `Back to {npc:5888} in the camp. The {npc:5891} waits on the mesa east of the camp: drink the {item:6635} there to see it, then take the {item:6656} back to the Seer.`
+- `forever/horde/tauren/01-mulgore`: `Follow the road north out of {area:220}. {npc:265810} waits on the road just south of {area:222}; /sit by her campfire until you get {spell:1229451}. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof, on the {zone:1456} stop, or in the western {zone:1413} for engineering.` → maybe `{npc:265810} waits on the road just south of {area:222}, north out of {area:220}, and sitting by her campfire gives {spell:1229451}. With a profession learned, Kaga also offers its Camping 101, which its trainer takes: in Bloodhoof, on the {zone:1456} stop, or in the western {zone:1413} for engineering.`
+- `forever/horde/tauren/01-mulgore`: `The dwarves of the {area:404} carry the Prospector's Picks. Smash them at the dwarves' forge in the digsite.`
+- `forever/horde/tauren/01-mulgore`: `{npc:269068} wants tauren incense: buy its four parts from {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier, then combine them into {item:278078}.` → maybe `{npc:269068} wants tauren incense, made from four parts that {npc:3014} the herbalist, {npc:3012} the enchanting supplier, {npc:3005} the leatherworking supplier and {npc:3027} the cooking supplier sell.`
+- `forever/horde/troll/01-durotar`: `{npc:5887} stands outside the Den. {area:639} is the hill just south of it: drink the {item:6635} there to see the {npc:5891}, then take the {item:6656} back to {npc:5887}.`
+- `forever/horde/undead/01-tirisfal-glades`: `{npc:6390} waits in the mausoleum on the hill just north of town: open the gate and fight him.` → maybe `{npc:6390} waits in the mausoleum on the hill just north of town, and the gate's trigger lets him out.`
+- `forever/reputation/darkspear-trolls`: `The training weapons lie on the ground in the Den and among the boars to the north. For the peons: target a sleeping {npc:10556} and use the {item:16114} on it.` → maybe `The training weapons lie on the ground in the Den and among the boars to the north.`
+- `forever/reputation/orgrimmar`: `The training weapons lie on the ground in the Den and among the boars to the north. For the peons: target a sleeping {npc:10556} and use the {item:16114} on it.` → maybe `The training weapons lie on the ground in the Den and among the boars to the north.`
+- `forever/reputation/orgrimmar`: `{npc:3216} is in the {object:172960}. Tell him he may speak openly and click through his story.` → maybe `{npc:3216} is in the {object:172960}, and his whole story counts once he is told he may speak openly.`
+- `forever/reputation/orgrimmar`: `The Razormane camps and the supply crates are north-east of the town; {npc:267307}, an elite boar, sits deep in the {area:1699} cave there. The Witchwing harpies nest far to the north-west. The {npc:10668} lies north-east of {area:378}, in the south: right-click it. Raptors and plainstriders are everywhere.` → maybe `The Razormane camps and the supply crates are north-east of the town; {npc:267307}, an elite boar, sits deep in the {area:1699} cave there. The Witchwing harpies nest far to the north-west. The {npc:10668} lies north-east of {area:378}, in the south. Raptors and plainstriders are everywhere.`
+- `forever/reputation/orgrimmar`: `Savannah Prowlers lie west and north of the Crossroads. {quest:876} leads the Witchwing harpies in the far north-west. Then {npc:3338} gives you the {item:10327}: blow it beside the kodo bones at {object:147524}, north of the town, and kill the white lion.` → maybe `Savannah Prowlers roam west and north of the Crossroads, and {quest:876} leads the Witchwing harpies in the far north-west. {quest:881}, a white lion, appears at the kodo bones of {object:147524}, north of the town.`
+- `forever/reputation/orgrimmar`: `Kill the Reclaimers and Surveyors, then walk up to the book inside the ring of stone pillars. Read the {object:151286} there to start the next quest: break the crystals around the circle, kill the guard that comes, then {npc:8578}.`
+- `forever/reputation/thunder-bluff`: `{area:17044} is the tauren burial ground north of {faction:81}. Use the {item:273015} on the Gnawed Corpses. {npc:264082} waits at the heart of it; her body carries a {item:273658}: read it to start {quest:96294}.` → maybe `{area:17044} is the tauren burial ground north of {faction:81}. {npc:264082} is at its heart, and her body carries a {item:273658} that starts {quest:96294}.`
+- `forever/reputation/thunder-bluff`: `{npc:9076} takes the soil. {npc:9087} sells the {item:11020} (1 gold) and Packets of Tharlendris Seeds (10 silver each). With a seed packet and 2 {quest:3761} in your bags, use the pouch: it grows an {item:11024}, once every 10 minutes. Open each casing: about one in three holds 1 to 5 {item:11040}, the rest common herbs. Use the pouch whenever it is ready while you follow the rest of this guide.` → maybe `{npc:9076} takes the soil. The {item:11020} grows an {item:11024} from a seed packet and 2 {quest:3761} once every 10 minutes, and about one casing in three holds 1 to 5 {item:11040}, the rest common herbs.`
+- `forever/reputation/undercity`: `The {object:164662} are all around the village. {quest:380} is the mine north-west; the {npc:271961} hang inside. {npc:1919} waits at the ruined camp by the road north-east: bury his remains at {object:178090}, in the front row of the village graveyard.` → maybe `The {object:164662} are all around the village. {quest:380} is the mine to the north-west, with the {npc:271961} inside. {npc:1919} is at the ruined camp by the road to the north-east, and {object:178090} is in the front row of the village graveyard.`
+- `forever/reputation/undercity`: `Use the {item:286176} on five Deathguards around {area:159}. For {quest:99141}, talk to {npc:1496} west of {area:159}, {npc:251001} at the waystation east of it and {npc:10666} on the road. The Rot Hide gnolls dig at the mass grave north of {area:159}. The {npc:1525} walk around the old bridge west of {area:159}; the dry branches lie under the trees there. Darkhounds roam everywhere.` → maybe `The Deathguards are around {area:159}: Dillinger west of town, Kristof at the waystation east of it and {npc:10666} on the road. The Rot Hide gnolls dig at the mass grave north of {area:159}, the {npc:1525} walk around the old bridge west of it with the dry branches under the trees there, and Darkhounds roam everywhere.`
+- `forever/reputation/undercity`: `{area:152} is the Forsaken camp on the road from Tirisfal into the {zone:1422}. {npc:10837}'s chain sends you against the Scourge cauldrons of the {zone:1422}: about 820 {faction:68} reputation. Take a {item:12814} from the box beside him; burn the command tent of the Scarlet camp between {area:200} and {area:199} and plant the {item:12807} beside it.`
+- `forever/reputation/undercity`: `{npc:11075} guards the cauldron at {area:199}. Click the cauldron after the kill to start {quest:5230}. Mark the four towers of Andorhal with the {item:12815} at their doors.`
+- `forever/reputation/undercity`: `The Noxious Plaguebats fly in the south of the zone, the Monstrous Plaguebats further north-west. {area:2276} is north-west of {area:2268}; the {item:15847} lies inside. Do {area:2264} last: its Scourge drop {item:15447}, which lasts only 10 minutes. With 7 in your bags, use the {item:15454} at once for the {item:15448}.` → maybe `Noxious Plaguebats fly in the south of the zone and Monstrous Plaguebats further north-west. {area:2276}, with the {item:15847} inside, is north-west of {area:2268}. The Scourge at {area:2264} drop {item:15447}, which lasts only 10 minutes.`
+- `forever/reputation/undercity`: `{area:978} is a level 44 to 54 dungeon in northern {zone:1446}; a level 60 can clear the way alone, or bring a group. {npc:7272}, an elite troll, guards his tomb in the instance: kill him and read the {object:142715} there.` → maybe `{area:978} is a level 44 to 54 dungeon in northern {zone:1446}; a level 60 can clear the way alone, or bring a group. {npc:7272}, an elite troll, guards his tomb and the {object:142715} in the instance.`
+- `forever/reputation/undercity`: `Read {item:9323} at the altar of {area:353} to call {npc:2707}, an elite level 55 spider: she drops her venom every time.`

@@ -201,9 +201,8 @@ return {
 
 	-- Step 41: The Twilight cult
 	["The Twilight cult"] = "Twilight tarikatı",
-	-- {area:16723} Sunnyglade · {item:266148} Farmers' Mementos · {item:4338} Mageweave Cloth · {npc:263613} Brother Lowley · {area:16724} Farholde Keep · {quest:94885} Field Marshal's Log · {npc:256899} Chogg'Zac · {npc:263380} Ghostmaw
-	-- plural, as words: Twilight Raiders = {npc:256952} Twilight Raider
-	["The cultists fill the streets and fields of {area:16723}. Start at the ritual circles in the middle (fill Claire's catalyst there), then work west through the burnt houses to the edge of town. The charms, pages and finger bones drop from the cultists; keep the {item:266148} the Twilight Raiders drop: five, one for each grave west of Elbrim's farm.\nKeep the {item:4338} they drop: {npc:263613} in {area:16724} asks for twenty when you are back there. Now and then a cultist drops the {quest:94885}: right-click it to start the quest.\nCareful: {npc:256899}, an elite ogre (level 41), walks the western streets of {area:16723}, around 44-47,47-52. Pull the cultists out towards you and let him pass; players died here more than anywhere else in the zone.\n{npc:263380}, the river's elite (level 42), can wander up from the south-western fields: let him pass."] = "Tarikatçılar {area:16723} kasabasının sokaklarını ve tarlalarını dolduruyor. Ortadaki ayin çemberlerinden başla (Claire'in katalizörünü orada doldur), sonra yanık evlerin arasından batıya, kasabanın kenarına kadar çalış. Tılsımlar, sayfalar ve parmak kemikleri tarikatçılardan düşer. Twilight Raider yaratıklarının düşürdüğü {item:266148} eşyalarını sakla: Elbrim'in çiftliğinin batısındaki her mezar için bir tane, toplam beş.\nDüşürdükleri {item:4338} kumaşını sakla: {area:16724} kalesindeki {npc:263613} oraya döndüğünde yirmi tane ister. Arada bir tarikatçı {quest:94885} düşürür: görevi başlatmak için ona sağ tıkla.\nDikkat: elit bir ogre (seviye 41) olan {npc:256899}, {area:16723} kasabasının batı sokaklarında, yaklaşık 44-47,47-52 çevresinde dolaşıyor. Tarikatçıları kendine doğru çekip geçmesine izin ver. Bölgede oyuncuların en çok öldüğü yer burası.\nNehrin elit yaratığı {npc:263380} (seviye 42) güneybatı tarlalarından yukarı gelebilir: geçmesine izin ver.",
+	-- {area:16723} Sunnyglade · {npc:263613} Brother Lowley · {area:16724} Farholde Keep · {item:4338} Mageweave Cloth · {npc:256899} Chogg'Zac · {npc:263380} Ghostmaw
+	["The cultists fill the streets and fields of {area:16723}, and any of them can drop the charms, pages and finger bones.\n{npc:263613} in {area:16724} asks for twenty {item:4338} later, and the cultists drop it.\nDanger: {npc:256899}, an elite level 41 ogre, walks the western streets of {area:16723} around 44-47,47-52. More players died here than anywhere else in the zone.\n{npc:263380}, a level 42 elite from the river, can wander up from the south-western fields."] = "Tarikatçılar {area:16723} kasabasının sokaklarını ve tarlalarını doldurur, herhangi biri tılsımları, sayfaları ve parmak kemiklerini düşürebilir.\n{area:16724} kalesindeki {npc:263613} sonra yirmi {item:4338} ister, onu da tarikatçılar düşürür.\nTehlike: seviye 41 elit bir ogre olan {npc:256899}, {area:16723} kasabasının batı sokaklarında, 44-47,47-52 civarında dolaşır. Bölgede en çok oyuncu burada öldü.\nNehirden gelen seviye 42 elit {npc:263380}, güneybatıdaki tarlalardan yukarı çıkabilir.",
 	-- {item:269990} Crystal Catalyst
 	["fill the {item:269990} at the ritual circles"] = "{item:269990} eşyasını ayin çemberlerinde doldur",
 	-- {item:266148} Farmers' Mementos
@@ -213,8 +212,7 @@ return {
 	["{quest:94885}: only if a cultist dropped the log"] = "{quest:94885}: yalnızca bir tarikatçı günlüğü düşürdüyse",
 
 	-- Step 42: Loose Soil
-	-- {item:266148} Farmers' Mementos
-	["Back north-east to the loose soil west of Elbrim's farm: bury the {item:266148} there, one in each grave."] = "Kuzeydoğuya, Elbrim'in çiftliğinin batısındaki gevşek toprağa dön: {item:266148} eşyalarını oraya, her mezara bir tane göm.",
+	["The loose soil is north-east, west of Elbrim's farm, and each grave takes one memento."] = "Gevşek toprak kuzeydoğuda, Elbrim'in çiftliğinin batısında. Her mezar bir hatıra alır.",
 	-- {object:621813} Loose Soil (no name in this language: may be words) · {item:266148} Farmers' Mementos
 	-- plural, as words: Twilight Raiders = {npc:256952} Twilight Raider
 	["{object:621813}, west of Elbrim's farm: each grave takes one of the {item:266148} the Twilight Raiders drop"] = "{object:621813}, Elbrim'in çiftliğinin batısında: her mezar Twilight Raider yaratıklarının düşürdüğü {item:266148} eşyalarından birini alır",
@@ -365,7 +363,6 @@ return {
 	-- Step 69: Level 44 on the Eastsea pirates
 	["Level 44 on the Eastsea pirates"] = "Eastsea korsanlarıyla seviye 44",
 	-- {quest:95124} Admiral Lamora · {npc:259758} Gul'gash · {area:1517} Uldaman
-	-- was: ["Before the second wave: its raiders and bombardiers (43-45) and the pirates' ships after them are a level over you below 44.4. Top up on the first camp's buccaneers and musketeers (41-43) at its south-west end, away from the port. {npc:259758}, a rare elite of level 49, roams these cliffs: if you see him, keep well away. Or, with a group, run the {area:1517} dungeon instead."] = "Vor der zweiten Welle: Ihre Plünderer und Bombardiere (43-45) und danach die Schiffe der Piraten sind unter 44.4 eine Stufe über dir. Füll an den Freibeutern und Musketieren (41-43) des ersten Lagers an dessen südwestlichem Ende auf, weg vom Hafen. {npc:259758}, ein Rare-Elite der Stufe 49, streift über diese Klippen: Wenn du ihn siehst, halte dich fern. Oder lauf stattdessen mit einer Gruppe den Dungeon {area:1517}."
 	["Before the second wave: its raiders (44-45), bombardiers (43-44) and {quest:95124}'s ships after them (45) are more than a level over you below 44. Top up on the first camp's buccaneers and musketeers (41-43) at its south-west end, away from the port. {npc:259758}, a rare elite of level 49, roams these cliffs: if you see him, keep well away. Or, with a group, run the {area:1517} dungeon instead."] = "İkinci dalgadan önce: akıncıları (44-45), bombardıman topçuları (43-44), ardından da {quest:95124} gemileri (45), 44'ün altındaysan senden bir seviyeden fazla yüksek. Limandan uzakta, ilk kampın güneybatı ucundaki Buccaneer ve Musketeer yaratıklarıyla (41-43) seviyeni tamamla. 49. seviye rare elit {npc:259758} bu kayalıklarda dolaşıyor: görürsen ondan iyice uzak dur. Ya da grubun varsa onun yerine {area:1517} zindanını yap.",
 	-- {npc:257901} Eastsea Buccaneer
 	["grind on {npc:257901}"] = "Kas: {npc:257901}",
@@ -427,7 +424,7 @@ return {
 
 	-- Step 80: The Monster Surfaces
 	-- {npc:260244} Monstrous Threshadon · {npc:257001} Old Rot-Chum
-	["The {npc:260244} comes up when you call him: right-click the thing floating in the water at the arrow, in the shallows south-west of the port, and he surfaces there. {npc:257001}, an elite, walks the shore close by: give him room."] = "{npc:260244} sen çağırınca yüzeye çıkar: limanın güneybatısındaki sığlıklarda, okun gösterdiği yerde suda yüzen şeye sağ tıkla, orada su yüzüne çıkar. Elit {npc:257001} yakında kıyıda yürüyor: ona yol ver.",
+	["The {npc:260244} only surfaces when called with the bait, in the shallows south-west of the port. {npc:257001}, an elite, walks the shore close by."] = "{npc:260244} yalnız yemle çağrılınca, limanın güneybatısındaki sığlıkta yüzeye çıkar. Elit {npc:257001} hemen yakında kıyıda dolaşır.",
 	-- {item:268633} Sea Monster's Head
 	["{item:268633}, where the Threshadon surfaces when you call him"] = "{item:268633}, Threshadon'u çağırınca su yüzüne çıktığı yerde",
 
@@ -516,7 +513,7 @@ return {
 	-- {area:16724} Farholde Keep
 	["Back to {area:16724}"] = "Dönüş: {area:16724}",
 	-- {area:16724} Farholde Keep
-	["Your hearthstone is bound at {area:16724}'s inn: use it, or ride back south to the keep."] = "Hearthstone'un {area:16724} hanına bağlı: onu kullan ya da güneye, kaleye geri sür.",
+	["The hearthstone is bound at {area:16724}'s inn."] = "Hearthstone {area:16724} kalesinin hanına bağlı.",
 
 	-- Step 103: Farholde Keep
 	-- {npc:260070} Bertrand Ironbrow · {npc:257558} Demar Brant · {npc:257591} Ashe Amberhall

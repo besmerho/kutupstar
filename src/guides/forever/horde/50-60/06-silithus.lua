@@ -25,7 +25,7 @@ return {
 
 	-- Step 4: Gaeriyan
 	-- {npc:9299} Gaeriyan · {item:11243} Videre Elixir · {area:976} Gadgetzan
-	["{npc:9299} has already met you: drink the {item:11243} at the graveyard just east of {area:976} and find him, as a ghost, in the rocky crevice due north of it."] = "{npc:9299} seninle zaten tanıştı: {area:976} kasabasının hemen doğusundaki mezarlıkta {item:11243} iç ve hayaletken onu mezarlığın tam kuzeyindeki kayalık yarıkta bul.",
+	["{npc:9299} has already met you. He is seen only as a ghost, after the {item:11243}, in the rocky crevice due north of the graveyard just east of {area:976}."] = "{npc:9299} seninle zaten tanıştı. Yalnız {item:11243} sonrasında hayalet olarak görünür, {area:976} kasabasının hemen doğusundaki mezarlığın tam kuzeyindeki kayalık yarıkta.",
 
 	-- Step 5: Sprinkle
 	-- {item:12928} Umi's Mechanical Yeti · {npc:7583} Sprinkle · {area:976} Gadgetzan · {npc:10977} Quixxil · {npc:10978} Legacki
@@ -41,6 +41,8 @@ return {
 	["Inside"] = "İçeride",
 
 	-- Step 9: Gaeriyan
+	-- {object:148504} A Conspicuous Gravestone · {area:976} Gadgetzan · {npc:8737} Linken
+	["Alive again, go to {object:148504} in the graveyard just east of {area:976} and use it: it takes the quest. {npc:8737}'s sword goes back to {npc:8737} in Un'Goro: keep it."] = "Dirildikten sonra {area:976} kasabasının hemen doğusundaki mezarlıkta {object:148504} yanına git ve kullan: görevi alır. {npc:8737} adlı NPC'nin kılıcı Un'Goro'daki {npc:8737} yanına geri gider: sakla.",
 	-- {quest:3914} Linken's Sword · {npc:8737} Linken
 	["{quest:3914} goes back to {npc:8737} in Un'Goro: keep it."] = "{quest:3914}, Un'Goro'daki {npc:8737} adlı NPC'ye geri gider: sakla.",
 
@@ -56,11 +58,11 @@ return {
 
 	-- Step 12: Marshal's Refuge
 	-- {area:541} Marshal's Refuge · {npc:8737} Linken · {npc:9117} J.D. Collie
-	["The flight lands at {area:541}: {npc:8737} stands by the cave a few steps from the flight master, {npc:9117} inside it."] = "Uçuş {area:541} sığınağına iner: {npc:8737} uçuş ustasından birkaç adım ötedeki mağaranın yanında, {npc:9117} içinde duruyor.",
+	-- was: ["The flight lands at {area:541}: {npc:8737} stands by the cave a few steps from the flight master, {npc:9117} inside it."] = "Der Flug landet in {area:541}: {npc:8737} steht ein paar Schritte vom Flugmeister entfernt bei der Höhle, {npc:9117} drinnen."
+	["The flight lands at {area:541}. {npc:8737} stands by the cave a few steps from the flight master, and {npc:9117} is inside it."] = "Uçuş {area:541} sığınağına iner. {npc:8737} uçuş ustasından birkaç adım ötedeki mağaranın yanında, {npc:9117} de içinde duruyor.",
 	-- {npc:9117} J.D. Collie
 	["{npc:9117}, below ground"] = "{npc:9117}, yer altında",
 	-- {quest:3942} Linken's Memory · {npc:9116} Eridan Bluewind · {area:2479} Emerald Sanctuary · {zone:1448} Felwood
-	-- was: ["Keep {quest:3942}: {npc:9116} is at the {area:2479}, on the next guide's way through {zone:1448}."] = "Behalte {quest:3942}: {npc:9116} ist im Refugium ({area:2479}), auf dem Weg des nächsten Guides durch den {zone:1448}."
 	["Keep {quest:3942}: {npc:9116} is at the {area:2479}, on the last guide's way through {zone:1448}."] = "{quest:3942} görevini sakla: {npc:9116}, son rehberin {zone:1448} yolunda {area:2479} kesiminde.",
 	-- {item:12928} Umi's Mechanical Yeti · {npc:10977} Quixxil
 	["Use {item:12928} on {npc:10977}"] = "{npc:10977} üzerinde {item:12928} kullan",
@@ -77,7 +79,6 @@ return {
 
 	-- Step 16: Cenarion Hold
 	-- {area:3077} Valor's Rest · {npc:15189} Beetix Ficklespragg
-	-- was: ["Ride west to the walled hold in the middle of the desert. {npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart."] = "Reite nach Westen zur ummauerten Festung mitten in der Wüste. {npc:15189} steht oben in seinem Gebäude: Geh drinnen hinauf, der Pfeil kann die Stockwerke nicht unterscheiden."
 	["Ride west from {area:3077} to the walled hold in the middle of the desert. {npc:15189} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart."] = "{area:3077} kesiminden batıya, çölün ortasındaki surlu kaleye sür. {npc:15189} binasının üst katında duruyor: içeriden yukarı çık, ok katları ayırt edemiyor.",
 
 	-- Step 17: Calandrath
@@ -92,7 +93,6 @@ return {
 
 	-- Step 19: Twilight Base Camp
 	-- plural, as words: Dust Stormers = {npc:11744} Dust Stormer · Desert Rumblers = {npc:11746} Desert Rumbler · Whirling Invaders = {npc:14455} Whirling Invader
-	-- was: ["The glowing tablet fragments lie around the Twilight camp in the far north-west; the Dust Stormers and Desert Rumblers there drop them too. Careful: the biggest Rumblers and the Whirling Invaders are 58: pull them one at a time."] = "Die leuchtenden Tafelbruchstücke liegen um das Lager des Schattenhammers im äußersten Nordwesten; die Staubstürmer und Wüstenrumpler dort lassen sie auch fallen. Vorsicht: Die größten Wüstenrumpler und die Wirbelnden Eindringlinge sind Stufe 58: Zieh sie einzeln."
 	["The glowing tablet fragments lie on the ground around the Twilight camp in the far north-west: pick them up. The Dust Stormers and Desert Rumblers there may carry them too. Careful: the biggest Rumblers and the Whirling Invaders are 58: pull them one at a time."] = "Parlayan tablet parçaları en kuzeybatıdaki Twilight kampının çevresinde yerde yatıyor: topla. Oradaki Dust Stormer ve Desert Rumbler yaratıkları da taşıyor olabilir. Dikkat: en büyük Rumbler'lar ve Whirling Invader'lar 58: tek tek çek.",
 
 	-- Step 20: Cenarion Hold
@@ -146,7 +146,7 @@ return {
 
 	-- Step 30: Sandy Cookbook
 	-- {object:180503} Sandy Cookbook · {npc:15174} Calandrath
-	["The {object:180503} lies in the outpost: read it and take its torn page back to {npc:15174}."] = "{object:180503} karakolda yatıyor: okuyup yırtık sayfasını {npc:15174} yanına geri götür.",
+	["The {object:180503} lies in the outpost, and its torn page goes back to {npc:15174}."] = "{object:180503} karakolda yatıyor, yırtık sayfası da {npc:15174} yanına geri gider.",
 
 	-- Step 31: Cenarion Hold
 	-- {npc:15189} Beetix Ficklespragg · {npc:15190} Noggle Ficklespragg
@@ -165,12 +165,11 @@ return {
 	["{npc:15196}, Terror of the Sands, is a level 59 elite scorpid patrolling the mountains by {npc:15190}'s satchel, at your level: a group choice. The wanted poster stands in the middle of the Hold; {npc:15182} pays out."] = "Terror of the Sands {npc:15196}, {npc:15190} adlı NPC'nin çantasının yanındaki dağlarda devriye gezen 59. seviye elit bir scorpid, senin seviyende: grup tercihi. Wanted ilanı kalenin ortasında duruyor, ödülü {npc:15182} verir.",
 
 	-- Step 34: Hermit Ortell
-	-- {area:3447} Ortell's Hideout
-	["Ride north-east to {area:3447}."] = "Kuzeydoğuya, {area:3447} saklanma yerine git.",
+	-- {area:3447} Ortell's Hideout · {area:2738} Southwind Village
+	["Ride south-east to {area:3447}, in the mountains south of {area:2738}."] = "Güneydoğuya, {area:2738} köyünün güneyindeki dağlarda {area:3447} saklanma yerine sür.",
 
 	-- Step 35: Noggle's Lost Satchel
 	-- {npc:15196} Deathclasp
-	-- was: ["The satchel lies in the mountains of the far south, past Bronzebeard's Encampment. Deathclasp, an elite scorpid, patrols near it: grab it while he is away."] = "Der Ranzen liegt in den Bergen im äußersten Süden, hinter Bronzebeards Lager. Totenstachel, ein Eliteskorpid, patrouilliert in der Nähe: Schnapp ihn dir, während er weg ist."
 	["The satchel lies in the mountains of the far south, past Bronzebeard's Encampment. {npc:15196}, an elite scorpid, patrols near it: grab it while he is away."] = "Çanta en güneydeki dağlarda, Bronzebeard's Encampment'ın ötesinde. Elit bir scorpid olan {npc:15196} yakınında devriye geziyor: o uzaktayken kap.",
 
 	-- Step 36: Deathclasp
@@ -184,9 +183,9 @@ return {
 	["{npc:15170}, if Brann's letter dropped for you"] = "Brann'ın mektubu düştüyse {npc:15170}",
 
 	-- Step 38: Twilight Base Camp
-	-- {npc:15306} Bor Wildmane
+	-- {npc:15306} Bor Wildmane · {area:2739} Twilight Base Camp · {area:3425} Cenarion Hold
 	-- plural, as words: Encrypted Twilight Texts = {item:20404} Encrypted Twilight Text · Twilight Avengers = {npc:11880} Twilight Avenger
-	["Collect twenty Encrypted Twilight Texts from the cultists here, ten for {npc:15306} and ten for Ortell. Take them from the Twilight Avengers and Geolords; leave the Flamereavers and Stonecallers (59-60)."] = "Buradaki tarikatçılardan yirmi Encrypted Twilight Text topla, on tanesi {npc:15306} için, on tanesi Ortell için. Onları Twilight Avenger ve Geolord'lardan al. Flamereaver ve Stonecaller'ları (59-60) bırak.",
+	["Collect twenty Encrypted Twilight Texts, ten for {npc:15306} and ten for Ortell. The {area:2739} holds only elementals: the texts drop from the Twilight's Hammer cultists of the Vanguard in the far south-west, the Post in the west and the Outpost west of {area:3425}. Take them from the Twilight Avengers and Geolords; leave the Flamereavers and Stonecallers (59-60)."] = "Yirmi Encrypted Twilight Text topla, onu {npc:15306} için, onu da Ortell için. {area:2739} içinde yalnız elementaller var: yazılar uzak güneybatıdaki Vanguard'ın, batıdaki Post'un ve {area:3425} kampının batısındaki Outpost'un Twilight's Hammer tarikatçılarından düşer. Twilight Avenger ve Geolord'lardan al. Flamereaver ve Stonecaller'lara (59-60) bulaşma.",
 	-- {npc:15306} Bor Wildmane
 	["ten for each quest: {npc:15306} takes his ten before Ortell"] = "Her görev için on tane: {npc:15306} kendi onunu Ortell'den önce alır",
 
@@ -211,7 +210,6 @@ return {
 
 	-- Step 45: Marshal's Refuge
 	-- {area:541} Marshal's Refuge · {npc:9997} Spraggle Frock
-	-- was: ["Through the pass and east along the northern cliffs to {area:541}. {npc:9997} stands beside the flight master."] = "Durch den Pass und nach Osten entlang der nördlichen Klippen nach {area:541}. {npc:9997} steht neben dem Flugmeister."
 	["You missed this on the Un'Goro guide's loop: through the pass and east along the northern cliffs to {area:541}. {npc:9997} stands beside the flight master."] = "Bunu Un'Goro rehberinin turunda kaçırdın: geçitten geçip kuzey kayalıkları boyunca doğuya, {area:541} sığınağına git. {npc:9997} uçuş ustasının yanında duruyor.",
 
 	-- Step 46: Krakle
@@ -219,8 +217,8 @@ return {
 	["You missed this on the Un'Goro guide's loop: {npc:10302} the goblin sits at {area:543}, just east of the pylon."] = "Bunu Un'Goro rehberinin turunda kaçırdın: goblin {npc:10302}, pylon'un hemen doğusunda {area:543} kaplıcalarında oturuyor.",
 
 	-- Step 47: Krakle's Thermometer
-	-- {area:537} Fire Plume Ridge · {npc:10541} Krakle's Thermometer · {npc:10302} Krakle
-	["Ride east to {area:537}, climb it and use {npc:10541} at the lava vent near the top, then ride back west to {npc:10302}."] = "Doğuya, {area:537} sırtına git, tırman ve tepeye yakın lav bacasında {npc:10541} kullan, sonra batıya, {npc:10302} yanına dön.",
+	-- {area:537} Fire Plume Ridge · {npc:10302} Krakle
+	["The lava vent is near the top of {area:537}, east of {npc:10302}."] = "Lav bacası {area:537} sırtının tepesine yakın, {npc:10302} doğusunda.",
 
 	-- Step 48: Krakle
 	-- {npc:10302} Krakle · {npc:9298} Donova Snowden · {zone:1452} Winterspring
@@ -241,8 +239,8 @@ return {
 	["Keep the bait for {npc:9684}'s lair, next (he is level 56)."] = "Yemi sıradaki {npc:9684} ini için sakla (seviye 56).",
 
 	-- Step 52: Lar'korwi
-	-- {npc:9684} Lar'korwi · {npc:9619} Torwa Pathfinder
-	["{npc:9684}'s lair is just south of the pylon. Use {npc:9619}'s bait there; {npc:9684} is level 56 and hits hard, so start at full health."] = "{npc:9684} adlı yaratığın ini pilonun hemen güneyinde. Orada {npc:9619} adlı NPC'nin yemini kullan. {npc:9684} seviye 56 ve sert vurur, canın tamken başla.",
+	-- {item:11568} Torwa's Pouch · {npc:9684} Lar'korwi
+	["{item:11568} holds the meat and the pheromone mixture. {npc:9684} is level 56 and hits hard."] = "{item:11568} eti ve feromon karışımını taşır. {npc:9684} seviye 56, sert vurur.",
 
 	-- Step 53: Ringo
 	-- {npc:9999} Ringo
@@ -252,7 +250,7 @@ return {
 	-- {npc:9999} Ringo
 	["Escort {npc:9999}"] = "{npc:9999} adlı NPC'ye eşlik et",
 	-- {npc:9999} Ringo · {area:541} Marshal's Refuge · {item:11804} Spraggle's Canteen
-	["Lead {npc:9999} north to {area:541}. When he faints, use {item:11804} on him to wake him."] = "{npc:9999} adlı NPC'yi kuzeye, {area:541} sığınağına götür. Bayıldığında onu uyandırmak için üzerinde {item:11804} kullan.",
+	["{npc:9999} faints along the way to {area:541}, and {item:11804} wakes him."] = "{npc:9999}, {area:541} kampına giderken yolda bayılır, {item:11804} onu ayıltır.",
 
 	-- Step 56: The Mighty U'cha
 	-- {area:541} Marshal's Refuge · {npc:9622} U'cha · {npc:9619} Torwa Pathfinder
@@ -264,7 +262,6 @@ return {
 
 	-- Step 59: Gadgetzan
 	-- {quest:2741} The Super Egg-O-Matic · {area:976} Gadgetzan
-	-- was: ["Fly to {area:976}. Still carrying {quest:2741}? The machine stands in the middle of town."] = "Flieg nach {area:976}. Hast du {quest:2741} noch dabei? Die Maschine steht mitten in der Stadt."
 	["Still carrying {quest:2741}? The machine stands in the middle of {area:976}."] = "Hâlâ {quest:2741} sende mi? Makine {area:976} kasabasının ortasında duruyor.",
 
 	-- Step 62: Fly to Orgrimmar

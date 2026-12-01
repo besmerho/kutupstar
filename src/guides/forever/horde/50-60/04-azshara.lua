@@ -18,7 +18,7 @@ return {
 
 	-- Step 3: Islen Waterseer
 	-- {npc:5901} Islen Waterseer · {area:392} Ratchet
-	["{npc:5901} camps on the shore just north of {area:392}."] = "{npc:5901}, {area:392} limanının hemen kuzeyinde, kıyıda kamp kurmuş.",
+	["{npc:5901} camps on the shore just south of {area:392}, at the water's edge."] = "{npc:5901}, {area:392} kasabasının hemen güneyinde, kıyıda, su kenarında kamp kurmuş.",
 	-- {area:2479} Emerald Sanctuary · {zone:1448} Felwood
 	["Cleansed Water goes to the {area:2479} in {zone:1448}: keep it for later."] = "Cleansed Water, {zone:1448} bölgesindeki {area:2479} sığınağına gidiyor: sonrası için sakla.",
 
@@ -29,12 +29,12 @@ return {
 	["{area:392} flight master"] = "{area:392} uçuş ustası",
 
 	-- Step 5: Jes'rimon
-	-- {npc:8659} Jes'rimon
-	["{npc:8659}, at the top of a tower in the Drag"] = "{npc:8659}, Drag'da bir kulenin tepesinde",
+	-- {npc:8659} Jes'rimon · {object:172959} The Drag
+	["{npc:8659}, upstairs in {object:172959}"] = "{npc:8659}, {object:172959} içinde, üst katta",
 
 	-- Step 6: Orgrimmar
-	-- {npc:15188} Cenarion Emissary Blackhoof · {object:172957} Valley of Wisdom · {zone:1451} Silithus
-	["{npc:15188}, {object:172957}: keep it for {zone:1451}"] = "{npc:15188}, {object:172957}: {zone:1451} için sakla",
+	-- {npc:15188} Cenarion Emissary Blackhoof · {object:172982} Valley of Strength · {zone:1451} Silithus
+	["{npc:15188}, {object:172982}: keep it for {zone:1451}"] = "{npc:15188}, {object:172982}: {zone:1451} için sakla",
 
 	-- Step 7: Zilzibin Drumlore
 	-- {npc:7010} Zilzibin Drumlore
@@ -82,12 +82,16 @@ return {
 	["{npc:8393}, beside him"] = "{npc:8393}, onun yanında",
 
 	-- Step 17: Andron Gant
-	-- {npc:6522} Andron Gant · {object:36073} Rogues' Quarter
-	["{npc:6522} stands in the {object:36073}."] = "{npc:6522}, {object:36073} içinde duruyor.",
+	-- {npc:6522} Andron Gant · {object:36126} Royal Quarter
+	["{npc:6522} stands just outside the Apothecarium, on the way to the {object:36126}."] = "{npc:6522}, {object:36126} yolunda, Apothecarium'un hemen dışında duruyor.",
 
 	-- Step 18: The Undercity
 	-- {object:36126} Royal Quarter
 	["Lady Sylvanas holds the {object:36126}."] = "Lady Sylvanas {object:36126} bölümünde.",
+
+	-- Step 19: Royal Quarter
+	-- {npc:10781} Royal Overseer Bauhaus · {object:36078} Trade Quarter
+	["{npc:10781} keeps the census in the {object:36078}, beside the guild and tabard registrars near the bank."] = "{npc:10781} nüfus kaydını {object:36078} kesiminde, bankanın yakınındaki lonca ve tabard görevlilerinin yanında tutuyor.",
 
 	-- Step 21: Jeremiah Payson
 	-- {npc:8403} Jeremiah Payson
@@ -110,9 +114,13 @@ return {
 
 	-- Step 27: Felstone Field
 	-- {npc:10778} Janice Felstone · {area:152} The Bulwark · {npc:11075} Cauldron Lord Bilemaw
-	-- plural, as words: Jabbering Ghouls = {npc:10801} Jabbering Ghoul
-	["{npc:10778}'s farm is the first one east of the {area:152}. Jabbering Ghouls on the farm carry the other half of her charm; {npc:11075} guards the cauldron in the field.\nCareful: One or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron."] = "{npc:10778} çiftliği {area:152} surlarının doğusundaki ilk çiftlik. Çiftlikteki Jabbering Ghoul yaratıkları tılsımının öbür yarısını taşıyor, {npc:11075} tarladaki kazanı koruyor.\nDikkat: Genelde bir iki undead onunla birlikte dövüşür, kazanı kullandıktan sonra da başka cauldron lord'lar saldırabilir.",
+	["{npc:10778}'s farm is the first one east of the {area:152}. {npc:11075} guards the cauldron in the field. Careful: one or two undead usually fight alongside him, and more cauldron lords can attack after you use the cauldron."] = "{npc:10778} adlı NPC'nin çiftliği {area:152} karakolunun doğusundaki ilk çiftlik. {npc:11075} tarladaki kazanı korur. Dikkat: yanında genelde bir iki undead dövüşür, kazanı kullandıktan sonra başka kazan efendileri de saldırabilir.",
 
 	-- Step 28: Janice Felstone
 	["Upstairs"] = "Üst katta",
+
+	-- Step 30: Good Luck Other-Half-Charm
+	-- {item:12722} Good Luck Other-Half-Charm · {npc:10778} Janice Felstone
+	-- plural, as words: Jabbering Ghouls = {npc:10801} Jabbering Ghoul
+	["Jabbering Ghouls on Felstone Farm carry the {item:12722}. {npc:10778} is upstairs."] = "Felstone Farm'daki Jabbering Ghoul'lar {item:12722} taşır. {npc:10778} üst katta.",
 }

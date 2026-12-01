@@ -6,106 +6,99 @@ return {
 	-- Step 1: Learn Herbalism
 	-- {skill:182} Herbalism
 	["Learn {skill:182}"] = "{skill:182} öğren",
-	-- {skill:182} Herbalism · {spell:2383} Find Herbs · {object:656160} Wilted Peacebloom (no name in this language: may be words) · {object:656161} Stunted Silverleaf (no name in this language: may be words) · {item:11584} Cactus Apple Surprise · {item:247841} Wild Harvest · {item:277113} Apprentice's Herb Pouch · {spell:1229705} Incense Candle
-	["Any {skill:182} trainer of your faction teaches Apprentice {skill:182} at any level (10c), and so does the Junior Herbalism Trainer in each starting area; the arrow picks the nearest. Turn on {spell:2383} (spellbook, General tab) so herbs show on the minimap. Forever's starting areas also have {object:656160} and {object:656161} (skill 1). The first-hour quest of each starting area (Rascally Rodents, Coldridge Valley Mail Delivery, The Woodland Protector, Galgar's {item:11584}, A Humble Task, Marla's Last Wish) offers {item:247841} as a reward: reading it gives 2 skill, up to 15. Trade goods vendors sell the {item:277113}, a four-slot bag for herbs (25c). If you sat at your starting area's campfire for The Great Outdoors, the camping guide there also offers Camping 101: {skill:182}: hand it in to the herbalism trainer it names once you reach skill 20, for the {spell:1229705} recipe."] = "Tarafının her {skill:182} eğitmeni her seviyede Apprentice {skill:182} öğretir (10c), her başlangıç bölgesindeki Junior Herbalism Trainer da öğretir, ok en yakınını seçer. Bitkiler mini haritada görünsün diye {spell:2383} becerisini aç (büyü kitabı, General sekmesi). Forever'ın başlangıç bölgelerinde {object:656160} ve {object:656161} de var (beceri 1). Her başlangıç bölgesinin ilk saat görevi (Rascally Rodents, Coldridge Valley Mail Delivery, The Woodland Protector, Galgar's {item:11584}, A Humble Task, Marla's Last Wish) ödül olarak {item:247841} önerir: okumak 15 puana kadar 2 puan verir. Ticaret malları satıcıları bitkiler için dört yuvalı bir çanta olan {item:277113} satar (25c). The Great Outdoors için başlangıç bölgendeki kamp ateşinin yanında oturduysan oradaki kamp rehberi Camping 101: {skill:182} görevini de önerir: {spell:1229705} tarifi için 20 puana ulaşınca adını verdiği bitki toplama eğitmenine teslim et.",
+	-- {zone:2521} Zephras Isle
+	["No level needed; a {zone:2521} book teaches it too."] = "Seviye gerekmez. Bir {zone:2521} kitabı da öğretir.",
 
-	-- Step 2: Peacebloom & Silverleaf: Elwynn Forest (1-50)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {object:656161} Stunted Silverleaf (no name in this language: may be words) · {object:656160} Wilted Peacebloom (no name in this language: may be words) · {item:2449} Earthroot · {skill:182} Herbalism
-	["Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange), {object:656160} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points."] = "Geçtiğin her {item:2447} (1, turuncu), {item:765} (1, turuncu), {object:656161} (1, turuncu), {object:656160} (1, turuncu), {item:2449} (15'ten) bitkisini topla ve {skill:182} 50 olana kadar yol noktalarını dolaş. Bölge seviyesi 1-10. Bu 49 puan için yaklaşık 60 bitki bekle.",
+	-- Step 2: Turn on Find Herbs · Professions tab (K by default)
+	-- {spell:2383} Find Herbs
+	["Turn on {spell:2383} · Professions tab (K by default)"] = "Aç: {spell:2383} · “Professions” sekmesi (varsayılan K)",
+	["Herbs show on the minimap; dying turns it off."] = "Bitkiler mini haritada görünür. Ölünce kapanır.",
 
-	-- Step 4: Peacebloom & Silverleaf: Teldrassil (1-50)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {object:656161} Stunted Silverleaf (no name in this language: may be words) · {object:656160} Wilted Peacebloom (no name in this language: may be words) · {item:2449} Earthroot · {skill:182} Herbalism
-	["Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange, rare), {object:656160} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points."] = "Geçtiğin her {item:2447} (1, turuncu), {item:765} (1, turuncu), {object:656161} (1, turuncu, nadir), {object:656160} (1, turuncu), {item:2449} (15'ten) bitkisini topla ve {skill:182} 50 olana kadar yol noktalarını dolaş. Bölge seviyesi 1-10. Bu 49 puan için yaklaşık 60 bitki bekle.",
+	-- Step 3: Gather Peacebloom and Silverleaf until 15
+	-- {item:2447} Peacebloom · {item:765} Silverleaf
+	["Gather {item:2447} and {item:765} until 15"] = "Topla: {item:2447} ve {item:765} → 15",
+	["Starting-area herbs are everywhere and come back fast."] = "Başlangıç bölgesinin bitkileri her yerde, çabuk da geri gelir.",
 
-	-- Step 5: Peacebloom & Silverleaf: Zephras Isle (1-50)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {skill:182} Herbalism
-	["Pick every {item:2447} (1, orange), {item:765} (1, orange), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-15. Expect about 60 herbs for these 49 points."] = "Geçtiğin her {item:2447} (1, turuncu), {item:765} (1, turuncu), {item:2449} (15'ten) bitkisini topla ve {skill:182} 50 olana kadar yol noktalarını dolaş. Bölge seviyesi 1-15. Bu 49 puan için yaklaşık 60 bitki bekle.",
+	-- Step 4: Gather Peacebloom, Silverleaf and Earthroot until 50
+	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot
+	["Gather {item:2447}, {item:765} and {item:2449} until 50"] = "Topla: {item:2447}, {item:765} ve {item:2449} → 50",
+	["Herbs come back fast here."] = "Burada bitkiler çabuk geri gelir.",
 
-	-- Step 7: Peacebloom & Silverleaf: Mulgore (1-50)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {object:656161} Stunted Silverleaf (no name in this language: may be words) · {object:656160} Wilted Peacebloom (no name in this language: may be words) · {item:2449} Earthroot · {skill:182} Herbalism
-	["Pick every {item:2447} (1, orange), {item:765} (1, orange), {object:656161} (1, orange, rare), {object:656160} (1, orange, rare), {item:2449} (from 15) you pass and circle the waypoints until {skill:182} 50. Zone level 1-10. Expect about 60 herbs for these 49 points."] = "Geçtiğin her {item:2447} (1, turuncu), {item:765} (1, turuncu), {object:656161} (1, turuncu, nadir), {object:656160} (1, turuncu, nadir), {item:2449} (15'ten) bitkisini topla ve {skill:182} 50 olana kadar yol noktalarını dolaş. Bölge seviyesi 1-10. Bu 49 puan için yaklaşık 60 bitki bekle.",
-
-	-- Step 9: Journeyman Herbalism
+	-- Step 5: Train Journeyman Herbalism
 	-- {skill:182} Herbalism
-	["Journeyman {skill:182}"] = "Journeyman {skill:182}",
-	-- {skill:182} Herbalism · {spell:1229705} Incense Candle · {item:2447} Peacebloom · {item:765} Silverleaf
-	["Journeyman {skill:182} raises the cap to 150; it needs skill 50 and no character level, and costs 5s: train it as soon as you reach 50. The arrow picks the nearest {skill:182} trainer of your faction. {spell:1229705}, Forever's camping item for {skill:182}, is taught from skill 20 (1s, or free from Camping 101: {skill:182}): a {item:2447} and a {item:765} each, it gives points until 25; placed beside a campfire it gives everyone at the camp a buff for an hour."] = "Journeyman {skill:182}, sınırı 150 puana çıkarır. Beceri 50 ister, karakter seviyesi istemez ve 5s tutar: 50 puana ulaşır ulaşmaz eğit. Ok tarafının en yakın {skill:182} eğitmenini seçer. Forever'ın {skill:182} kamp eşyası {spell:1229705} 20 puandan öğretilir (1s ya da Camping 101: {skill:182} ile ücretsiz): her biri bir {item:2447} ve bir {item:765}, 25 puana kadar puan verir. Bir kamp ateşinin yanına konunca kamptaki herkese bir saatlik güçlendirme verir.",
+	["Train Journeyman {skill:182}"] = "Eğitim al: Journeyman {skill:182}",
+	["Needs skill 50; starting-area trainers stop at 75."] = "Beceri 50 ister. Başlangıç bölgesi eğitmenleri 75'te durur.",
 
-	-- Step 10: Mageroyal & Briarthorn: Westfall (50-100)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 10-20. Expect about 130 herbs for these 50 points."] = "Geçtiğin her {item:2447} (1, sarı), {item:765} (1, sarı), {item:2449} (15, sarı), {item:785} (50, turuncu), {item:2450} (70'ten), {item:3820} (85'ten) bitkisini topla ve {skill:182} 100 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Bölge seviyesi 10-20. Bu 50 puan için yaklaşık 130 bitki bekle.",
+	-- Step 6: Gather Peacebloom, Silverleaf, Earthroot and Mageroyal until 70
+	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal
+	["Gather {item:2447}, {item:765}, {item:2449} and {item:785} until 70"] = "Topla: {item:2447}, {item:765}, {item:2449} ve {item:785} → 70",
 
-	-- Step 11: Mageroyal & Briarthorn: Loch Modan (50-100)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 10-20. Expect about 140 herbs for these 50 points."] = "Geçtiğin her {item:2447} (1, sarı), {item:765} (1, sarı), {item:2449} (15, sarı), {item:785} (50, turuncu), {item:2450} (70'ten) bitkisini topla ve {skill:182} 100 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. Bölge seviyesi 10-20. Bu 50 puan için yaklaşık 140 bitki bekle.",
+	-- Step 7: Gather Peacebloom, Silverleaf, Earthroot and Mageroyal until 100
+	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal
+	["Gather {item:2447}, {item:765}, {item:2449} and {item:785} until 100"] = "Topla: {item:2447}, {item:765}, {item:2449} ve {item:785} → 100",
+	["The areas get busier with herbs as the skill rises."] = "Beceri arttıkça alanlarda bitki çoğalır.",
 
-	-- Step 13: Mageroyal & Briarthorn: The Barrens (50-100)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {skill:182} Herbalism · {item:2452} Swiftthistle · {npc:3446} Mebok Mizzyrix
-	-- plural, as words: Root Samples = {item:5056} Root Sample
-	["Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. A quest here needs {skill:182}: Root Samples (level 16, {npc:3446}). Zone level 10-25. Expect about 110 herbs for these 50 points."] = "Geçtiğin her {item:2447} (1, sarı), {item:765} (1, sarı), {item:2449} (15, sarı), {item:785} (50, turuncu), {item:2450} (70'ten), {item:3820} (85'ten) bitkisini topla ve {skill:182} 100 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Buradaki bir görev {skill:182} ister: Root Samples (seviye 16, {npc:3446}). Bölge seviyesi 10-25. Bu 50 puan için yaklaşık 110 bitki bekle.",
+	-- Step 8: Gather Silverleaf, Earthroot, Mageroyal, Briarthorn, Stranglekelp and Bruiseweed until 115
+	-- {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed
+	["Gather {item:765}, {item:2449}, {item:785}, {item:2450}, {item:3820} and {item:2453} until 115"] = "Topla: {item:765}, {item:2449}, {item:785}, {item:2450}, {item:3820} ve {item:2453} → 115",
+	-- {item:3820} Stranglekelp
+	["{item:3820} grows underwater along the shore."] = "{item:3820} kıyı boyunca su altında yetişir.",
 
-	-- Step 14: Mageroyal & Briarthorn: Silverpine Forest (50-100)
-	-- {item:2447} Peacebloom · {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:2447} (1, yellow), {item:765} (1, yellow), {item:2449} (15, yellow), {item:785} (50, orange), {item:2450} (from 70), {item:3820} (from 85) you pass and circle the waypoints until {skill:182} 100. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 10-20. Expect about 140 herbs for these 50 points."] = "Geçtiğin her {item:2447} (1, sarı), {item:765} (1, sarı), {item:2449} (15, sarı), {item:785} (50, turuncu), {item:2450} (70'ten), {item:3820} (85'ten) bitkisini topla ve {skill:182} 100 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Bölge seviyesi 10-20. Bu 50 puan için yaklaşık 140 bitki bekle.",
+	-- Step 9: Gather Mageroyal, Briarthorn, Stranglekelp, Bruiseweed and Wild Steelbloom until 125
+	-- {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed
+	["Gather {item:785}, {item:2450}, {item:3820}, {item:2453} and Wild Steelbloom until 125"] = "Topla: {item:785}, {item:2450}, {item:3820}, {item:2453} ve Wild Steelbloom → 125",
 
-	-- Step 15: Briarthorn & Bruiseweed: Redridge Mountains (100-125)
-	-- {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:2453} Bruiseweed · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:2449} (15, green), {item:785} (50, green), {item:2450} (70, yellow), {item:2453} (100, orange) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 15-25. Expect about 60 herbs for these 25 points."] = "Geçtiğin her {item:2449} (15, yeşil), {item:785} (50, yeşil), {item:2450} (70, sarı), {item:2453} (100, turuncu) bitkisini topla ve {skill:182} 125 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. Bölge seviyesi 15-25. Bu 25 puan için yaklaşık 60 bitki bekle.",
-
-	-- Step 16: Bruiseweed & Wild Steelbloom: Stonetalon Mountains (100-125)
-	-- {item:785} Mageroyal · {item:2450} Briarthorn · {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:785} (50, green), {item:2450} (70, yellow), {item:2453} (100, orange), {object:1623} (from 115) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. Zone level 15-27. Expect about 40 herbs for these 25 points."] = "Geçtiğin her {item:785} (50, yeşil), {item:2450} (70, sarı), {item:2453} (100, turuncu), {object:1623} (115'ten) bitkisini topla ve {skill:182} 125 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. Bölge seviyesi 15-27. Bu 25 puan için yaklaşık 40 bitki bekle.",
-
-	-- Step 18: Stranglekelp & Bruiseweed: Hillsbrad Foothills (100-125)
-	-- {item:765} Silverleaf · {item:2449} Earthroot · {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {skill:182} Herbalism · {item:2452} Swiftthistle
-	["Pick every {item:765} (1, green, rare), {item:2449} (15, green, rare), {item:785} (50, green), {item:2450} (70, yellow), {item:3820} (85, orange), {item:2453} (100, orange), {object:1623} (from 115) you pass and circle the waypoints until {skill:182} 125. {item:785} and {item:2450} sometimes give a {item:2452} as well. {item:3820} grows underwater along the shore: watch your breath. Zone level 20-30. Expect about 40 herbs for these 25 points."] = "Geçtiğin her {item:765} (1, yeşil, nadir), {item:2449} (15, yeşil, nadir), {item:785} (50, yeşil), {item:2450} (70, sarı), {item:3820} (85, turuncu), {item:2453} (100, turuncu), {object:1623} (115'ten) bitkisini topla ve {skill:182} 125 olana kadar yol noktalarını dolaş. {item:785} ve {item:2450} bazen bir {item:2452} de verir. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Bölge seviyesi 20-30. Bu 25 puan için yaklaşık 40 bitki bekle.",
-
-	-- Step 19: Expert Herbalism
+	-- Step 10: Train Expert Herbalism
 	-- {skill:182} Herbalism
-	["Expert {skill:182}"] = "Expert {skill:182}",
+	["Train Expert {skill:182}"] = "Eğitim al: Expert {skill:182}",
+	["Needs skill 125; no points past 150 without it."] = "Beceri 125 gerekir. Onsuz 150 puandan sonra puan gelmez.",
+
+	-- Step 11: Gather Mageroyal, Briarthorn, Stranglekelp, Bruiseweed, Wild Steelbloom and Kingsblood until 150
+	-- {item:785} Mageroyal · {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed · {item:3356} Kingsblood
+	["Gather {item:785}, {item:2450}, {item:3820}, {item:2453}, Wild Steelbloom and {item:3356} until 150"] = "Topla: {item:785}, {item:2450}, {item:3820}, {item:2453}, Wild Steelbloom ve {item:3356} → 150",
+
+	-- Step 12: Gather Briarthorn, Stranglekelp, Bruiseweed, Wild Steelbloom, Kingsblood and Liferoot until 160
+	-- {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot
+	["Gather {item:2450}, {item:3820}, {item:2453}, {object:1623}, {item:3356} and {item:3357} until 160"] = "Topla: {item:2450}, {item:3820}, {item:2453}, {object:1623}, {item:3356} ve {item:3357} → 160",
+
+	-- Step 13: Gather Briarthorn, Stranglekelp, Bruiseweed, Wild Steelbloom, Kingsblood, Liferoot and Fadeleaf until 170
+	-- {item:2450} Briarthorn · {item:3820} Stranglekelp · {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf
+	["Gather {item:2450}, {item:3820}, {item:2453}, {object:1623}, {item:3356}, {item:3357} and {item:3818} until 170"] = "Topla: {item:2450}, {item:3820}, {item:2453}, {object:1623}, {item:3356}, {item:3357} ve {item:3818} → 170",
+
+	-- Step 14: Gather Stranglekelp, Bruiseweed, Wild Steelbloom, Kingsblood, Liferoot, Fadeleaf and Goldthorn until 185
+	-- {item:3820} Stranglekelp · {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn
+	["Gather {item:3820}, {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818} and {item:3821} until 185"] = "Topla: {item:3820}, {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818} ve {item:3821} → 185",
+
+	-- Step 15: Gather Bruiseweed, Wild Steelbloom, Kingsblood, Liferoot, Fadeleaf, Goldthorn and Khadgar's Whisker until 200
+	-- {item:2453} Bruiseweed · {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn
+	["Gather {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} and Khadgar's Whisker until 200"] = "Topla: {item:2453}, {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} ve Khadgar's Whisker → 200",
+
+	-- Step 16: Train Artisan Herbalism
 	-- {skill:182} Herbalism
-	["Expert {skill:182} raises the cap to 225; it needs skill 125 and no character level, and costs 50s: train it as soon as you reach 125. The arrow picks the nearest {skill:182} trainer of your faction."] = "Expert {skill:182}, sınırı 225 puana çıkarır. Beceri 125 ister, karakter seviyesi istemez ve 50s tutar: 125 puana ulaşır ulaşmaz eğit. Ok tarafının en yakın {skill:182} eğitmenini seçer.",
+	["Train Artisan {skill:182}"] = "Eğitim al: Artisan {skill:182}",
+	-- {zone:1446} Tanaris · {zone:1427} Searing Gorge
+	["Needs 200; {zone:1446} and {zone:1427} have no trainer."] = "200 ister. {zone:1446} ve {zone:1427} bölgelerinde eğitmen yok.",
 
-	-- Step 20: Stranglekelp & Kingsblood: Stranglethorn Vale (125-160)
-	-- {item:3820} Stranglekelp · {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {skill:182} Herbalism
-	["Pick every {item:3820} (85, yellow), {object:1623} (115, orange), {item:3356} (125, orange), {item:3357} (from 150) you pass and circle the waypoints until {skill:182} 160. {item:3820} grows underwater along the shore: watch your breath. Zone level 30-45. Expect about 70 herbs for these 35 points."] = "Geçtiğin her {item:3820} (85, sarı), {object:1623} (115, turuncu), {item:3356} (125, turuncu), {item:3357} (150'den) bitkisini topla ve {skill:182} 160 olana kadar yol noktalarını dolaş. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Bölge seviyesi 30-45. Bu 35 puan için yaklaşık 70 bitki bekle.",
+	-- Step 17: Gather Wild Steelbloom, Kingsblood, Liferoot, Fadeleaf, Goldthorn and Khadgar's Whisker until 210
+	-- {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn
+	["Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} and Khadgar's Whisker until 210"] = "Topla: {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821} ve Khadgar's Whisker → 210",
+	-- {zone:1446} Tanaris
+	["{zone:1446} comes at 210, once its areas suit your level."] = "{zone:1446} bölgesi, alanları seviyene uyunca, 210'da gelir.",
 
-	-- Step 21: Liferoot & Fadeleaf: Swamp of Sorrows (160-185)
-	-- {item:3820} Stranglekelp · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {skill:182} Herbalism
-	["Pick every {item:3820} (85, green), {item:3356} (125, yellow), {item:3357} (150, orange), {item:3818} (160, orange), {item:3821} (from 170) you pass and circle the waypoints until {skill:182} 185. {item:3820} grows underwater along the shore: watch your breath. Zone level 35-45. Expect about 40 herbs for these 25 points."] = "Geçtiğin her {item:3820} (85, yeşil), {item:3356} (125, sarı), {item:3357} (150, turuncu), {item:3818} (160, turuncu), {item:3821} (170'ten) bitkisini toplayarak {skill:182} 185 olana kadar yol noktalarını dolaş. {item:3820} kıyı boyunca su altında yetişir: nefesine dikkat et. Bölge seviyesi 35-45. Bu 25 puan için yaklaşık 40 bitki bekle.",
+	-- Step 18: Gather Wild Steelbloom, Kingsblood, Liferoot, Fadeleaf, Goldthorn, Khadgar's Whisker and Purple Lotus until 230
+	-- {object:1623} Wild Steelbloom · {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {item:8831} Purple Lotus
+	["Gather {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821}, Khadgar's Whisker and {item:8831} until 230"] = "Topla: {object:1623}, {item:3356}, {item:3357}, {item:3818}, {item:3821}, Khadgar's Whisker ve {item:8831} → 230",
 
-	-- Step 22: Goldthorn & Khadgar's Whisker: Swamp of Sorrows (185-200)
-	-- {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {skill:182} Herbalism
-	-- was: ["Pick every {item:3356} (125, green), {item:3357} (150, yellow), {item:3818} (160, yellow), {item:3821} (170, orange), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 200. Zone level 35-45."] = "Sammle unterwegs jedes Vorkommen von {item:3356} (125, grün), {item:3357} (150, gelb), {item:3818} (160, gelb), {item:3821} (170, orange), {object:2043} (185, orange) und lauf die Wegpunkte ab, bis {skill:182} 200 erreicht ist. Gebietsstufe 35-45."
-	["Pick every {item:3356} (125, green), {item:3357} (150, yellow), {item:3818} (160, yellow), {item:3821} (170, orange), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 200. Zone level 35-45. Expect about 20 herbs for these 15 points."] = "Geçtiğin her {item:3356} (125, yeşil), {item:3357} (150, sarı), {item:3818} (160, sarı), {item:3821} (170, turuncu), {object:2043} (185, turuncu) bitkisini topla ve {skill:182} 200 olana dek işaret noktalarını dolaş. Bölge seviyesi 35-45. Bu 15 puan için yaklaşık 20 bitki bekle.",
+	-- Step 19: Gather Liferoot, Fadeleaf, Goldthorn, Khadgar's Whisker, Purple Lotus and Sungrass until 260
+	-- {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {item:8831} Purple Lotus · {item:8838} Sungrass
+	["Gather {item:3357}, {item:3818}, {item:3821}, {object:2043}, {item:8831} and {item:8838} until 260"] = "Topla: {item:3357}, {item:3818}, {item:3821}, {object:2043}, {item:8831} ve {item:8838} → 260",
+	["Many herbs here grow in caves."] = "Buradaki bitkilerin çoğu mağaralarda yetişir.",
 
-	-- Step 23: Artisan Herbalism
-	-- {skill:182} Herbalism
-	["Artisan {skill:182}"] = "Artisan {skill:182}",
-	-- {skill:182} Herbalism
-	["Artisan {skill:182} raises the cap to 300; it needs skill 200 and no character level, and costs 5g: train it as soon as you reach 200. The arrow picks the nearest {skill:182} trainer of your faction."] = "Artisan {skill:182}, sınırı 300 puana çıkarır. Beceri 200 ister, karakter seviyesi istemez ve 5g tutar: 200 puana ulaşır ulaşmaz eğit. Ok tarafının en yakın {skill:182} eğitmenini seçer.",
+	-- Step 20: Gather Khadgar's Whisker, Purple Lotus, Sungrass, Gromsblood, Golden Sansam, Dreamfoil and Mountain Silversage until 285
+	-- {object:2043} Khadgar's Whisker · {item:8831} Purple Lotus · {item:8838} Sungrass · {item:8846} Gromsblood · {item:13464} Golden Sansam · {item:13463} Dreamfoil · {item:13465} Mountain Silversage
+	["Gather {object:2043}, {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463} and {item:13465} until 285"] = "Topla: {object:2043}, {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463} ve {item:13465} → 285",
 
-	-- Step 24: Goldthorn & Khadgar's Whisker: Swamp of Sorrows (200-210) cont.
-	-- {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {zone:1435} Swamp of Sorrows
-	-- was: ["{object:2043}: {zone:1435} (200-210) cont."] = "{object:2043}: {zone:1435} (200-210), Fortsetzung"
-	["{item:3821} & {object:2043}: {zone:1435} (200-210) cont."] = "{item:3821} & {object:2043}: {zone:1435} (200-210) devam",
-	-- {item:3356} Kingsblood · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {skill:182} Herbalism
-	-- was: ["Pick every {object:1623} (115, green, rare), {item:3356} (125, green), {item:3357} (150, green), {item:3818} (160, yellow), {item:3821} (170, yellow), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 210. Zone level 35-45. Expect about 20 herbs for these 10 points."] = "Pflücke alles, was du auf dem Weg findest: {object:1623} (115, grün, selten), {item:3356} (125, grün), {item:3357} (150, grün), {item:3818} (160, gelb), {item:3821} (170, gelb), {object:2043} (185, orange). Lauf die Wegpunkte im Kreis ab, bis {skill:182} 210 erreicht ist. Gebietsstufe 35-45. Rechne mit etwa 20 Kräutern für diese 10 Punkte."
-	["Pick every {item:3356} (125, green), {item:3357} (150, green), {item:3818} (160, yellow), {item:3821} (170, yellow), {object:2043} (185, orange) you pass and circle the waypoints until {skill:182} 210. Zone level 35-45. Expect about 20 herbs for these 10 points."] = "Geçtiğin her {item:3356} (125, yeşil), {item:3357} (150, yeşil), {item:3818} (160, sarı), {item:3821} (170, sarı), {object:2043} (185, turuncu) bitkisini topla ve {skill:182} 210 olana dek işaret noktalarını dolaş. Bölge seviyesi 35-45. Bu 10 puan için yaklaşık 20 bitki bekle.",
-
-	-- Step 25: Purple Lotus: The Hinterlands (210-230)
-	-- {object:1623} Wild Steelbloom · {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {item:8831} Purple Lotus · {skill:182} Herbalism · {item:8153} Wildvine
-	["Pick every {object:1623} (115, green, rare), {item:3357} (150, green), {item:3818} (160, green, rare), {item:3821} (170, yellow), {object:2043} (185, yellow), {item:8831} (210, orange) you pass and circle the waypoints until {skill:182} 230. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 30 herbs for these 20 points."] = "Geçtiğin her {object:1623} (115, yeşil, nadir), {item:3357} (150, yeşil), {item:3818} (160, yeşil, nadir), {item:3821} (170, sarı), {object:2043} (185, sarı), {item:8831} (210, turuncu) bitkisini topla ve {skill:182} 230 olana kadar yol noktalarını dolaş. {item:8831} bazen bir {item:8153} de verir. Bölge seviyesi 40-50. Bu 20 puan için yaklaşık 30 bitki bekle.",
-
-	-- Step 26: Purple Lotus & Sungrass: The Hinterlands (230-260)
-	-- {item:3357} Liferoot · {item:3818} Fadeleaf · {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {item:8831} Purple Lotus · {item:8838} Sungrass · {item:8845} Ghost Mushroom · {skill:182} Herbalism · {item:8153} Wildvine
-	["Pick every {item:3357} (150, green, rare), {item:3818} (160, green, rare), {item:3821} (170, green), {object:2043} (185, yellow, rare), {item:8831} (210, orange), {item:8838} (230, orange), {item:8845} (from 245) you pass and circle the waypoints until {skill:182} 260. {item:8845} grows in caves and dark hollows: look inside as well. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 50 herbs for these 30 points."] = "Geçtiğin her {item:3357} (150, yeşil, nadir), {item:3818} (160, yeşil, nadir), {item:3821} (170, yeşil), {object:2043} (185, sarı, nadir), {item:8831} (210, turuncu), {item:8838} (230, turuncu), {item:8845} (245'ten) bitkisini topla ve {skill:182} 260 olana kadar yol noktalarını dolaş. {item:8845} mağaralarda ve karanlık çukurlarda yetişir: içlerine de bak. {item:8831} bazen bir {item:8153} de verir. Bölge seviyesi 40-50. Bu 30 puan için yaklaşık 50 bitki bekle.",
-
-	-- Step 27: Sungrass & Golden Sansam: The Hinterlands (260-285)
-	-- {item:3821} Goldthorn · {object:2043} Khadgar's Whisker · {item:8831} Purple Lotus · {item:8838} Sungrass · {item:8845} Ghost Mushroom · {item:13464} Golden Sansam · {skill:182} Herbalism · {item:8153} Wildvine
-	["Pick every {item:3821} (170, green), {object:2043} (185, green, rare), {item:8831} (210, green), {item:8838} (230, yellow), {item:8845} (245, orange), {item:13464} (260, orange) you pass and circle the waypoints until {skill:182} 285. {item:8845} grows in caves and dark hollows: look inside as well. {item:8831} sometimes gives a {item:8153} as well. Zone level 40-50. Expect about 70 herbs for these 25 points."] = "Geçtiğin her {item:3821} (170, yeşil), {object:2043} (185, yeşil, nadir), {item:8831} (210, yeşil), {item:8838} (230, sarı), {item:8845} (245, turuncu), {item:13464} (260, turuncu) bitkisini topla ve {skill:182} 285 olana kadar yol noktalarını dolaş. {item:8845} mağaralarda ve karanlık çukurlarda yetişir: içlerine de bak. {item:8831} bazen bir {item:8153} de verir. Bölge seviyesi 40-50. Bu 25 puan için yaklaşık 70 bitki bekle.",
-
-	-- Step 28: Dreamfoil & Plaguebloom: Felwood (285-300)
-	-- {item:8836} Arthas' Tears · {item:8838} Sungrass · {item:8846} Gromsblood · {item:13464} Golden Sansam · {item:13463} Dreamfoil · {item:13465} Mountain Silversage · {item:13466} Plaguebloom · {skill:182} Herbalism · {npc:9528} Arathandris Silversky · {npc:9529} Maybess Riverbreeze
-	["Pick every {item:8836} (220, green), {item:8838} (230, green), {item:8846} (250, yellow), {item:13464} (260, yellow), {item:13463} (270, orange), {item:13465} (280, orange), {item:13466} (285, orange) you pass and circle the waypoints until {skill:182} 300. {item:8846} grows near demon and satyr camps: pull carefully. Quests here that need {skill:182}: Salve via Gathering (level 55, {npc:9528}; Alliance), Salve via Gathering (level 55, {npc:9529}; Horde). Zone level 48-55. Expect about 20 herbs for these 15 points."] = "Geçtiğin her {item:8836} (220, yeşil), {item:8838} (230, yeşil), {item:8846} (250, sarı), {item:13464} (260, sarı), {item:13463} (270, turuncu), {item:13465} (280, turuncu), {item:13466} (285, turuncu) bitkisini topla ve {skill:182} 300 olana dek işaret noktalarını dolaş. {item:8846} demon ve satyr kamplarının yakınında yetişir: dikkatli çek. Burada {skill:182} isteyen görevler: Salve via Gathering (seviye 55, {npc:9528}, Alliance), Salve via Gathering (seviye 55, {npc:9529}, Horde). Bölge seviyesi 48-55. Bu 15 puan için yaklaşık 20 bitki bekle.",
+	-- Step 21: Gather Purple Lotus, Sungrass, Gromsblood, Golden Sansam, Dreamfoil, Mountain Silversage and Plaguebloom until 300
+	-- {item:8831} Purple Lotus · {item:8838} Sungrass · {item:8846} Gromsblood · {item:13464} Golden Sansam · {item:13463} Dreamfoil · {item:13465} Mountain Silversage · {item:13466} Plaguebloom
+	["Gather {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463}, {item:13465} and {item:13466} until 300"] = "Topla: {item:8831}, {item:8838}, {item:8846}, {item:13464}, {item:13463}, {item:13465} ve {item:13466} → 300",
 }

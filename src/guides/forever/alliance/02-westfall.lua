@@ -60,14 +60,10 @@ return {
 	["Follow the road west to {area:87}, on the way to {zone:1436}: {npc:240} stands outside the inn."] = "Yolu batıya izleyerek {zone:1436} yolundaki {area:87} kasabasına git: {npc:240} hanın önünde duruyor.",
 
 	-- Step 14: The Binding
-	-- {area:87} Goldshire · {zone:1453} Stormwind · {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {object:2101} Mage Quarter · {item:6928} Bloodstone Choker · {zone:1436} Westfall
-	["North along the road from {area:87} to {zone:1453}: {npc:6122} waits in the cellar of the {object:2164}, in the {object:2101}. Use the {item:6928} at the summoning circle there and defeat the voidwalker it calls, then back south through {area:87} to {zone:1436}."] = "{area:87} kasabasından yol boyunca kuzeye, {zone:1453} şehrine git: {npc:6122}, {object:2101} içindeki {object:2164} mahzeninde bekliyor. Oradaki çağırma çemberinde {item:6928} eşyasını kullan ve çağırdığı voidwalker'ı yen, sonra {area:87} üzerinden güneye, {zone:1436} bölgesine dön.",
+	-- {npc:6122} Gakin the Darkbinder · {object:2164} Slaughtered Lamb · {zone:1453} Stormwind · {object:2101} Mage Quarter
+	["{npc:6122} is in the cellar of the {object:2164}, in {zone:1453}'s {object:2101}."] = "{npc:6122}, {zone:1453} şehrinde, {object:2101} kesimindeki {object:2164} meyhanesinin mahzeninde.",
 	-- {npc:5676} Summoned Voidwalker · {item:6928} Bloodstone Choker
 	["{npc:5676}: use the {item:6928} at the circle"] = "{npc:5676}: çemberde {item:6928} eşyasını kullan",
-
-	-- Step 15: The Binding
-	-- {item:6810} Surena's Choker · {npc:6122} Gakin the Darkbinder · {quest:1689} The Binding · {object:2164} Slaughtered Lamb · {object:2101} Mage Quarter · {item:6928} Bloodstone Choker
-	["{item:6810} is already with {npc:6122}: take {quest:1689} from him in the cellar of the {object:2164}, in the {object:2101}. Use the {item:6928} at the summoning circle there and defeat the voidwalker it calls."] = "{item:6810} eşyasını {npc:6122} zaten aldı: {object:2101} kesimindeki {object:2164} mahzeninde ondan {quest:1689} görevini al. Oradaki çağırma çemberinde {item:6928} kullanıp çağırdığı voidwalker'ı yen.",
 
 	-- Step 16: The Jansen Stead
 	-- {zone:1436} Westfall · {object:2724} Sack of Oats

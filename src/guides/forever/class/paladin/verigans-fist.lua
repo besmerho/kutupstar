@@ -8,8 +8,8 @@ return {
 	["The Alliance paladin's rare two-handed mace for the 20s, with a shield and {spell:5502} on the way."] = "Alliance paladin'inin 20'ler için nadir iki elli topuzu, yolda bir kalkan ve {spell:5502} ile birlikte.",
 
 	-- Step 1: The Tome of Valor (Ironforge)
-	-- {npc:6179} Tiza Battleforge · {object:32386} Hall of Mysteries (no name in this language: may be words) · {object:32362} Mystic Ward (no name in this language: may be words) · {item:6776} Tome of Valor · {npc:6171} Duthorian Rall · {zone:1453} Stormwind · {area:2257} Deeprun Tram · {zone:1455} Ironforge
-	["At 20 {npc:6179}, upstairs in the {object:32386} in the {object:32362}, gives you the {item:6776}. Right-click it: it sends you to {npc:6171} in {zone:1453}'s Cathedral of Light. Take the {area:2257} from {zone:1455} to {zone:1453}."] = "20'de {object:32362} semtindeki {object:32386} içinde üst katta duran {npc:6179}, sana {item:6776} verir. Ona sağ tıkla: seni {zone:1453} şehrinin Cathedral of Light'ındaki {npc:6171} yanına gönderir. {zone:1455} şehrinden {zone:1453} şehrine {area:2257} ile git.",
+	-- {npc:6179} Tiza Battleforge · {object:32386} Hall of Mysteries (no name in this language: may be words) · {object:32362} Mystic Ward (no name in this language: may be words) · {item:6776} Tome of Valor · {npc:6171} Duthorian Rall · {zone:1453} Stormwind · {area:2257} Deeprun Tram
+	["At 20 {npc:6179}, upstairs in the {object:32386} in the {object:32362}, gives the {item:6776}, which sends you to {npc:6171} in {zone:1453}'s Cathedral of Light, by the {area:2257}."] = "20. seviyede {object:32362} kesimindeki {object:32386} içinde üst katta duran {npc:6179} sana {item:6776} eşyasını verir. Bu seni {zone:1453} şehrinde, {area:2257} yanındaki Cathedral of Light'ta {npc:6171} yanına gönderir.",
 
 	-- Step 2: The Tome of Valor
 	-- {npc:6171} Duthorian Rall · {item:6776} Tome of Valor

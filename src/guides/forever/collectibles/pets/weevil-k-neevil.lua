@@ -5,7 +5,7 @@
 return {
 	-- Step 1: My Little Friends
 	-- {npc:217412} Amaryllis Webb · {zone:1435} Swamp of Sorrows · {item:213565} Entomology Starter Kit · {zone:1417} Arathi Highlands · {zone:1443} Desolace
-	["{npc:217412}, a Forsaken bug collector, keeps her menagerie in western {zone:1435}. She hands you an {item:213565}: open it for the tools that catch the three bugs. The bugs are far apart (northern Stranglethorn, {zone:1417} and {zone:1443}), so do them while you pass. If you lose the kit, she sells another for 50s."] = "Forsaken bir böcek koleksiyoncusu olan {npc:217412}, hayvan koleksiyonunu {zone:1435} bölgesinin batısında tutuyor. Sana bir {item:213565} verir: üç böceği yakalayan araçlar için onu aç. Böcekler birbirinden uzak (kuzey Stranglethorn, {zone:1417} ve {zone:1443}), yani geçerken yap. Kiti kaybedersen 50s'e yenisini satar.",
+	["{npc:217412}, a Forsaken bug collector, keeps her menagerie in western {zone:1435}. Her {item:213565} holds the tools that catch the three bugs, which are far apart (northern Stranglethorn, {zone:1417} and {zone:1443}), so they fit best on the way. She sells another kit for 50s."] = "Forsaken bir böcek koleksiyoncusu olan {npc:217412}, hayvan koleksiyonunu batı {zone:1435} bölgesinde tutuyor. Verdiği {item:213565} eşyasında üç böceği yakalayan aletler var. Böcekler birbirinden uzak (kuzey Stranglethorn, {zone:1417} ve {zone:1443}), bu yüzden yol üstünde yakalamak en iyisi. Yeni bir set 50s'ye satar.",
 
 	-- Step 2: Arbor Tarantula in Stranglethorn Vale
 	-- {npc:217588} Arbor Tarantula · {zone:1434} Stranglethorn Vale

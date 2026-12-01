@@ -29,8 +29,7 @@ return {
 
 	-- Step 3: Boars, weapons and peons
 	["Boars, weapons and peons"] = "Domuzlar, silahlar ve peon'lar",
-	-- {npc:10556} Lazy Peon · {item:16114} Foreman's Blackjack
-	["The training weapons lie on the ground in the Den and among the boars to the north. For the peons: target a sleeping {npc:10556} and use the {item:16114} on it."] = "Eğitim silahları Den'de ve kuzeydeki domuzların arasında yerde yatıyor. Peon'lar için: uyuyan bir {npc:10556} hedefle ve üzerinde {item:16114} kullan.",
+	["The training weapons lie on the ground in the Den and among the boars to the north."] = "Eğitim silahları Den'de ve kuzeydeki domuzların arasında yerde yatıyor.",
 	-- {npc:10556} Lazy Peon · {item:16114} Foreman's Blackjack
 	["{npc:10556}: hit it with the {item:16114}"] = "{npc:10556}: {item:16114} ile vur",
 	-- {npc:10556} Lazy Peon
@@ -104,7 +103,7 @@ return {
 	-- {faction:76} Orgrimmar · {npc:4949} Thrall · {npc:3216} Neeru Fireblade
 	["{faction:76}: {npc:4949} and {npc:3216}"] = "{faction:76}: {npc:4949} ve {npc:3216}",
 	-- {npc:3216} Neeru Fireblade · {object:172960} Cleft of Shadow
-	["{npc:3216} is in the {object:172960}. Tell him he may speak openly and click through his story."] = "{npc:3216}, {object:172960} içinde. Ona açıkça konuşabileceğini söyle ve hikâyesini sonuna kadar tıkla.",
+	["{npc:3216} is in the {object:172960}, and his whole story counts once he is told he may speak openly."] = "{npc:3216}, {object:172960} içinde. Açıkça konuşabileceği söylenince bütün hikâyesi sayılır.",
 	-- {npc:3216} Neeru Fireblade
 	["{npc:3216}: hear him out"] = "{npc:3216}: sonuna kadar dinle",
 
@@ -203,7 +202,8 @@ return {
 	-- Step 34: Around the Crossroads
 	["Around the Crossroads"] = "Crossroads çevresinde",
 	-- {npc:267307} Chol'aruk · {area:1699} Thorn Hill · {npc:10668} Beaten Corpse · {area:378} Camp Taurajo
-	["The Razormane camps and the supply crates are north-east of the town; {npc:267307}, an elite boar, sits deep in the {area:1699} cave there. The Witchwing harpies nest far to the north-west. The {npc:10668} lies north-east of {area:378}, in the south: right-click it. Raptors and plainstriders are everywhere."] = "Razormane kampları ve erzak sandıkları kasabanın kuzeydoğusunda. Elit bir domuz olan {npc:267307}, oradaki {area:1699} mağarasının derinlerinde duruyor. Witchwing harpy'leri çok kuzeybatıda yuva yapıyor. {npc:10668}, güneyde {area:378} kuzeydoğusunda yatıyor: sağ tıkla. Raptor ve plainstrider'lar her yerde.",
+	-- was: ["The Razormane camps and the supply crates are north-east of the town; {npc:267307}, an elite boar, sits deep in the {area:1699} cave there. The Witchwing harpies nest far to the north-west. The {npc:10668} lies north-east of {area:378}, in the south: right-click it. Raptors and plainstriders are everywhere."] = "Die Lager der Razormane und die Vorratskisten liegen nordöstlich der Stadt; {npc:267307}, ein Elite-Eber, sitzt tief in der Höhle von {area:1699} dort. Die Witchwing-Harpyien nisten weit im Nordwesten. Die {npc:10668} liegt nordöstlich von {area:378}, im Süden: Klick sie mit rechts an. Raptoren und Plainstrider sind überall."
+	["The Razormane camps and the supply crates are north-east of the town; {npc:267307}, an elite boar, sits deep in the {area:1699} cave there. The Witchwing harpies nest far to the north-west. The {npc:10668} lies north-east of {area:378}, in the south. Raptors and plainstriders are everywhere."] = "Razormane kampları ve erzak sandıkları kasabanın kuzeydoğusunda. Elit bir domuz olan {npc:267307}, oradaki {area:1699} mağarasının derinlerinde duruyor. Witchwing harpy'leri çok kuzeybatıda yuva yapıyor. {npc:10668} güneyde, {area:378} kampının kuzeydoğusunda yatıyor. Raptor ve plainstrider'lar her yerde.",
 	-- {npc:10668} Beaten Corpse
 	["{npc:10668}: right-click it"] = "{npc:10668}: sağ tıkla",
 
@@ -225,9 +225,9 @@ return {
 	-- Step 38: Prowlers, Serena Bloodfeather and Echeyakee
 	-- {npc:3452} Serena Bloodfeather · {quest:881} Echeyakee
 	["Prowlers, {npc:3452} and {quest:881}"] = "Prowler'lar, {npc:3452} ve {quest:881}",
-	-- {quest:876} Serena Bloodfeather · {npc:3338} Sergra Darkthorn · {item:10327} Horn of Echeyakee · {object:147524} Echeyakee's Lair (no name in this language: may be words)
+	-- {quest:876} Serena Bloodfeather · {quest:881} Echeyakee · {object:147524} Echeyakee's Lair (no name in this language: may be words)
 	-- plural, as words: Savannah Prowlers = {npc:3425} Savannah Prowler
-	["Savannah Prowlers lie west and north of the Crossroads. {quest:876} leads the Witchwing harpies in the far north-west. Then {npc:3338} gives you the {item:10327}: blow it beside the kodo bones at {object:147524}, north of the town, and kill the white lion."] = "Savannah Prowler yaratıkları Crossroads'un batısında ve kuzeyinde. {quest:876}, en kuzeybatıdaki Witchwing harpy'lerine liderlik ediyor. Sonra {npc:3338} sana {item:10327} verir: onu kasabanın kuzeyindeki {object:147524} içinde, kodo kemiklerinin yanında çal ve beyaz aslanı öldür.",
+	["Savannah Prowlers roam west and north of the Crossroads, and {quest:876} leads the Witchwing harpies in the far north-west. {quest:881}, a white lion, appears at the kodo bones of {object:147524}, north of the town."] = "Savannah Prowler'lar Crossroads'un batısında ve kuzeyinde dolaşır, {quest:876} de uzak kuzeybatıdaki Witchwing harpy'lerine önderlik eder. Beyaz bir aslan olan {quest:881}, kasabanın kuzeyindeki {object:147524} içinde kodo kemiklerinin başında belirir.",
 
 	-- Step 39: Chen's Empty Keg (optional hub)
 	-- {quest:819} Chen's Empty Keg
@@ -331,8 +331,8 @@ return {
 	-- Step 55: Magus Rimtori's camp
 	-- {npc:8578} Magus Rimtori
 	["{npc:8578}'s camp"] = "{npc:8578} kampı",
-	-- {object:151286} Kaldorei Tome of Summoning · {npc:8578} Magus Rimtori
-	["Kill the Reclaimers and Surveyors, then walk up to the book inside the ring of stone pillars. Read the {object:151286} there to start the next quest: break the crystals around the circle, kill the guard that comes, then {npc:8578}."] = "Reclaimer ve Surveyor'ları öldür, sonra taş sütun halkasının içindeki kitaba yürü. Sonraki görevi başlatmak için oradaki {object:151286} nesnesini oku: çemberin çevresindeki kristalleri kır, gelen muhafızı öldür, sonra {npc:8578}.",
+	-- {object:151286} Kaldorei Tome of Summoning · {quest:3505} Betrayed · {npc:8578} Magus Rimtori
+	["The {object:151286} is the book inside the ring of stone pillars. For {quest:3505}, breaking the crystals around the circle brings a guard, then {npc:8578}."] = "{object:151286}, taş sütun halkasının içindeki kitap. {quest:3505} için çemberin çevresindeki kristalleri kırmak önce bir muhafız, sonra {npc:8578} getirir.",
 	-- {npc:8578} Magus Rimtori
 	["Find {npc:8578}'s camp"] = "{npc:8578} kampını bul",
 	-- {object:151286} Kaldorei Tome of Summoning

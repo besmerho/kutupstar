@@ -63,7 +63,6 @@ return {
 	["Razormane camp: {npc:3429}'s quilboar"] = "Razormane kampı: {npc:3429} için quilboar'lar",
 	-- {npc:3429} Thork
 	-- plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater
-	-- was: ["While you are in the camp: {npc:3429}'s Water Seekers and Thornweavers in its western half, the Hunters in the middle, the supply crates at its eastern end.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time."] = "Wenn du schon im Lager bist: die Wassersucher und Dornenwirker für {npc:3429} in der westlichen Hälfte, die Jäger in der Mitte, die Vorratskisten am östlichen Ende.\nVorsicht: Fleischfresser und Berserker der Grimmhauer (18-19) sind Elites; sie stehen im Nordosten des Lagers neben den Vorratskisten: Zieh die Stacheleber einzeln von ihnen weg."
 	["While you are in the camp: {npc:3429}'s Water Seekers and Thornweavers in its western half, the Hunters in the middle, and, if you took his supplies with a group, the supply crates at its eastern end.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time."] = "Kamptayken: {npc:3429} için Water Seeker ve Thornweaver yaratıkları batı yarısında, Hunter'lar ortada, erzak görevini grupla aldıysan erzak sandıkları da doğu ucunda.\nDikkat: Razormane Flesheater ve Berserker yaratıkları (18-19) elit. Kampın kuzeydoğusunda, erzak sandıklarının yanında duruyorlar: quilboar'ları onlardan uzağa tek tek çek.",
 
 	-- Step 13: Thork's supply crates
@@ -74,7 +73,7 @@ return {
 
 	-- Step 15: Telf Joolam
 	-- {npc:5900} Telf Joolam · {item:6636} Fire Sapta · {npc:5893} Minor Manifestation of Fire · {item:6655} Glowing Ember
-	["Back east over the bridge and up the trail to {npc:5900}'s shrine again. {npc:5900} makes {item:6636} from the tar and pouch. Use it by the brazier next to him to reveal the {npc:5893}, kill it for the {item:6655}, then place the ember in the brazier."] = "Köprüden doğuya geç ve patikadan yine {npc:5900} sunağına çık. {npc:5900}, katran ve keseden {item:6636} yapar. {npc:5893} yaratığını ortaya çıkarmak için onu yanındaki mangalın yanında kullan, {item:6655} için onu öldür, sonra közü mangala koy.",
+	["{npc:5900}'s shrine is back east over the bridge and up the trail, and he makes {item:6636} from the tar and pouch. The Sapta shows the {npc:5893} by the brazier next to him, and its {item:6655} goes into the brazier."] = "{npc:5900} adlı NPC'nin sunağı köprünün üstünden doğuya dönüp patikadan yukarı çıkınca. Katran ve keseden {item:6636} yapar. Sapta yanındaki mangalın başında {npc:5893} yaratığını gösterir, yaratığın {item:6655} eşyası da mangala konur.",
 
 	-- Step 17: Kranal Fiss
 	-- {npc:5907} Kranal Fiss · {npc:2523} Searing Totem · {item:5176} Fire Totem · {item:263412} Totem of Charged Flames
@@ -102,7 +101,6 @@ return {
 
 	-- Step 23: Razormane camp
 	-- plural, as words: Razormane Flesheaters = {npc:267308} Razormane Flesheater
-	-- was: ["In the camp, Water Seekers and Thornweavers hold the western half, Hunters the middle; the supply crates sit at its eastern end.\nPlainstriders here count toward the beaks.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time."] = "Im Lager halten Wassersucher und Dornenwirker die westliche Hälfte, Jäger die Mitte; die Vorratskisten stehen am östlichen Ende.\nEbenenschreiter hier zählen für die Schnäbel.\nVorsicht: Fleischfresser und Berserker der Grimmhauer (18-19) sind Elites; sie stehen im Nordosten des Lagers neben den Vorratskisten: Zieh die Stacheleber einzeln von ihnen weg."
 	["In the camp, Water Seekers and Thornweavers hold the western half, Hunters the middle; the supply crates (with a group only) sit at its eastern end.\nPlainstriders here count toward the beaks.\nCareful: Razormane Flesheaters and Berserkers (18-19) are elites; they stand in the camp's north-east, beside the supply crates: pull the quilboar away from them one at a time."] = "Kampta Water Seeker ve Thornweaver yaratıkları batı yarısını, Hunter'lar ortayı tutuyor. Erzak sandıkları (yalnız grupla) doğu ucunda duruyor.\nBuradaki Plainstrider'lar gagalara sayılır.\nDikkat: Razormane Flesheater ve Berserker yaratıkları (18-19) elit. Kampın kuzeydoğusunda, erzak sandıklarının yanında duruyorlar: quilboar'ları onlardan uzağa tek tek çek.",
 
 	-- Step 25: Finish the Plainstrider Beaks
@@ -304,9 +302,9 @@ return {
 
 	-- Step 65: Raptor nests
 	["Raptor nests"] = "Raptor yuvaları",
-	-- {area:392} Ratchet · {area:1697} Raptor Grounds · {item:5165} Sunscale Feather
+	-- {item:5165} Sunscale Feather
 	-- plural, as words: Sunscale Scytheclaws = {npc:3256} Sunscale Scytheclaw
-	["South-west from {area:392} across the plains to the {area:1697}: the three nests sit together south-west of the oasis, and Sunscale Scytheclaws guard them. Each nest needs a {item:5165}: kill Sunscale raptors (most drop one) until you have three, then use a feather at each nest."] = "{area:392} limanından güneybatıya, ovaların üzerinden {area:1697} içine git: üç yuva vahanın güneybatısında bir arada. Onları Sunscale Scytheclaw yaratıkları koruyor. Her yuva bir {item:5165} ister: üç tane olana dek Sunscale raptor'larını öldür (çoğu bir tane düşürür), sonra her yuvada bir tüy kullan.",
+	["Sunscale Scytheclaws guard the three nests. Most Sunscale raptors drop a {item:5165}, and each nest takes one."] = "Üç yuvayı Sunscale Scytheclaw'lar korur. Sunscale raptor'larının çoğu bir {item:5165} düşürür, her yuva bir tane alır.",
 
 	-- Step 66: Raptor Grounds: kill these as you meet them
 	-- {area:1697} Raptor Grounds
@@ -326,8 +324,8 @@ return {
 	["{npc:3446}, beside the WANTED poster"] = "{npc:3446}, WANTED ilanının yanında",
 
 	-- Step 73: Dreadmist Peak
-	-- {area:384} Dreadmist Peak · {item:15842} Empty Dreadmist Peak Sampler · {object:19464} Dreadmist Peak Pool (no name in this language: may be words) · {npc:3448} Tonga Runetotem · {skill:182} Herbalism · {npc:3490} Hula'mahi · {item:2449} Earthroot
-	["Head north from the Crossroads to {area:384} and fill the {item:15842} at the {object:19464}, then back to {npc:3448} in the Crossroads. No {skill:182}? {npc:3490} beside him sells {item:2449}, three at a time until he restocks."] = "Crossroads'tan kuzeye, {area:384} zirvesine git ve {item:15842} eşyasını {object:19464} içinde doldur, sonra Crossroads'taki {npc:3448} yanına dön. {skill:182} yok mu? Yanındaki {npc:3490}, stok yenilenene kadar üçer üçer {item:2449} satıyor.",
+	-- {npc:3490} Hula'mahi · {npc:3448} Tonga Runetotem · {item:2449} Earthroot
+	["{npc:3490} beside {npc:3448} sells {item:2449}, three at a time until he restocks."] = "{npc:3448} yanındaki {npc:3490}, {item:2449} satar, yeniden stoklayana kadar üçer üçer.",
 	-- {item:2449} Earthroot · {npc:3490} Hula'mahi
 	["{item:2449} from {npc:3490}; herbalists pick it on the plains"] = "{item:2449}, kaynak: {npc:3490}, Herbalism yapanlar düzlüklerde toplar",
 
@@ -395,8 +393,8 @@ return {
 	["He gives you the {item:15826}"] = "Sana {item:15826} verir",
 
 	-- Step 87: Verog the Dervish
-	-- {npc:3395} Verog the Dervish · {area:388} Stagnant Oasis · {npc:3448} Tonga Runetotem
-	["{npc:3395} doesn't wander on his own: he comes out when you kill the Kolkar centaurs at the {area:388}, south-east of the Crossroads. Keep killing them around the oasis until he appears. Test {npc:3448}'s seeds at the bubbling fissure on the oasis' east bank while you are there."] = "{npc:3395} kendi başına dolaşmaz: Crossroads'un güneydoğusundaki {area:388} vahasında Kolkar centaur'larını öldürünce ortaya çıkar. O görünene kadar vahanın çevresinde onları öldürmeye devam et. Oradayken {npc:3448} adlı NPC'nin tohumlarını vahanın doğu kıyısındaki fokurdayan yarıkta dene.",
+	-- {npc:3395} Verog the Dervish · {area:388} Stagnant Oasis
+	["{npc:3395} doesn't wander on his own: he comes out when you kill the Kolkar centaurs at the {area:388}."] = "{npc:3395} kendi kendine dolaşmaz: {area:388} vahasındaki Kolkar centaur'larını öldürünce ortaya çıkar.",
 	["Underwater"] = "Su altında",
 	-- {npc:12296} Sickly Gazelle · {item:15826} Curative Animal Salve
 	["{npc:12296}: use the {item:15826} on them; they roam the plains all around the Crossroads"] = "{npc:12296}: onların üzerinde {item:15826} eşyasını kullan. Crossroads'un çevresindeki ovaların her yanında dolaşıyorlar",
@@ -621,8 +619,8 @@ return {
 	["Thunderhawk Cloudscrapers circle over the plains south of the camp."] = "Thunderhawk Cloudscraper yaratıkları kampın güneyindeki ovaların üstünde dönüyor.",
 
 	-- Step 143: Brine
-	-- {npc:5899} Brine · {area:378} Camp Taurajo · {item:7766} Empty Brown Waterskin
-	["{npc:5899}'s hut stands on the ridge above the quilboar watering hole, south of {area:378}: fill the {item:7766} at the watering hole below it."] = "{npc:5899} adlı NPC'nin kulübesi {area:378} kampının güneyinde, quilboar sulağının yukarısındaki sırtta duruyor: {item:7766} eşyasını aşağıdaki sulakta doldur.",
+	-- {npc:5899} Brine · {area:378} Camp Taurajo
+	["{npc:5899}'s hut is on the ridge above the quilboar watering hole, south of {area:378}."] = "{npc:5899} adlı NPC'nin kulübesi, {area:378} kampının güneyinde, quilboar sulağının yukarısındaki sırtta.",
 	-- {item:7766} Empty Brown Waterskin
 	["Fill the {item:7766} at the quilboar watering hole"] = "{item:7766} eşyasını quilboar su birikintisinde doldur",
 	-- {object:107045} Spring Well · {area:272} Tarren Mill · {area:287} Hillsbrad

@@ -38,8 +38,8 @@ return {
 
 	-- Step 6: Jadefire Glen
 	-- {npc:9454} Xavathras · {spell:7992} Slowing Poison
-	-- plural, as words: Jadefire Shadowstalkers = {npc:7110} Jadefire Shadowstalker · Cursed Oozes = {npc:7086} Cursed Ooze
-	["The Jadefire satyrs hold the glen west of the road, with {npc:9454} at its back.\nCareful: Jadefire Shadowstalkers (level 51-52) use Sneak and {spell:7992} and are stealthed, so they often join fights uninvited.\nCursed Oozes slide about the glen's streams: kill them and use Laris's Empty Ooze Jar on their remains."] = "Jadefire satyr'leri yolun batısındaki vadiyi tutuyor, {npc:9454} vadinin arka tarafında.\nDikkat: Jadefire Shadowstalker yaratıkları (seviye 51-52) Sneak ve {spell:7992} kullanır ve gizlidir, bu yüzden çoğu zaman davetsiz dövüşe katılır.\nCursed Ooze yaratıkları vadinin derelerinde kayıyor: onları öldür ve kalıntılarının üzerinde Laris'in Empty Ooze Jar'ını kullan.",
+	-- plural, as words: Cursed Oozes = {npc:7086} Cursed Ooze · Jadefire Shadowstalkers = {npc:7110} Jadefire Shadowstalker
+	["The Jadefire satyrs hold the glen west of the road, with {npc:9454} at its back, and Cursed Oozes roam its streams. Jadefire Shadowstalkers (level 51-52) are stealthed and use Sneak and {spell:7992}, so they often join fights uninvited."] = "Jadefire satirleri yolun batısındaki vadiyi tutuyor, arkada {npc:9454} var. Cursed Ooze'lar derelerinde dolaşır. Jadefire Shadowstalker'lar (seviye 51-52) gizlidir, Sneak ve {spell:7992} kullanır, bu yüzden çoğu zaman davetsiz kavgalara karışır.",
 
 	-- Step 7: Ruins of Constellas
 	-- {npc:9454} Xavathras · {area:2481} Ruins of Constellas
@@ -47,7 +47,8 @@ return {
 
 	-- Step 8: Jaedenar
 	-- {area:1763} Jaedenar · {npc:11141} Spirit of Trey Lightforge
-	["{area:1763} is the ruined temple north of the glen.\nCareful: the {npc:11141} (53, elite) haunts the west end of {area:1763}, around 35,60: work the south-east, where the arrow points, and pull the cultists and hounds away from him."] = "{area:1763}, vadinin kuzeyindeki yıkık tapınak.\nDikkat: {npc:11141} (53, elit) {area:1763} tapınağının batı ucunda, 35,60 civarında dolaşıyor: okun gösterdiği güneydoğu kesiminde çalış, tarikatçıları ve köpekleri ondan uzağa çek.",
+	-- plural, as words: Tainted Oozes = {npc:7092} Tainted Ooze
+	["{area:1763} is the ruined temple north of the glen, and Tainted Oozes slide around its fel pools. Careful: the {npc:11141} (53, elite) haunts the west end around 35,60."] = "{area:1763}, vadinin kuzeyindeki yıkık tapınak. Tainted Ooze'lar fel havuzlarının çevresinde kayar. Dikkat: {npc:11141} (53, elit) batı ucunda, 35,60 civarında dolaşır.",
 	-- {item:11949} Filled Tainted Ooze Jar · {area:1763} Jaedenar
 	-- plural, as words: Tainted Oozes = {npc:7092} Tainted Ooze
 	["{item:11949}: Tainted Oozes slide about {area:1763}'s fel pools"] = "{item:11949}: Tainted Ooze yaratıkları {area:1763} tapınağının fel havuzlarında kayıyor",

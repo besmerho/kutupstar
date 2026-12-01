@@ -122,7 +122,7 @@ return {
 	-- Step 26: Unfinished Wild Shore errands
 	-- {area:43} Wild Shore
 	["Unfinished {area:43} errands"] = "Bitmemiş {area:43} işleri",
-	["If the town rewards just brought you to 42 and you still owe pirate work, use the shore tents, not the ships."] = "Kasaba ödülleri seni 42'ye getirdiyse ve hâlâ korsan işin varsa gemileri değil, kıyıdaki çadırları kullan.",
+	["At 42 with pirate work still owed, the shore tents are the place, not the ships."] = "42'de hâlâ yapılacak korsan işi varsa yer gemiler değil, kıyıdaki çadırlar.",
 
 	-- Step 30: Fly to Grom'gol
 	-- {area:35} Booty Bay
@@ -405,6 +405,8 @@ return {
 	["The battle map lies in the Woodpaw camp south of Mojache."] = "Savaş haritası Mojache'nin güneyindeki Woodpaw kampında duruyor.",
 
 	-- Step 98: Camp Mojache
+	-- {npc:7875} Hadoken Swiftstrider · {quest:7731} Stinglasher · {zone:1445} Dustwallow Marsh
+	["Carrying Tabetha's Task? {npc:7875} doesn't offer {quest:7731} while it is in your quest log: hand it in to Tabetha in {zone:1445} or abandon it first."] = "Tabetha's Task görevi sende mi? Görev günlüğündeyken {npc:7875} sana {quest:7731} görevini vermez: önce {zone:1445} bölgesinde Tabetha'ya teslim et ya da bırak.",
 	-- {zone:1454} Orgrimmar
 	["for {zone:1454}, around level 47"] = "yaklaşık 47. seviyede {zone:1454} için",
 

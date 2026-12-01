@@ -8,8 +8,8 @@ return {
 	["Cast {spell:18960}"] = "Kullan: {spell:18960}",
 
 	-- Step 2: Trial of the Sea Lion
-	-- {spell:18960} Teleport: Moonglade · {area:2362} Shrine of Remulos · {npc:11802} Dendrite Starblaze · {area:2361} Nighthaven
-	["Cast {spell:18960}. With both half pendants in your bags, stand by the {area:2362} on the north-west shore of the lake and use a half to join them, then go to {npc:11802} in {area:2361}. {npc:11802} stands upstairs in his building: go up inside, the arrow cannot tell the floors apart."] = "{spell:18960} kullan. İki yarım kolye de çantandayken gölün kuzeybatı kıyısındaki {area:2362} tapınağının yanında dur ve birleştirmek için yarımlardan birini kullan, sonra {area:2361} köyündeki {npc:11802} yanına git. {npc:11802} binasının üst katında duruyor: içeriden yukarı çık, ok katları ayırt edemez.",
+	-- {npc:11802} Dendrite Starblaze · {area:2361} Nighthaven
+	["{npc:11802} is upstairs in his building in {area:2361}, and the arrow cannot tell the floors apart."] = "{npc:11802}, {area:2361} köyündeki binasının üst katında. Ok katları ayırt edemez.",
 	-- {item:15885} Pendant of the Sea Lion · {area:2362} Shrine of Remulos
 	["{item:15885}: join the halves at the {area:2362}"] = "{item:15885}: yarımları {area:2362} tapınağında birleştir",
 
@@ -162,7 +162,7 @@ return {
 	["Goaz Warders"] = "Goaz Warder yaratıkları",
 	-- {item:279996} Goaz Stone · {npc:270892} Goaz Warder
 	-- plural, as words: Goaz Warders = {npc:270892} Goaz Warder
-	["The Goaz Warders stand just west of Whelgar's camp: use the {item:279996} he gave you beside one.\n{npc:270892} is elite: grouping up is advised."] = "Goaz Warder yaratıkları Whelgar'ın kampının hemen batısında duruyor: birinin yanında sana verdiği {item:279996} eşyasını kullan.\n{npc:270892} elit: grup kurman önerilir.",
+	["The Goaz Warders stand just west of Whelgar's camp, and his {item:279996} works beside one.\n{npc:270892} is elite: grouping up is advised."] = "Goaz Warder'lar Whelgar'ın kampının hemen batısında duruyor. Whelgar'ın verdiği {item:279996} birinin yanında işe yarar.\n{npc:270892} elit: grup kurman önerilir.",
 
 	-- Step 31: Prospector Whelgar
 	["Below ground"] = "Yer altında",
@@ -510,14 +510,14 @@ return {
 	-- Step 96: Mystral Lake
 	-- {npc:3885} Sentinel Velene Starstrike · {area:420} Silverwind Refuge · {area:421} Mystral Lake · {npc:3897} Krolg · {npc:12759} Tideress
 	-- plural, as words: Befouled Water Elementals = {npc:3917} Befouled Water Elemental
-	["{npc:3885} stands at the {area:420} on the east shore of {area:421}, just north of the road to {npc:3897}. Befouled Water Elementals wade in the lake; {npc:12759}, a level 27 water elemental, walks among them and drops the bracers too."] = "{npc:3885}, {area:421} gölünün doğu kıyısındaki {area:420} sığınağında, {npc:3897} yolunun hemen kuzeyinde duruyor. Befouled Water Elemental yaratıkları gölde dolaşıyor. 27. seviye bir su elementali olan {npc:12759} aralarında yürür ve bilezikleri o da düşürür.",
+	["{npc:3885} is at {area:420} on the east shore of {area:421}, just north of the road to {npc:3897}. Befouled Water Elementals wade in the lake, and {npc:12759}, a level 27 water elemental among them, also drops the bracers."] = "{npc:3885}, {area:421} gölünün doğu kıyısındaki {area:420} içinde, {npc:3897} yanına giden yolun hemen kuzeyinde. Befouled Water Elemental'lar gölde yürür. Aralarındaki seviye 27 su elementali {npc:12759} de bilezikleri düşürür.",
 	-- {item:5456} Divining Scroll
 	-- plural, as words: Intact Elemental Bracers = {item:12220} Intact Elemental Bracer
 	["Kill the elementals for 5 Intact Elemental Bracers, then use the {item:5456}"] = "5 Intact Elemental Bracer için elementalleri öldür, sonra {item:5456} eşyasını kullan",
 
 	-- Step 97: Krolg
 	-- {npc:3897} Krolg · {area:421} Mystral Lake · {item:5462} Dartol's Rod of Transformation
-	["{npc:3897}, a furbolg untouched by the corruption, sits south of the road below {area:421}. Use {item:5462} near him first: he only speaks to you in furbolg form."] = "Yozlaşmaya bulaşmamış bir furbolg olan {npc:3897}, {area:421} gölünün aşağısında, yolun güneyinde oturuyor. Önce yakınında {item:5462} kullan: seninle yalnızca furbolg kılığındayken konuşur.",
+	["{npc:3897}, a furbolg untouched by the corruption, sits south of the road below {area:421}. He only speaks to a furbolg, and {item:5462} makes you one."] = "Yozlaşmaya bulaşmamış bir furbolg olan {npc:3897}, {area:421} gölünün altındaki yolun güneyinde oturuyor. Yalnız bir furbolg ile konuşur, {item:5462} da seni furbolg yapar.",
 
 	-- Step 98: Ran Bloodtooth
 	-- {npc:3696} Ran Bloodtooth · {npc:3897} Krolg

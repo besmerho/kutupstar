@@ -320,7 +320,6 @@ return {
 	-- Step 53: Frostmane Hold
 	-- {area:135} Frostmane Hold · {area:137} Brewnall Village
 	-- plural, as words: Frostmane Hideskinners = {npc:1122} Frostmane Hideskinner
-	-- was: ["{area:135} is the troll cave in the hills south-west of {area:137}. Kill Headhunters at its mouth and walk through to its far end.\nCareful: the Frostmane Hideskinners inside the Hold are level 9-10 and stand in pairs: pull them one at a time back to the mouth."] = "{area:135} ist die Trollhöhle in den Hügeln südwestlich von {area:137}. Töte Kopfjäger an ihrem Eingang und geh bis zu ihrem hinteren Ende durch.\nVorsicht: Die Balgabzieher der Frostmane in der Höhle sind Stufe 9-10 und stehen paarweise: Zieh sie einzeln zurück zum Eingang."
 	["{area:135} is the troll cave in the hills south-west of {area:137}. Kill Headhunters at its mouth, then walk through the cave to its far end: Fully explore {area:135} ticks only in there, not on the hill above it.\nCareful: the Frostmane Hideskinners inside the Hold are level 9-10 and stand in pairs: pull them one at a time back to the mouth."] = "{area:135}, {area:137} köyünün güneybatısındaki tepelerde bulunan troll mağarası. Ağzındaki Headhunter'ları öldürüp mağaranın en ucuna kadar yürü: “Fully explore {area:135}” hedefi tepede değil, yalnız orada işaretlenir.\nDikkat: içerideki Frostmane Hideskinner yaratıkları seviye 9-10 ve çiftler halinde duruyor: tek tek ağza çek.",
 	-- {npc:1123} Frostmane Headhunter
 	["{npc:1123}, below ground"] = "{npc:1123}, yer altında",
@@ -378,7 +377,7 @@ return {
 	-- Step 66: Taming the Beast
 	-- {item:15908} Taming Rod · {area:131} Kharanos
 	-- plural, as words: Large Crag Boars = {npc:1126} Large Crag Boar · Snow Leopards = {npc:1201} Snow Leopard · Ice Claw Bears = {npc:1196} Ice Claw Bear
-	["Each of Grif Wildheart's quests hands you a {item:15908}: use it on the beast he names, then bring the rod back to him at the {area:131} smithy. Large Crag Boars, Snow Leopards and Ice Claw Bears all roam the fields just south and east of {area:131}."] = "Grif Wildheart her görevinde sana bir {item:15908} verir: onu söylediği hayvanın üzerinde kullan, sonra çubuğu {area:131} köyündeki demirhanede ona geri getir. Large Crag Boar, Snow Leopard ve Ice Claw Bear yaratıklarının hepsi {area:131} köyünün hemen güneyindeki ve doğusundaki tarlalarda dolaşıyor.",
+	["Each of Grif Wildheart's quests comes with a {item:15908} for the beast he names, and the rod goes back to him at the {area:131} smithy. Large Crag Boars, Snow Leopards and Ice Claw Bears all roam the fields just south and east of {area:131}."] = "Grif Wildheart'ın her görevi, adını verdiği hayvan için bir {item:15908} ile gelir. Çubuk ona, {area:131} köyündeki demirhaneye geri götürülür. Large Crag Boar, Snow Leopard ve Ice Claw Bear yaratıklarının hepsi {area:131} köyünün hemen güney ve doğusundaki tarlalarda dolaşır.",
 	-- {npc:1231} Grif Wildheart
 	["{npc:1231}, at the smithy"] = "{npc:1231}, demirhanede",
 	-- {npc:1126} Large Crag Boar · {item:15908} Taming Rod
@@ -649,9 +648,8 @@ return {
 	-- Step 127: Tram to Stormwind
 	-- {zone:1453} Stormwind
 	["Tram to {zone:1453}"] = "Tramvayla: {zone:1453}",
-	-- {zone:1455} Ironforge · {area:2257} Deeprun Tram · {npc:12997} Monty · {item:17117} Rat Catcher's Flute · {npc:13018} Nipsy · {zone:1453} Stormwind
-	-- plural, as words: Deeprun Rats = {npc:13016} Deeprun Rat
-	["On the {zone:1455} platform of the {area:2257}, {npc:12997} asks for help with the rats: use his {item:17117} on the Deeprun Rats around the platform, hand them in, then take his letter to his brother {npc:13018} at the {zone:1453} end. The tram has no map inside. The city markers show the entrances, not the two brothers."] = "{area:2257} istasyonunun {zone:1455} peronunda {npc:12997} farelerle ilgili yardım istiyor: verdiği {item:17117} eşyasını peronun çevresindeki Deeprun Rat yaratıklarında kullanıp teslim et, sonra mektubunu {zone:1453} ucundaki kardeşi {npc:13018} yanına götür. Trenin içinde harita yok. Şehir işaretleri iki kardeşi değil, girişleri gösterir.",
+	-- {npc:12997} Monty · {zone:1455} Ironforge · {area:2257} Deeprun Tram · {npc:13018} Nipsy · {zone:1453} Stormwind
+	["{npc:12997} is on the {zone:1455} platform of the {area:2257}, and his brother {npc:13018} is at the {zone:1453} end. The tram has no map inside, so the city markers show the entrances, not the brothers."] = "{npc:12997}, {area:2257} içinde {zone:1455} peronunda, kardeşi {npc:13018} de {zone:1453} ucunda. Tramvayın içinde harita yok, bu yüzden şehir işaretleri kardeşleri değil girişleri gösterir.",
 	-- {npc:12997} Monty · {zone:1455} Ironforge
 	["{npc:12997}, on the {zone:1455} platform"] = "{npc:12997}, {zone:1455} peronunda",
 	-- {npc:13016} Deeprun Rat · {item:17117} Rat Catcher's Flute

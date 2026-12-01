@@ -17,7 +17,7 @@ return {
 
 	-- Step 2: Dalson's Tears
 	-- {area:199} Felstone Field · {npc:11077} Cauldron Lord Malvinious · {area:200} Dalson's Tears
-	["East along the road past {area:199}, {npc:11077} guards the cauldron at {area:200}: kill him for the key, then use the cauldron."] = "Yol boyunca doğuya, {area:199} tarlasını geç: {npc:11077} {area:200} kesimindeki kazanı koruyor. Anahtar için onu öldürüp kazanı kullan.",
+	["East along the road past {area:199}, {npc:11077} carries the key to the cauldron at {area:200}."] = "Yol boyunca doğuya, {area:199} tarlasını geçince {npc:11077}, {area:200} çiftliğindeki kazanın anahtarını taşır.",
 
 	-- Step 4: Andorhal watchtowers and silos
 	["Andorhal watchtowers and silos"] = "Andorhal gözetleme kuleleri ve siloları",
@@ -65,8 +65,8 @@ return {
 	["Inside"] = "İçeride",
 
 	-- Step 16: Mulgris Deepriver
-	-- {npc:10739} Mulgris Deepriver · {area:202} Writhing Haunt
-	["{npc:10739} camps by the {area:202}, beside the cauldron; his bears roam the hills north and east of it."] = "{npc:10739}, {area:202} kesiminde kazanın yanında kamp kurmuş. Ayıları kazanın kuzeyindeki ve doğusundaki tepelerde dolaşıyor.",
+	-- {npc:10739} Mulgris Deepriver · {area:202} Writhing Haunt · {zone:1423} Eastern Plaguelands
+	["{npc:10739} waits inside the farmhouse at the {area:202}, by the cauldron; his bears roam the hills north and east of it, towards the {zone:1423}."] = "{npc:10739}, {area:202} çiftliğindeki çiftlik evinin içinde, kazanın yanında bekliyor. Ayıları evin kuzeyindeki ve doğusundaki tepelerde, {zone:1423} bölgesine doğru dolaşır.",
 
 	-- Step 17: Diseased Grizzlies
 	["Diseased Grizzlies"] = "Diseased Grizzly yaratıkları",
@@ -90,7 +90,7 @@ return {
 
 	-- Step 24: Pamela's Doll
 	-- {npc:10926} Pamela Redpath
-	["The doll's head and its two sides lie in the houses around {npc:10926}; join them from your bags."] = "Bebeğin başı ve iki yanı {npc:10926} adlı NPC'nin çevresindeki evlerde, onları çantanda birleştir.",
+	["The doll's head and its two sides are in the houses around {npc:10926}."] = "Bebeğin kafası ve iki yanı {npc:10926} çevresindeki evlerde.",
 
 	-- Step 25: Pamela Redpath
 	-- {npc:11063} Carlin Redpath · {area:2268} Light's Hope Chapel
@@ -162,8 +162,11 @@ return {
 	-- Step 38: Eastern Plaguelands: kill these as you meet them
 	-- {zone:1423} Eastern Plaguelands
 	["{zone:1423}: kill these as you meet them"] = "{zone:1423}: bunları karşılaştıkça öldür",
+	-- {item:12957} Shattered Sword of Marduk · {area:2264} Corin's Crossing
 	-- plural, as words: Plaguehounds = {npc:8597} Plaguehound · Plaguebats = {npc:8600} Plaguebat · Carrion Grubs = {npc:8603} Carrion Grub
-	["Plaguehounds and their runts roam the shores of the lake south-west of the chapel; Plaguebats and Carrion Grubs share the ground. Careful: the biggest Plaguehounds are 56, pull them one at a time.\nThe shattered sword lies on the ground north-west of the lake."] = "Plaguehound yaratıkları ve yavruları şapelin güneybatısındaki gölün kıyılarında dolaşıyor. Plaguebat ve Carrion Grub yaratıkları da aynı yeri paylaşıyor. Dikkat: en büyük Plaguehound'lar 56, tek tek çek.\nKırık kılıç gölün kuzeybatısında yerde yatıyor.",
+	["Plaguehounds and their runts roam the shores of the lake south-west of the chapel; Plaguebats and Carrion Grubs share the ground. The {item:12957} lies at the bottom of the gorge west of {area:2264}. Careful: the biggest Plaguehounds are 56, pull them one at a time."] = "Plaguehound'lar ve yavruları şapelin güneybatısındaki gölün kıyılarında dolaşır. Plaguebat ve Carrion Grub'lar da aynı yeri paylaşır. {item:12957}, {area:2264} kesiminin batısındaki geçidin dibinde yatıyor. Dikkat: en büyük Plaguehound'lar 56, onları tek tek çek.",
+	-- {area:2264} Corin's Crossing
+	["At the bottom of the gorge west of {area:2264}"] = "{area:2264} kesiminin batısındaki geçidin dibinde",
 
 	-- Step 39: Nathanos Blightcaller
 	-- {npc:15193} The Banshee Queen · {area:2260} Marris Stead · {area:2261} Undercroft
@@ -177,7 +180,6 @@ return {
 	-- Step 41: Egan
 	-- {npc:11140} Egan · {area:2627} Terrordale · {npc:12384} Augustus the Touched · {npc:16184} Nerubian Overseer · {area:2626} Terrorweb Tunnel
 	-- plural, as words: Terrordale Spirits = {npc:14564} Terrordale Spirit · Crypt Horrors = {npc:8557} Crypt Horror · Crypt Walkers = {npc:8556} Crypt Walker
-	-- was: ["{npc:11140} the ghost stands by a hut in {area:2627}, in the north-west corner; {npc:12384} sits inside the hut.\nCareful: Terrordale Spirits (59-60) drift through the north-west corner just north of {npc:11140}'s hut, and Crypt Horrors (57-58) and Crypt Walkers (55-56) stand around it; some of them root you. Walk in slowly and pull one at a time."] = "{npc:11140}, der Geist, steht bei einer Hütte in {area:2627}, in der Nordwestecke; {npc:12384} sitzt in der Hütte.\nVorsicht: Terrordaler Geister (59-60) treiben durch die Nordwestecke knapp nördlich von {npc:11140}s Hütte, und Gruftschrecken (57-58) sowie Gruftläufer (55-56) stehen um sie herum; manche von ihnen wurzeln dich. Geh langsam hinein und zieh sie einzeln."
 	["{npc:11140} the ghost stands by a hut in {area:2627}, in the north-west corner; {npc:12384} sits inside the hut.\nCareful: Terrordale Spirits (59-60) drift through the north-west corner just north of {npc:11140}'s hut, and Crypt Horrors (57-58) and Crypt Walkers (55-56) stand around it; some of them root you. Walk in slowly and pull one at a time.\nCareful: a {npc:16184} (60, elite) walks {area:2627} and the {area:2626} south-west of it. Look for him before you ride in, and wait for him to pass."] = "Hayalet {npc:11140}, {area:2627} kesiminin kuzeybatı köşesindeki bir kulübenin yanında duruyor, {npc:12384} kulübenin içinde oturuyor.\nDikkat: Terrordale Spirit yaratıkları (59-60) {npc:11140} kulübesinin hemen kuzeyinde, kuzeybatı köşesinde süzülüyor, çevresinde de Crypt Horror (57-58) ve Crypt Walker (55-56) yaratıkları duruyor. Bazıları seni yerinde tutar. Yavaşça girip tek tek çek.\nDikkat: bir {npc:16184} (60, elit) {area:2627} içinde ve güneybatısındaki {area:2626} tünelinde dolaşıyor. Bineğinle girmeden önce nerede olduğuna bak, geçip gitmesini bekle.",
 	-- {npc:12384} Augustus the Touched
 	["{npc:12384}, inside"] = "{npc:12384}, içeride",
@@ -185,9 +187,9 @@ return {
 	-- Step 42: Terrordale: kill these as you meet them
 	-- {area:2627} Terrordale
 	["{area:2627}: kill these as you meet them"] = "{area:2627}: bunları karşılaştıkça öldür",
-	-- {area:2627} Terrordale · {item:15042} Empty Termite Jar
-	-- plural, as words: Large Termite Mounds = {object:177464} Large Termite Mound · Ziggurat Protectors = {npc:12262} Ziggurat Protector
-	["The book lies in the ruined inn of {area:2627}; the undead in the town are 54-56, so pull them one at a time.\nThe Large Termite Mounds stand all over the hills east of {area:2627}. Use the {item:15042} on each mound you pass.\nCareful: Ziggurat Protectors (58, elite) stand by the ziggurats east and north-east of the town: take the mounds nearer the town and stay clear of them."] = "Kitap {area:2627} içindeki yıkık handa yatıyor. Kasabadaki undead'ler 54-56, tek tek çek.\nLarge Termite Mound yığınları {area:2627} doğusundaki tepelerin her yerinde duruyor. Geçtiğin her yığında {item:15042} kullan.\nDikkat: Ziggurat Protector yaratıkları (58, elit) kasabanın doğusundaki ve kuzeydoğusundaki zigguratların yanında duruyor: kasabaya yakın yığınları al ve onlardan uzak dur.",
+	-- {area:2627} Terrordale
+	-- plural, as words: Ziggurat Protectors = {npc:12262} Ziggurat Protector
+	["The undead in {area:2627} are level 54-56, and elite level 58 Ziggurat Protectors guard the ziggurats east and north-east of town."] = "{area:2627} içindeki undead'ler seviye 54-56. Kasabanın doğusundaki ve kuzeydoğusundaki zigguratları seviye 58 elit Ziggurat Protector'lar korur.",
 	-- {quest:5510} Minion's Scourgestones · {area:2627} Terrordale · {item:12846} Argent Dawn Commission
 	["{quest:5510}: the {area:2627} undead drop them while you wear the {item:12846}"] = "{quest:5510}: {item:12846} takılıyken {area:2627} undead'leri bunları düşürür",
 
@@ -209,9 +211,9 @@ return {
 	["Underwater"] = "Su altında",
 
 	-- Step 46: Corin's Crossing
-	-- {area:2264} Corin's Crossing · {item:15447} Living Rot · {item:15454} Mortar and Pestle · {spell:10228} Greater Invisibility · {quest:5211} Defenders of Darrowshire · {npc:11063} Carlin Redpath
-	-- plural, as words: Unseen Servants = {npc:8538} Unseen Servant · Darrowshire Spirits = {npc:11064} Darrowshire Spirit
-	["Ride south to {area:2264}, on the road. {item:15447} spoils within ten minutes: kill the town's Scourge quickly and grind the seven pieces with the {item:15454} at once.\nCareful: Unseen Servants call for help within 25 yd once they drop to 40% health. Out of combat they also turn invisible with {spell:10228}. If a call for help happens inside the town, a large number of mobs can join the fight. Fighting near the outskirts lowers this risk.\nWith {quest:5211} in your log (from {npc:11063} at the start of this guide), the Scourge around the town leave Darrowshire Spirits: talk to each one to free it. Free them before you start on the {item:15447}."] = "Güneye, yol üstündeki {area:2264} kasabasına sür. {item:15447} on dakika içinde bozulur: kasabanın Scourge'unu hızla öldür ve yedi parçayı hemen {item:15454} ile öğüt.\nDikkat: Unseen Servant yaratıkları canları %40'a düşünce 25 yard içinde yardım çağırır. Dövüş dışında {spell:10228} ile görünmez de olurlar. Kasabanın içinde bir yardım çağrısı olursa dövüşe çok sayıda yaratık katılabilir. Kenarlarda dövüşmek bu riski azaltır.\nGünlüğünde {quest:5211} varken (bu rehberin başında {npc:11063} yanından), kasabanın çevresindeki Scourge'lar Darrowshire Spirit ruhları bırakır: serbest bırakmak için her biriyle konuş. {item:15447} işine başlamadan önce onları serbest bırak.",
+	-- {item:15447} Living Rot
+	-- plural, as words: Unseen Servants = {npc:8538} Unseen Servant
+	["{item:15447} spoils within ten minutes. Unseen Servants call for help within 25 yd at 40% health and turn invisible out of combat, so a call inside the town can pull many mobs."] = "{item:15447} on dakika içinde bozulur. Unseen Servant'lar canları %40'a inince 25 yarda içinden yardım çağırır, savaş dışında görünmez olur. Bu yüzden kasabanın içinde bir çağrı birçok yaratığı çekebilir.",
 	-- plural, as words: Darrowshire Spirits = {npc:11064} Darrowshire Spirit
 	["Free Darrowshire Spirits: talk to them"] = "Darrowshire Spirit ruhlarını özgür bırak: onlarla konuş",
 	-- {npc:8530} Cannibal Ghoul · {npc:11064} Darrowshire Spirit
@@ -259,8 +261,8 @@ return {
 
 	-- Step 58: Scarlet Crusade
 	["Scarlet Crusade"] = "Scarlet Crusade",
-	-- {area:192} Northridge Lumber Camp · {npc:11615} Mickey Levine · {npc:10996} Fallen Hero · {zone:1422} Western Plaguelands
-	["Back north-east to the {area:192}: knights and magi work the camp, the medics and hunters camp south of it. Set {npc:11615}'s termite barrel down in the middle of the lumber mill while you are there.\nCareful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}: give it room."] = "Kuzeydoğuya, {area:192} kampına dön: kampta şövalyeler ve büyücüler çalışıyor, sıhhiyeciler ve avcılar kampın güneyinde. Oradayken {npc:11615} adlı NPC'nin termit fıçısını kereste fabrikasının ortasına bırak.\nDikkat: {zone:1422} bölgesinin birçok yerinde olduğu gibi kereste kampında da 58-59. seviye elit bir {npc:10996} durabilir: ondan uzak dur.",
+	-- {area:192} Northridge Lumber Camp · {npc:11615} Mickey Levine · {object:177491} Termite Barrel · {quest:5902} A Plague Upon Thee · {npc:10996} Fallen Hero · {zone:1422} Western Plaguelands
+	["Back north-east at the {area:192}, knights and magi work the camp, and the medics and hunters camp south of it. {npc:11615}'s barrel of termites goes on the crate in the middle of the lumber mill, and the {object:177491} that appears finishes {quest:5902} and gives the next part for {npc:11615}. Careful: a {npc:10996}, a level 58-59 elite, can stand at the lumber camp, as at many other spots of the {zone:1422}."] = "Kuzeydoğuya, {area:192} kampına dönüş: kampta şövalyeler ve magus'lar çalışıyor, sıhhiyeciler ve avcılar da güneyinde kamp kurmuş. {npc:11615} adlı NPC'nin termit fıçısı kereste fabrikasının ortasındaki sandığın üzerine konur. Beliren {object:177491}, {quest:5902} görevini bitirip {npc:11615} için sonraki bölümü verir. Dikkat: {zone:1422} bölgesinin birçok yerinde olduğu gibi kereste kampında da seviye 58-59 elit bir {npc:10996} durabilir.",
 
 	-- Step 60: Radley and Durgen
 	["Radley and Durgen"] = "Radley ve Durgen",
@@ -273,7 +275,7 @@ return {
 
 	-- Step 62: Target: Gahrron's Withering
 	-- {area:201} Gahrron's Withering · {npc:11078} Cauldron Lord Soulwrath
-	["Ride south-east to {area:201}, the farm under the eastern hills: {npc:11078} (58) guards its cauldron. Kill him for the key, then use the cauldron.\nCareful: Soulwrath is about two levels over you here: clear the ghouls around the cauldron first, start at full health and use your cooldowns on him."] = "Güneydoğuya, doğu tepelerinin altındaki çiftlik {area:201} kesimine sür: kazanını {npc:11078} (58) koruyor. Anahtar için onu öldürüp kazanı kullan.\nDikkat: Soulwrath burada senden yaklaşık iki seviye yüksek: önce kazanın çevresindeki ghoul'ları temizle, canın tamken başla ve cooldown'larını ona kullan.",
+	["{area:201} is the farm under the eastern hills to the south-east, and {npc:11078} (58) carries the key to its cauldron.\nCareful: Soulwrath is about two levels over you here, and ghouls stand around the cauldron."] = "{area:201}, güneydoğuda doğu tepelerinin altındaki çiftlik. {npc:11078} (58) kazanının anahtarını taşır.\nDikkat: Soulwrath burada senden yaklaşık iki seviye yukarıda, kazanın çevresinde de ghoul'lar duruyor.",
 
 	-- Step 63: Skeletal Fragments
 	-- {area:200} Dalson's Tears · {area:199} Felstone Field
@@ -335,15 +337,16 @@ return {
 	["{npc:10922}: the Cleansed Water from Islen in the {zone:1413}"] = "{npc:10922}: {zone:1413} bölgesindeki Islen'den Cleansed Water",
 
 	-- Step 75: Dousing the Flames of Protection
-	-- {area:1763} Jaedenar
-	["Ride north-west to {area:1763}. The four braziers stand among the Shadow Council's buildings; use the Cleansed Water on each one.\nCareful: Shadow Council mobs of level 53-55 fill the cave and often come in linked groups, many with stuns: pull them one group at a time."] = "Kuzeybatıya, {area:1763} tapınağına sür. Dört mangal Shadow Council binalarının arasında duruyor: her birinde Cleansed Water kullan.\nDikkat: mağara 53-55. seviye Shadow Council yaratıklarıyla dolu, çoğu zaman birlikte saldıran gruplar halinde geliyorlar, çoğunda sersemletme var: tek seferde bir grup çek.",
+	-- {area:1770} Shadow Hold · {item:12906} Purified Moonwell Water
+	["{area:1770} is full of level 53-55 Shadow Council mobs, often in linked groups, and many of them can stun. The braziers take Greta's {item:12906}."] = "{area:1770}, çoğu bağlı gruplar hâlinde duran, birçoğu sersemletebilen seviye 53-55 Shadow Council yaratıklarıyla dolu. Mangallar Greta'nın {item:12906} eşyasını alır.",
 
 	-- Step 76: Greta Mosshoof
 	["Back south to the Sanctuary, a short ride."] = "Kısa bir yolla güneye, Sanctuary'ye dön.",
 
 	-- Step 77: A Final Blow
-	-- {npc:9861} Moora · {npc:9860} Salia · {npc:9517} Shadow Lord Fel'dan · {area:1770} Shadow Hold · {area:1763} Jaedenar
-	["{npc:9861}, {npc:9860} and {npc:9517} (57) wait at the back of {area:1770}, the cave in {area:1763}'s north. Clear the tunnel as you go.\nCareful: The three bosses fight as a group. Kill the nearby mobs first so you don't pull extra enemies."] = "{npc:9861}, {npc:9860} ve {npc:9517} (57), {area:1763} tapınağının kuzeyindeki mağara {area:1770} içinde, arka tarafta bekliyor. İlerlerken tüneli temizle.\nDikkat: üç boss grup halinde dövüşür. Fazladan düşman çekmemek için önce yakındaki yaratıkları öldür.",
+	-- {npc:9861} Moora · {npc:9860} Salia · {npc:9517} Shadow Lord Fel'dan · {area:1770} Shadow Hold · {area:1763} Jaedenar · {item:11511} Cenarion Beacon · {npc:9529} Maybess Riverbreeze
+	-- plural, as words: Corrupted Soul Shards = {item:11515} Corrupted Soul Shard
+	["{npc:9861}, {npc:9860} and {npc:9517} (57) wait at the back of {area:1770}, the cave in {area:1763}'s north. Clear the tunnel as you go. Careful: the three bosses fight as a group: kill the nearby mobs first so you don't pull extra enemies. The cultists drop Corrupted Soul Shards only while you carry a {item:11511}, which {npc:9529} hands out on request once Cleansing Felwood is done: without one, the shards are not there to get."] = "{npc:9861}, {npc:9860} ve {npc:9517} (57), {area:1763} kesiminin kuzeyindeki mağara {area:1770} içinde, en arkada bekliyor. Tüneli ilerledikçe temizle. Dikkat: üç boss grup hâlinde dövüşür: fazladan düşman çekmemek için önce yakındaki yaratıkları öldür. Tarikatçılar Corrupted Soul Shard'ları yalnız sende bir {item:11511} varken düşürür. Onu da Cleansing Felwood bittikten sonra istersen {npc:9529} verir: o olmadan parçalar düşmez.",
 	-- {npc:9529} Maybess Riverbreeze
 	-- plural, as words: Corrupted Soul Shards = {item:11515} Corrupted Soul Shard
 	["Corrupted Soul Shards from the cultists, for {npc:9529}' Salve via Hunting"] = "{npc:9529} adlı NPC'nin Salve via Hunting görevi için tarikatçılardan Corrupted Soul Shard'lar",
@@ -361,7 +364,7 @@ return {
 
 	-- Step 80: Rescue From Jaedenar
 	-- {npc:11018} Arko'narin · {npc:11019} Jessir Moonbow · {area:2479} Emerald Sanctuary
-	["Lead {npc:11018} out through the cave: she fights beside you, and the cultists you didn't clear on the way in come at you both. {npc:11019} takes her report at the {area:2479}, next."] = "{npc:11018} yaratığını mağaradan dışarı çıkar: yanında dövüşür, girerken temizlemediğin tarikatçılar ikinize de saldırır. Raporunu sıradaki durak {area:2479} kesiminde {npc:11019} alır.",
+	["Escort {npc:11018}: she first goes to where Lightforge and her gear are held, then out through the cave. Keep her alive: she fights beside you, and the cultists you didn't clear on the way in come at you both. {npc:11019} takes her report at the {area:2479}, next."] = "{npc:11018} yaratığını eskort et: önce Lightforge'un ve eşyalarının tutulduğu yere gider, sonra mağaradan çıkar. Onu canlı tut: yanında dövüşür, girerken temizlemediğin tarikatçılar ikinize de saldırır. Raporunu sonra {area:2479} içinde {npc:11019} alır.",
 	-- {area:1770} Shadow Hold
 	["out of {area:1770}, at its mouth"] = "{area:1770} dışında, ağzında",
 

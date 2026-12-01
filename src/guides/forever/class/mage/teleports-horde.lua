@@ -31,5 +31,6 @@ return {
 
 	-- Step 5: Portal: Thunder Bluff
 	-- {npc:5957} Birgitte Cranston · {area:2197} Pools of Vision · {area:1640} Spirit Rise · {zone:1456} Thunder Bluff · {spell:11420} Portal: Thunder Bluff · {spell:3566} Teleport: Thunder Bluff
-	["At 50 {npc:5957}, down in the {area:2197} under {area:1640} in {zone:1456}, teaches the last one, {spell:11420}, for 3 gold 20 silver. Use your {spell:3566} to get there."] = "50. seviyede {zone:1456} şehrinde, {area:1640} tepesinin altında, {area:2197} içinde bulunan {npc:5957} sonuncusunu, {spell:11420} büyüsünü 3 altın 20 gümüşe öğretir. Oraya gitmek için {spell:3566} kullan.",
+	-- was: ["At 50 {npc:5957}, down in the {area:2197} under {area:1640} in {zone:1456}, teaches the last one, {spell:11420}, for 3 gold 20 silver. Use your {spell:3566} to get there."] = "Mit Stufe 50 bringt dir {npc:5957}, unten in den {area:2197} unter {area:1640} in {zone:1456}, das letzte bei, {spell:11420}, für 3 Gold 20 Silber. Nutze dein {spell:3566}, um hinzukommen."
+	["At 50 {npc:5957}, down in the {area:2197} under {area:1640} in {zone:1456}, teaches the last one, {spell:11420}, for 3 gold 20 silver. {spell:3566} gets there."] = "50. seviyede {zone:1456} şehrinde, {area:1640} tepesinin altında, {area:2197} içinde bulunan {npc:5957} sonuncusunu, {spell:11420} büyüsünü 3 altın 20 gümüşe öğretir. Oraya gitmek için {spell:3566} kullan.",
 }
